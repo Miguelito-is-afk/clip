@@ -1,19 +1,19 @@
 {
- "tlmate": {
-  "top": "Trevor Lawrence pulled his own teammate",
+ "tlgoat": {
+  "top": "Trevor Lawrence's NBA GOAT is not who you think",
   "hl": {
-   "teammate": "#58EE28"
+   "not": "#FF2A2A"
   },
   "cta": "",
   "music": [
    "goodbye",
-   0
+   30
   ],
-  "musicVol": 0.42,
+  "musicVol": 0.55,
   "intro": true,
   "hardcut": true,
   "cutSfx": "flash.mp3",
-  "src": "tl_teammate.mp4",
+  "src": "tl_goat.mp4",
   "ctaAt": null,
   "track": "",
   "calls": [],
@@ -21,28 +21,14 @@
    [
     [
      "main",
-     "gold"
-    ],
-    "G"
-   ],
-   [
-    [
-     "main",
-     "glove"
-    ],
-    "R"
-   ],
-   [
-    [
-     "main_b",
-     "fire"
+     "GOAT"
     ],
     "G"
    ],
    [
     [
      "hook",
-     "changed"
+     "Oh"
     ],
     "R"
    ]
@@ -51,52 +37,37 @@
   "punch": [
    [
     "hook",
-    "not"
+    "Matthew"
    ],
    [
     "hook",
-    "real"
-   ],
-   [
-    "hook",
-    "Hines"
-   ],
-   [
-    "main",
-    "Prizm"
-   ],
-   [
-    "main",
     "no"
    ],
    [
     "main",
-    "Josh"
+    "NBA"
    ],
    [
     "main_b",
-    "rookie"
+    "NBA"
+   ],
+   [
+    "main_b",
+    "Greatest"
    ]
   ],
   "blowouts": [
    [
     "hook",
-    "real"
+    "Dellavedova"
    ]
   ],
   "blackFlash": [
    [
-    "main",
-    "no",
-    3
+    "main_c"
    ]
   ],
   "streaks": [
-   [
-    "main",
-    "It",
-    1
-   ],
    [
     "main_b"
    ]
@@ -104,26 +75,70 @@
   "extras": [
    {
     "at": [
-     "main",
-     "glove"
+     "hook",
+     "Dellavedova"
     ],
+    "kind": "png",
+    "file": "i_delly.png",
+    "dur": 40,
+    "x": 800,
+    "y": 760,
+    "size": 360,
+    "sfx": "r_wow.mp3",
+    "sv": 0.45
+   },
+   {
+    "at": [
+     "hook",
+     "no"
+    ],
+    "off": 12,
     "kind": "png",
     "file": "e_laugh.png",
     "dur": 30,
-    "x": 830,
-    "y": 700,
+    "x": 260,
+    "y": 720,
     "size": 190,
-    "sfx": "r_huh.mp3",
-    "sv": 0.4
+    "sfx": "r_aww.mp3",
+    "sv": 0.35
+   },
+   {
+    "at": [
+     "main_c"
+    ],
+    "off": 8,
+    "kind": "png",
+    "file": "e_think.png",
+    "dur": 40,
+    "x": 820,
+    "y": 720,
+    "size": 190
+   },
+   {
+    "at": [
+     "main_c"
+    ],
+    "off": 4,
+    "kind": "sfx",
+    "file": "r_suspense.mp3",
+    "v": 0.4
+   },
+   {
+    "at": [
+     "main_c"
+    ],
+    "off": 75,
+    "kind": "sfx",
+    "file": "r_riser.mp3",
+    "v": 0.3
    }
   ],
   "ask": [
    {
     "at": [
-     "main_b",
-     "fire"
+     "main_c"
     ],
-    "text": "Keep it or sell it? \ud83e\udd14"
+    "text": "Who's your NBA GOAT? \ud83d\udc10"
    }
   ]
  }
