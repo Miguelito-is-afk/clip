@@ -1,65 +1,104 @@
 {
- "tlgoat": {
-  "top": "Trevor Lawrence's NBA GOAT is not who you think",
+ "tlnt": {
+  "top": "This card was a $20,000 pull in 2021",
   "hl": {
-   "not": "#FF2A2A"
+   "$20,000": "#58EE28"
+  },
+  "top2": {
+   "text": "Now? Maybe $200-$500",
+   "at": 6.6,
+   "dur": 2.2
   },
   "cta": "",
   "music": [
    "goodbye",
-   30
+   60
   ],
-  "musicVol": 0.55,
+  "musicVol": 0.41,
   "intro": true,
   "hardcut": true,
   "cutSfx": "flash.mp3",
-  "src": "tl_goat.mp4",
+  "src": "tl_nt.mp4",
   "ctaAt": null,
   "track": "",
   "calls": [],
   "tints": [
    [
     [
-     "main",
-     "GOAT"
+     "hook",
+     "20,000"
     ],
     "G"
    ],
    [
     [
-     "hook",
-     "Oh"
+     "hook_b",
+     "maybe"
     ],
     "R"
+   ],
+   [
+    [
+     "main",
+     "15,000"
+    ],
+    "G"
+   ],
+   [
+    [
+     "main_d",
+     "Justin"
+    ],
+    "G"
    ]
   ],
   "rizz": [],
   "punch": [
    [
     "hook",
-    "Matthew"
+    "god"
    ],
    [
     "hook",
-    "no"
+    "2021"
+   ],
+   [
+    "hook",
+    "now"
+   ],
+   [
+    "hook_b",
+    "200"
    ],
    [
     "main",
-    "NBA"
+    "patch"
    ],
    [
     "main_b",
-    "NBA"
+    "rookie"
    ],
    [
     "main_b",
-    "Greatest"
+    "RPA"
+   ],
+   [
+    "main_c",
+    "chasing"
+   ],
+   [
+    "main_d",
+    "slide"
+   ],
+   [
+    "main_d",
+    "name"
    ]
   ],
   "blowouts": [
    [
     "hook",
-    "Dellavedova"
+    "20,000"
    ]
   ],
   "blackFlash": [
@@ -70,64 +109,64 @@
   "streaks": [
    [
     "main_b"
+   ],
+   [
+    "main_d"
    ]
   ],
   "extras": [
    {
     "at": [
      "hook",
-     "Dellavedova"
+     "20,000"
     ],
-    "kind": "png",
-    "file": "i_delly.png",
-    "dur": 40,
-    "x": 800,
-    "y": 760,
-    "size": 360,
-    "sfx": "r_wow.mp3",
-    "sv": 0.45
+    "kind": "ov",
+    "file": "r_gflash.mp4",
+    "dur": 30,
+    "op": 0.9
    },
    {
     "at": [
      "hook",
-     "no"
+     "20,000"
     ],
-    "off": 12,
-    "kind": "png",
-    "file": "e_laugh.png",
-    "dur": 30,
-    "x": 260,
-    "y": 720,
-    "size": 190,
-    "sfx": "r_aww.mp3",
-    "sv": 0.35
-   },
-   {
-    "at": [
-     "main_c"
-    ],
-    "off": 8,
-    "kind": "png",
-    "file": "e_think.png",
-    "dur": 40,
-    "x": 820,
-    "y": 720,
-    "size": 190
-   },
-   {
-    "at": [
-     "main_c"
-    ],
-    "off": 4,
+    "off": 2,
     "kind": "sfx",
-    "file": "r_suspense.mp3",
+    "file": "r_money.mp3",
+    "v": 0.45
+   },
+   {
+    "at": [
+     "hook_b",
+     "maybe"
+    ],
+    "kind": "sfx",
+    "file": "r_fah.mp3",
     "v": 0.4
    },
    {
     "at": [
-     "main_c"
+     "main_b",
+     "RPA"
     ],
-    "off": 75,
+    "kind": "sfx",
+    "file": "r_wow.mp3",
+    "v": 0.35
+   },
+   {
+    "at": [
+     "main_d"
+    ],
+    "kind": "sfx",
+    "file": "r_suspense.mp3",
+    "v": 0.35
+   },
+   {
+    "at": [
+     "main_d",
+     "Justin"
+    ],
+    "off": -12,
     "kind": "sfx",
     "file": "r_riser.mp3",
     "v": 0.3
@@ -136,9 +175,10 @@
   "ask": [
    {
     "at": [
-     "main_c"
+     "main_d",
+     "see"
     ],
-    "text": "Who's your NBA GOAT? \ud83d\udc10"
+    "text": "Hold it or sell it? \ud83e\udd14"
    }
   ]
  }
