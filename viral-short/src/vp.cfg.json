@@ -1,1 +1,130 @@
-{}
+{
+ "tlmate": {
+  "top": "Trevor Lawrence pulled his own teammate",
+  "hl": {
+   "teammate": "#58EE28"
+  },
+  "cta": "",
+  "music": [
+   "goodbye",
+   0
+  ],
+  "musicVol": 0.42,
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "src": "tl_teammate.mp4",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "tints": [
+   [
+    [
+     "main",
+     "gold"
+    ],
+    "G"
+   ],
+   [
+    [
+     "main",
+     "glove"
+    ],
+    "R"
+   ],
+   [
+    [
+     "main_b",
+     "fire"
+    ],
+    "G"
+   ],
+   [
+    [
+     "hook",
+     "changed"
+    ],
+    "R"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "not"
+   ],
+   [
+    "hook",
+    "real"
+   ],
+   [
+    "hook",
+    "Hines"
+   ],
+   [
+    "main",
+    "Prizm"
+   ],
+   [
+    "main",
+    "no"
+   ],
+   [
+    "main",
+    "Josh"
+   ],
+   [
+    "main_b",
+    "rookie"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "real"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "main",
+    "no",
+    3
+   ]
+  ],
+  "streaks": [
+   [
+    "main",
+    "It",
+    1
+   ],
+   [
+    "main_b"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "main",
+     "glove"
+    ],
+    "kind": "png",
+    "file": "e_laugh.png",
+    "dur": 30,
+    "x": 830,
+    "y": 700,
+    "size": 190,
+    "sfx": "r_huh.mp3",
+    "sv": 0.4
+   }
+  ],
+  "ask": [
+   {
+    "at": [
+     "main_b",
+     "fire"
+    ],
+    "text": "Keep it or sell it? \ud83e\udd14"
+   }
+  ]
+ }
+}
