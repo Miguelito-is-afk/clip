@@ -1,0 +1,33 @@
+{
+  "name": "me-editing",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Video editing system: Remotion (React) for compositions + Python/ffmpeg tools for transcripts, cuts and export.",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts",
+    "still": "remotion still src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@react-three/drei": "9.122.0",
+    "@react-three/fiber": "8.18.0",
+    "@react-three/postprocessing": "2.16.6",
+    "@remotion/captions": "4.0.538",
+    "@remotion/cli": "4.0.538",
+    "@remotion/fonts": "4.0.538",
+    "@remotion/install-whisper-cpp": "4.0.538",
+    "@remotion/media-utils": "4.0.538",
+    "@remotion/three": "4.0.538",
+    "postprocessing": "6.39.6",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.538",
+    "three": "0.169.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "@types/three": "0.169.0",
+    "typescript": "7.0.2"
+  }
+}
