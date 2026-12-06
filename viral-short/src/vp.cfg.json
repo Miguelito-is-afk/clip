@@ -1,41 +1,35 @@
 {
- "tlticket": {
-  "top": "Trevor Lawrence signed a ton of these but never had one",
+ "tlpen": {
+  "top": "Peyton Manning told Trevor Lawrence the same thing",
   "hl": {
-   "never": "#FF2A2A"
+   "Peyton": "#58EE28",
+   "Manning": "#58EE28"
   },
   "cta": "",
   "music": [
    "goodbye",
-   40
+   10
   ],
-  "musicVol": 0.41,
+  "musicVol": 0.4,
   "intro": true,
   "hardcut": true,
   "cutSfx": "flash.mp3",
-  "src": "tl_ticket.mp4",
+  "src": "tl_tauto.mp4",
   "ctaAt": null,
   "track": "",
   "calls": [],
   "tints": [
    [
     [
-     "hook",
-     "never"
-    ],
-    "R"
-   ],
-   [
-    [
-     "main_b",
-     "signed"
+     "main",
+     "goated"
     ],
     "G"
    ],
    [
     [
-     "main_c",
-     "me"
+     "hook_b",
+     "Peyton"
     ],
     "G"
    ]
@@ -44,58 +38,54 @@
   "punch": [
    [
     "hook",
-    "signed"
+    "told"
    ],
    [
-    "hook",
-    "ton"
-   ],
-   [
-    "main",
-    "gift"
+    "hook_b",
+    "Manning"
    ],
    [
     "main",
-    "two"
+    "awesome"
+   ],
+   [
+    "main",
+    "sick"
+   ],
+   [
+    "main",
+    "pen"
    ],
    [
     "main_b",
-    "ticket"
+    "look"
    ],
    [
-    "main_b2",
-    "national"
-   ],
-   [
-    "main_b2",
-    "MVP"
-   ],
-   [
-    "main_b2",
-    "signature"
-   ],
-   [
-    "main_b2",
-    "Clemson"
+    "main_b",
+    "big"
    ],
    [
     "main_c",
-    "sweet"
+    "autos"
    ],
    [
     "main_c",
-    "Thank"
+    "beautiful"
+   ],
+   [
+    "main_c",
+    "goated"
    ]
   ],
   "blowouts": [
    [
-    "main_c",
-    "me"
+    "hook_b",
+    "Peyton"
    ]
   ],
   "blackFlash": [
    [
-    "main_b2"
+    "main_c"
    ]
   ],
   "streaks": [
@@ -103,14 +93,24 @@
     "main_b"
    ],
    [
-    "main_c"
+    "main_c",
+    "Every"
    ]
   ],
   "extras": [
    {
     "at": [
-     "main_b",
-     "ticket"
+     "main",
+     "goated"
+    ],
+    "kind": "sfx",
+    "file": "r_ding.mp3",
+    "v": 0.4
+   },
+   {
+    "at": [
+     "main_c",
+     "goated"
     ],
     "kind": "ov",
     "file": "r_gflash.mp4",
@@ -119,45 +119,44 @@
    },
    {
     "at": [
-     "main_b",
-     "ticket"
+     "main_c",
+     "goated"
     ],
     "off": 2,
     "kind": "sfx",
-    "file": "r_ding.mp3",
+    "file": "r_correct.mp3",
     "v": 0.4
    },
    {
     "at": [
-     "main_b2",
-     "MVP"
+     "hook_b",
+     "Peyton"
     ],
+    "off": 3,
     "kind": "sfx",
     "file": "r_wow.mp3",
-    "v": 0.3
+    "v": 0.35
    },
    {
     "at": [
-     "main_c",
-     "Thank"
+     "main_b",
+     "look"
     ],
     "kind": "png",
-    "file": "e_heart.png",
-    "dur": 18,
+    "file": "e_think.png",
+    "dur": 30,
     "x": 820,
-    "y": 700,
-    "size": 170,
-    "sfx": "r_aww.mp3",
-    "sv": 0.3
+    "y": 720,
+    "size": 170
    }
   ],
   "ask": [
    {
     "at": [
      "main_c",
-     "So"
+     "Every"
     ],
-    "text": "What would you gift Trevor? \ud83c\udf81"
+    "text": "Best autograph in the NFL? \u270d\ufe0f"
    }
   ]
  }
