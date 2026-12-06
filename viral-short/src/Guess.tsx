@@ -248,7 +248,7 @@ export const Guess: React.FC<{edit: string}> = ({edit}) => {
           {ASKS[askI].text}
         </div></div>; })()}
     {/* campaign watermark: whole video, drawn last so nothing ever covers it */}
-    {cfg.wm && <Img src={staticFile(`res/${cfg.wm.file}`)} style={{position: 'absolute', left: cfg.wm.x, top: cfg.wm.y, width: cfg.wm.w}} />}
+    {cfg.wm && <Img src={staticFile(`res/${cfg.wm.file}`)} style={{position: 'absolute', left: cfg.wm.x, top: cfg.wm.y + (cfg.wm.y >= BOX_TOP && cfg.wm.y < BOX_BOTTOM ? top - BOX_TOP : 0), width: cfg.wm.w}} />}
     {cfg.fadeWhite && f < cfg.fadeWhite && <AbsoluteFill style={{background: '#fff', opacity: interpolate(f, [0, cfg.fadeWhite], [0.9, 0], clamp)}} />}
     {/* origAudio: campaign allows original audio only (no music, no SFX) */}
     {!cfg.origAudio && <Audio src={staticFile(`res/${cfg.musicFile ?? 'goodbye'}.mp3`)} startFrom={cfg.music * fps} volume={cfg.musicVol ?? 0.09} loop />}

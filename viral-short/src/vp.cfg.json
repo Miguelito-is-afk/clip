@@ -1,357 +1,494 @@
 {
- "tltravel": {
-  "top": "Trevor Lawrence's honest first take on his wig superfans",
-  "hl": {
-   "honest": "#FF2A2A"
-  },
+ "spmom": {
   "cta": "",
-  "music": [
-   "goodbye",
-   50
-  ],
-  "musicVol": 0.38,
   "intro": true,
   "hardcut": true,
   "cutSfx": "flash.mp3",
-  "src": "tl_travel.mp4",
   "ctaAt": null,
   "track": "",
   "calls": [],
+  "rizz": [],
+  "blurOff": [
+   [
+    0,
+    99999
+   ]
+  ],
+  "wm": {
+   "file": "wm_aspire.png",
+   "x": 22,
+   "y": 432,
+   "w": 354
+  },
+  "musicVol": 0.3,
+  "src": "sp_mom.mp4",
+  "music": [
+   "einaudi_n",
+   35
+  ],
+  "noSkull": true,
+  "top": "Speed streamed in secret at 15\u2026 until his mom found out",
+  "hl": {
+   "found": "#FF2A2A",
+   "out": "#FF2A2A"
+  },
   "tints": [
    [
     [
-     "hook",
-     "whack"
+     "main_b",
+     "internet"
     ],
     "R"
    ],
    [
     [
-     "main",
-     "Everybody"
-    ],
-    "G"
-   ],
-   [
-    [
      "main_d",
-     "funny"
+     "here"
     ],
     "G"
    ]
   ],
-  "rizz": [],
   "punch": [
    [
     "hook",
-    "first"
-   ],
-   [
-    "hook",
-    "dude"
+    "reason"
    ],
    [
     "main",
-    "biggest"
+    "secret"
    ],
    [
     "main",
-    "Traveling"
-   ],
-   [
-    "main",
-    "us"
+    "15"
    ],
    [
     "main_b",
-    "follow"
+    "find"
    ],
    [
     "main_b",
-    "algorithm"
+    "doing",
+    1
    ],
    [
     "main_c",
-    "second"
+    "$20"
    ],
    [
     "main_c",
-    "obviously"
+    "paycheck"
    ],
    [
     "main_d",
-    "pretty"
+    "moved"
+   ],
+   [
+    "main_d",
+    "streaming"
    ]
   ],
   "blowouts": [
    [
     "main_d",
-    "funny"
+    "here"
    ]
   ],
-  "blackFlash": [
-   [
-    "hook",
-    "whack"
-   ]
-  ],
+  "blackFlash": [],
   "streaks": [
    [
-    "main_b"
+    "main_c"
    ],
    [
-    "main_c"
+    "main_d"
    ]
   ],
   "extras": [
    {
     "at": [
-     "hook",
-     "whack"
+     "main_c",
+     "paycheck"
     ],
-    "off": 6,
-    "kind": "sfx",
-    "file": "r_fah.mp3",
-    "v": 0.4
-   },
-   {
-    "at": [
-     "hook",
-     "whack"
-    ],
-    "off": 10,
     "kind": "png",
-    "file": "e_laugh.png",
+    "file": "e_sob.png",
     "dur": 34,
-    "x": 820,
-    "y": 700,
-    "size": 200,
-    "sfx": "r_ayo.mp3",
-    "sv": 0.3
-   },
-   {
-    "at": [
-     "main",
-     "us"
-    ],
-    "kind": "sfx",
-    "file": "r_suspense.mp3",
-    "v": 0.3
+    "x": 830,
+    "y": 760,
+    "size": 190
    },
    {
     "at": [
      "main_b",
-     "Instagram"
+     "whoa"
     ],
     "kind": "sfx",
     "file": "r_huh.mp3",
-    "v": 0.35
-   },
-   {
-    "at": [
-     "main_d",
-     "funny"
-    ],
-    "kind": "sfx",
-    "file": "r_correct.mp3",
-    "v": 0.4
+    "v": 0.25
    }
   ],
   "ask": [
    {
     "at": [
-     "main_c",
-     "second"
+     "main_d",
+     "dad"
     ],
-    "text": "Would you wear the wig? \ud83d\udc80"
+    "text": "Would your parents let you? \ud83e\udd14"
    }
   ]
  },
- "tltraveldz": {
-  "top": "Trevor Lawrence on his wig superfans",
-  "hl": {
-   "wig": "#FF1A1A",
-   "superfans": "#FF1A1A"
-  },
+ "spfame": {
   "cta": "",
-  "music": [
-   "goodbye",
-   50
-  ],
-  "musicVol": 0.38,
   "intro": true,
   "hardcut": true,
   "cutSfx": "flash.mp3",
-  "src": "tl_travel_se.mp4",
   "ctaAt": null,
   "track": "",
   "calls": [],
+  "rizz": [],
+  "blurOff": [
+   [
+    0,
+    99999
+   ]
+  ],
+  "wm": {
+   "file": "wm_aspire.png",
+   "x": 22,
+   "y": 432,
+   "w": 354
+  },
+  "musicVol": 0.3,
+  "src": "sp_fame.mp4",
+  "music": [
+   "interstellar_n",
+   140
+  ],
+  "noSkull": true,
+  "top": "Millions watch Speed\u2026 then he\u2019s alone in his hotel room",
+  "hl": {
+   "alone": "#FF2A2A"
+  },
   "tints": [
    [
     [
-     "hook",
-     "whack"
+     "main_c",
+     "Boom"
     ],
     "R"
    ],
    [
     [
-     "main",
-     "Everybody"
-    ],
-    "G"
-   ],
-   [
-    [
-     "main_d",
-     "funny"
+     "main_e",
+     "Indonesia"
     ],
     "G"
    ]
   ],
-  "rizz": [],
   "punch": [
    [
     "hook",
-    "first"
-   ],
-   [
-    "hook",
-    "dude"
-   ],
-   [
-    "main",
-    "biggest"
-   ],
-   [
-    "main",
-    "Traveling"
-   ],
-   [
-    "main",
-    "us"
+    "mirror"
    ],
    [
     "main_b",
-    "follow"
+    "gum"
    ],
    [
     "main_b",
-    "algorithm"
+    "restaurant"
    ],
    [
     "main_c",
-    "second"
+    "one"
    ],
    [
     "main_c",
-    "obviously"
+    "dominoes"
    ],
    [
     "main_d",
-    "pretty"
-   ]
-  ],
-  "blowouts": [
+    "earth"
+   ],
    [
-    "main_d",
-    "funny"
+    "main_e",
+    "all"
    ]
   ],
-  "blackFlash": [
-   [
-    "hook",
-    "whack"
-   ]
-  ],
+  "blowouts": [],
+  "blackFlash": [],
   "streaks": [
    [
-    "main_b"
+    "main_d"
    ],
    [
-    "main_c"
+    "main_e"
    ]
   ],
   "extras": [
    {
     "at": [
-     "hook",
-     "whack"
+     "main_c",
+     "Boom"
     ],
-    "off": 6,
-    "kind": "sfx",
-    "file": "r_fah.mp3",
-    "v": 0.4
-   },
-   {
-    "at": [
-     "hook",
-     "whack"
-    ],
-    "off": 10,
+    "off": 18,
     "kind": "png",
     "file": "e_laugh.png",
-    "dur": 34,
-    "x": 820,
+    "dur": 40,
+    "x": 830,
     "y": 700,
-    "size": 200,
-    "sfx": "r_ayo.mp3",
-    "sv": 0.3
-   },
-   {
-    "at": [
-     "main",
-     "us"
-    ],
-    "kind": "sfx",
-    "file": "r_suspense.mp3",
-    "v": 0.3
-   },
-   {
-    "at": [
-     "main_b",
-     "Instagram"
-    ],
-    "kind": "sfx",
-    "file": "r_huh.mp3",
-    "v": 0.35
-   },
-   {
-    "at": [
-     "main_d",
-     "funny"
-    ],
-    "kind": "sfx",
-    "file": "r_correct.mp3",
-    "v": 0.4
+    "size": 190,
+    "sfx": "r_wow.mp3",
+    "sv": 0.22
    }
   ],
   "ask": [
    {
     "at": [
-     "main_c",
-     "second"
+     "main_e",
+     "Indonesia"
     ],
-    "text": "Would you wear the wig? \ud83d\udc80"
+    "text": "Would you trade it for fame? \ud83e\udd14"
+   }
+  ]
+ },
+ "spmoney": {
+  "cta": "",
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "rizz": [],
+  "blurOff": [
+   [
+    0,
+    99999
+   ]
+  ],
+  "wm": {
+   "file": "wm_aspire.png",
+   "x": 22,
+   "y": 432,
+   "w": 354
+  },
+  "musicVol": 0.3,
+  "src": "sp_money.mp4",
+  "music": [
+   "chess_n",
+   2.4
+  ],
+  "top": "Speed made six figures at 15\u2026 and bought just 2 cars",
+  "hl": {
+   "six": "#58EE28",
+   "figures": "#58EE28"
+  },
+  "tints": [
+   [
+    [
+     "main_b",
+     "six"
+    ],
+    "G"
+   ],
+   [
+    [
+     "main_f",
+     "house"
+    ],
+    "G"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "turn"
+   ],
+   [
+    "main",
+    "15"
+   ],
+   [
+    "main_c",
+    "PC"
+   ],
+   [
+    "main_d",
+    "two"
+   ],
+   [
+    "main_d",
+    "drive"
+   ],
+   [
+    "main_e",
+    "tours"
+   ],
+   [
+    "main_e",
+    "content"
+   ],
+   [
+    "main_f",
+    "mom"
+   ],
+   [
+    "main_f",
+    "dad"
+   ]
+  ],
+  "blowouts": [],
+  "blackFlash": [],
+  "streaks": [
+   [
+    "main_c"
+   ],
+   [
+    "main_e"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "main_b",
+     "six"
+    ],
+    "off": 4,
+    "kind": "sfx",
+    "file": "r_money.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "main_f",
+     "house"
+    ],
+    "kind": "png",
+    "file": "e_heart.png",
+    "dur": 34,
+    "x": 830,
+    "y": 760,
+    "size": 180,
+    "sfx": "r_aww.mp3",
+    "sv": 0.22
    }
   ],
-  "style": "deadzzz",
-  "noSkull": true,
-  "capChunk": 3,
-  "capSize": 60,
-  "topSize": 54,
-  "capHl": {
-   "whack": "#FF1A1A",
-   "first": "#FFB020",
-   "biggest": "#2E9BFF",
-   "fans": "#2E9BFF",
-   "traveling": "#3BE83B",
-   "trevors": "#3BE83B",
-   "algorithm": "#E81CE8",
-   "instagram": "#E81CE8",
-   "second": "#FFB020",
-   "funny": "#3BE83B",
-   "dude": "#FF1A1A"
-  }
+  "ask": [
+   {
+    "at": [
+     "main_f",
+     "dad"
+    ],
+    "text": "What would you buy first? \ud83d\udcb8"
+   }
+  ]
+ },
+ "spsubs": {
+  "cta": "",
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "rizz": [],
+  "blurOff": [
+   [
+    0,
+    99999
+   ]
+  ],
+  "wm": {
+   "file": "wm_aspire.png",
+   "x": 22,
+   "y": 432,
+   "w": 354
+  },
+  "musicVol": 0.3,
+  "src": "sp_subs.mp4",
+  "music": [
+   "monkeys_n",
+   0.5
+  ],
+  "top": "Speed hit 1 million subscribers in one week at 16",
+  "hl": {
+   "one": "#58EE28",
+   "week": "#58EE28"
+  },
+  "tints": [
+   [
+    [
+     "main",
+     "week"
+    ],
+    "G"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "back"
+   ],
+   [
+    "hook",
+    "happening"
+   ],
+   [
+    "main",
+    "million"
+   ],
+   [
+    "main",
+    "16"
+   ],
+   [
+    "main",
+    "fast"
+   ]
+  ],
+  "blowouts": [
+   [
+    "main",
+    "week"
+   ]
+  ],
+  "blackFlash": [],
+  "streaks": [],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "back"
+    ],
+    "off": 6,
+    "kind": "png",
+    "file": "e_laugh.png",
+    "dur": 36,
+    "x": 830,
+    "y": 720,
+    "size": 190,
+    "sfx": "r_ayo.mp3",
+    "sv": 0.2
+   },
+   {
+    "at": [
+     "main",
+     "week"
+    ],
+    "off": 6,
+    "kind": "sfx",
+    "file": "r_wow.mp3",
+    "v": 0.25
+   }
+  ],
+  "ask": [
+   {
+    "at": [
+     "main",
+     "week",
+     1
+    ],
+    "text": "How fast did you hit 1k? \ud83d\udc40"
+   }
+  ]
  }
 }
