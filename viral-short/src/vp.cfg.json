@@ -1,21 +1,20 @@
 {
- "tlpeyton": {
-  "top": "Who Trevor Lawrence calls when it's not going well",
+ "tlplaybook": {
+  "top": "How big is Trevor Lawrence's NFL playbook?",
   "hl": {
-   "not": "#FF2A2A",
-   "going": "#FF2A2A",
-   "well": "#FF2A2A"
+   "NFL": "#3BE83B",
+   "playbook?": "#3BE83B"
   },
   "cta": "",
   "music": [
    "goodbye",
-   20
+   0
   ],
   "musicVol": 0.4,
   "intro": true,
   "hardcut": true,
   "cutSfx": "flash.mp3",
-  "src": "tl_peyton.mp4",
+  "src": "tl_playbook.mp4",
   "ctaAt": null,
   "track": "",
   "calls": [],
@@ -23,21 +22,14 @@
    [
     [
      "hook",
-     "interceptions"
-    ],
-    "R"
-   ],
-   [
-    [
-     "main",
-     "relationship"
+     "hundreds"
     ],
     "G"
    ],
    [
     [
      "main_b",
-     "one"
+     "OTAs"
     ],
     "G"
    ]
@@ -46,140 +38,115 @@
   "punch": [
    [
     "hook",
-    "challenges"
+    "installing"
    ],
    [
     "hook",
-    "Indy"
+    "entire"
    ],
    [
     "hook",
-    "led"
+    "hundreds"
    ],
    [
     "hook",
-    "interceptions"
+    "plays"
    ],
    [
     "main",
-    "real"
+    "playbook"
    ],
    [
     "main",
-    "relationship"
-   ],
-   [
-    "main",
-    "text"
-   ],
-   [
-    "main",
-    "great"
+    "week"
    ],
    [
     "main_b",
-    "look"
+    "offense"
    ],
    [
     "main_b",
-    "call"
+    "whole"
    ],
    [
     "main_b",
-    "one"
+    "OTAs"
    ],
    [
-    "main_c",
-    "rookie"
+    "main_b",
+    "own"
    ],
    [
-    "main_c",
-    "not"
-   ],
-   [
-    "main_c",
-    "perspective"
+    "main_b",
+    "training"
    ]
   ],
   "blowouts": [
    [
     "hook",
-    "interceptions"
+    "hundreds"
    ]
   ],
   "blackFlash": [
    [
-    "main_c"
+    "main_b"
    ]
   ],
   "streaks": [
    [
-    "main_b"
-   ],
-   [
-    "main_c",
-    "during"
+    "main_b",
+    "so"
    ]
   ],
   "extras": [
    {
     "at": [
      "hook",
-     "interceptions"
+     "hundreds"
     ],
-    "off": 4,
     "kind": "sfx",
-    "file": "r_fah.mp3",
+    "file": "r_shock.mp3",
     "v": 0.35
    },
    {
     "at": [
      "hook",
-     "interceptions"
+     "plays"
     ],
-    "off": 10,
+    "off": 6,
     "kind": "png",
-    "file": "e_laugh.png",
-    "dur": 34,
+    "file": "e_think.png",
+    "dur": 28,
     "x": 820,
     "y": 700,
-    "size": 200
+    "size": 180
    },
    {
     "at": [
      "main",
-     "relationship"
+     "week"
     ],
     "kind": "sfx",
-    "file": "r_wow.mp3",
+    "file": "r_suspense.mp3",
     "v": 0.3
    },
    {
     "at": [
      "main_b",
-     "one"
+     "same"
     ],
     "kind": "sfx",
-    "file": "r_correct.mp3",
-    "v": 0.4
-   },
-   {
-    "at": [
-     "main_c",
-     "not"
-    ],
-    "kind": "sfx",
-    "file": "r_suspense.mp3",
-    "v": 0.3
+    "file": "r_ding.mp3",
+    "v": 0.35
    }
   ],
   "ask": [
    {
     "at": [
      "main_b",
-     "He"
+     "because"
     ],
-    "text": "Who would YOU call? \ud83d\udcde"
+    "text": "Could YOU learn it in 3 months? \ud83e\udde0"
    }
   ]
  }

@@ -67,6 +67,7 @@ export const Guess: React.FC<{edit: string}> = ({edit}) => {
   const BOX_TOP = cfg.full ? 0 : cfg.boxTop ?? BOX_TOP0, BOX_BOTTOM = cfg.full ? 1920 : cfg.boxBottom ?? BOX_BOTTOM0, BOX_H = BOX_BOTTOM - BOX_TOP, K = BOX_H / 1080;
   const START = SCENES.reduce<Record<string, number>>((m, s, i) => { m[s.id] = i ? m[SCENES[i - 1].id] + SCENES[i - 1].durationInFrames : 0; return m; }, {});
   const END = SCENES.reduce((a, s) => a + s.durationInFrames, 0);
+  const CUT = SCENES.find((s, i) => i > 0 && !s.id.startsWith('hook'));   // hard cut = first scene after the (possibly multi-part) hook
   const xat = (e: {at: Ref; off?: number}) => at(e.at) + (e.off ?? 0);
   const at = ([id, word, nth = 0]: Ref) => {
     if (!word) return START[id];
@@ -101,7 +102,7 @@ export const Guess: React.FC<{edit: string}> = ({edit}) => {
     if (fi < 16 && !cfg.topStatic) p.push(`brightness(${interpolate(f, [0, 5, 10, 16], [2.5, 1.9, 1.3, 1], clamp)}) contrast(${interpolate(f, [0, 16], [0.75, 1], clamp)})`);
     const s = near(STREAKS, f, 4); if (s !== undefined) p.push(`brightness(${[1.5, 1.3, 1.15, 1.05][s]})`);
     const w = near(BLOW, f, WB.length); if (w !== undefined && WB[w]) p.push(WB[w]);
-    if (cfg.hardcut && SCENES[1]) { const d = f - START[SCENES[1].id]; if (d >= 0 && d < 3) p.push(['brightness(2.4) contrast(0.9)', 'brightness(1.6)', 'brightness(1.15)'][d]); }
+    if (cfg.hardcut && CUT) { const d = f - START[CUT.id]; if (d >= 0 && d < 3) p.push(['brightness(2.4) contrast(0.9)', 'brightness(1.6)', 'brightness(1.15)'][d]); }
     return p.join(' ');
   })();
   const pu = near(PUNCH, f, 12), punch = pu === undefined ? 1 : interpolate(pu, [0, 2, 12], [1.13, 1.11, 1], clamp);
@@ -147,7 +148,7 @@ export const Guess: React.FC<{edit: string}> = ({edit}) => {
     ...SCENES.filter((s) => (s as SceneConfig & {rewind?: unknown}).rewind).map((s): [string, number, number] => ['flash.mp3', START[s.id], 0.45]),
     ...callStarts.map((t): [string, number, number] => ['flash.mp3', t, 0.4]),
     ...(cfg.teaser ? [['shock.mp3', at(cfg.teaser.until), 0.55] as [string, number, number]] : []),
-    ...(cfg.hardcut && SCENES[1] ? [[cfg.cutSfx ?? 'flash.mp3', START[SCENES[1].id], 0.45] as [string, number, number]] : []),
+    ...(cfg.hardcut && CUT ? [[cfg.cutSfx ?? 'flash.mp3', START[CUT.id], 0.45] as [string, number, number]] : []),
     ...BLACK.map((t): [string, number, number] => ['shock.mp3', t, 0.5]),
     ...TINTS.filter(([, c]) => c === GREEN).map(([t]): [string, number, number] => ['rizz.mp3', t, 0.42]),
     ...RIZZ.map((t): [string, number, number] => ['rizz.mp3', t, 0.42]),
