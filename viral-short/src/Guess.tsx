@@ -15,11 +15,12 @@ import type {SceneConfig} from './clipData';
 const MONT = 'Montserrat';
 loadFont({family: MONT, url: staticFile('res/Montserrat-Black.woff2'), weight: '800'});
 loadFont({family: 'Inter', url: staticFile('res/Inter-Bold.woff2'), weight: '700'});
+loadFont({family: 'LemonMilk', url: staticFile('res/LEMONMILK-Bold.otf'), weight: '700'});
 const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 const BOX_TOP0 = 417, BOX_BOTTOM0 = 1494;
 const GREEN = 'rgb(167,234,4)', RED = 'rgb(244,3,5)';
 type Ref = [string, string?, number?];   // [scene] = scene start, [scene, word, nth] = that word
-type Cfg = {top: string; cta: string; label: string; track: Record<string, number[]>; calls: [number, number, string?][]; tints: [Ref, string][]; rizz: Ref[];
+type Cfg = {style?: 'deadzzz'; capHl?: Record<string, string>; top: string; cta: string; label: string; track: Record<string, number[]>; calls: [number, number, string?][]; tints: [Ref, string][]; rizz: Ref[];
   punch: Ref[]; blowouts: Ref[]; blackFlash: Ref[]; streaks: Ref[]; music: number; loop?: boolean; ctaAt?: Ref; musicVol?: number; subBand?: [number, number]; blurOff?: [number, number][]; musicFile?: string; hl?: Record<string, string>; pushIn?: boolean; src?: string;
   teaser?: {a: number; b: number; x: number; z: number; y: number; until: Ref}; hardcut?: boolean;
   extras?: {at: Ref; kind: 'png' | 'ov' | 'sfx' | 'txt'; file: string; off?: number; color?: string; op?: number; v?: number; dur?: number; x?: number; y?: number; size?: number; sfx?: string; sv?: number}[]; cutSfx?: string;
@@ -30,7 +31,7 @@ export const EDITS: Record<string, Cfg> = {};
 const V5_TRACKS: Record<string, Record<string, number[]>> = {};
 Object.entries({...SB, ...JO, ...VP} as unknown as Record<string, {top: string; hl: Record<string, string>; cta: string; music: [string, number]; ctaAt: Ref; track: string; calls: [number, number, string][];
   tints: [Ref, string][]; rizz: Ref[]; punch: Ref[]; blowouts: Ref[]; blackFlash: Ref[]; streaks: Ref[]; src?: string; teaser?: Cfg['teaser']; hardcut?: boolean; extras?: Cfg['extras']; cutSfx?: string; wm?: Cfg['wm']; topY?: number; topStatic?: boolean; bg?: string; topColor?: string; topFont?: string; capSize?: number; fadeWhite?: number; capChunk?: number; capPill?: boolean; topFade?: number; top2?: {text: string; at: number; dur: number}; steady?: boolean; noFocus?: boolean; topPop?: Ref; topSize?: number; full?: boolean; bf?: number; capY?: number; srcVol?: number; noSkull?: boolean; fxOff?: boolean; trackData?: Record<string, number[]>; sat?: number; raw?: boolean; ask?: Cfg['ask']; progress?: boolean; popMid?: boolean; sub?: string; ctaEnd?: boolean; focus?: Cfg['focus']; origAudio?: boolean; whip?: boolean; capCycle?: boolean; vo?: Cfg['vo']; sfxSwap?: Record<string, string>; boxTop?: number; boxBottom?: number}>).forEach(([id, a]) => {
-  EDITS[id] = {boxTop: a.boxTop, boxBottom: a.boxBottom, sfxSwap: a.sfxSwap, origAudio: a.origAudio, whip: a.whip, capCycle: a.capCycle, vo: a.vo, focus: a.focus, ctaEnd: a.ctaEnd, sub: a.sub, sat: a.sat, raw: a.raw, full: a.full, steady: a.steady, capChunk: a.capChunk, topStatic: a.topStatic, bg: a.bg, topColor: a.topColor, topFont: a.topFont, capSize: a.capSize, fadeWhite: a.fadeWhite, capPill: a.capPill, topFade: a.topFade, top2: a.top2, noFocus: a.noFocus, topPop: a.topPop, topSize: a.topSize, bf: a.bf, capY: a.capY, ask: a.ask, progress: a.progress, popMid: a.popMid, wm: a.wm, topY: a.topY, srcVol: a.srcVol, noSkull: a.noSkull, fxOff: a.fxOff, extras: a.extras, cutSfx: a.cutSfx, hardcut: a.hardcut, teaser: a.teaser, src: a.src, subBand: a.src ? [1, 0] : undefined, top: a.top, hl: a.hl, cta: a.cta, label: '', track: a.trackData ?? V5_TRACKS[a.track] ?? {}, music: a.music[1], musicFile: a.music[0], musicVol: (a as {musicVol?: number}).musicVol ?? 0.53, loop: !(a as {intro?: boolean}).intro, pushIn: true,
+  EDITS[id] = {style: (a as {style?: 'deadzzz'}).style, capHl: (a as {capHl?: Record<string, string>}).capHl, boxTop: a.boxTop, boxBottom: a.boxBottom, sfxSwap: a.sfxSwap, origAudio: a.origAudio, whip: a.whip, capCycle: a.capCycle, vo: a.vo, focus: a.focus, ctaEnd: a.ctaEnd, sub: a.sub, sat: a.sat, raw: a.raw, full: a.full, steady: a.steady, capChunk: a.capChunk, topStatic: a.topStatic, bg: a.bg, topColor: a.topColor, topFont: a.topFont, capSize: a.capSize, fadeWhite: a.fadeWhite, capPill: a.capPill, topFade: a.topFade, top2: a.top2, noFocus: a.noFocus, topPop: a.topPop, topSize: a.topSize, bf: a.bf, capY: a.capY, ask: a.ask, progress: a.progress, popMid: a.popMid, wm: a.wm, topY: a.topY, srcVol: a.srcVol, noSkull: a.noSkull, fxOff: a.fxOff, extras: a.extras, cutSfx: a.cutSfx, hardcut: a.hardcut, teaser: a.teaser, src: a.src, subBand: a.src ? [1, 0] : undefined, top: a.top, hl: a.hl, cta: a.cta, label: '', track: a.trackData ?? V5_TRACKS[a.track] ?? {}, music: a.music[1], musicFile: a.music[0], musicVol: (a as {musicVol?: number}).musicVol ?? 0.53, loop: !(a as {intro?: boolean}).intro, pushIn: true,
     ctaAt: a.ctaAt, calls: a.calls, tints: a.tints.map(([r, c]) => [r, c === 'G' ? GREEN : RED] as [Ref, string]), rizz: a.rizz, punch: a.punch,
     blowouts: a.blowouts, blackFlash: a.blackFlash, streaks: a.streaks};
 });
@@ -44,6 +45,11 @@ const WB = ['brightness(1.75) contrast(1.45) saturate(1.25)', 'brightness(1.85) 
   'brightness(2.6) contrast(2.4) saturate(1.4)', 'brightness(2.6) contrast(2.4) saturate(1.4)', 'brightness(2.4) contrast(2.2) saturate(1.3)'];
 const SWEAR = /^(fuck|shit|bitch|ass|asshole|damn|dick|pussy|cunt|nigg|bastard|motherfuck|bullshit)/i;
 const star = (w: string) => w.replace(/[A-Za-z']+/g, (m) => SWEAR.test(m) ? m[0] + '*'.repeat(m.length - 1) : m);
+// Deadzzz style (vipfx / SE presets): Lemon Milk Bold caps, same-colour neon glow, dark drop shadow, elastic pop-in per word.
+const DZ = 'LemonMilk';
+const dzGlow = (c: string) => `0 0 3px ${c}, 0 0 10px ${c}, 0 0 22px ${c}, 4px 3px 5px rgba(0,0,0,0.7)`;
+const dzKey = (w: string) => w.toLowerCase().replace(/[^a-z0-9$%']/g, '');
+const dzPop = (k: number) => interpolate(k, [0, 3, 6, 9], [1.39, 0.97, 1.03, 1], clamp);
 const near = (list: number[], f: number, len: number) => list.map((t) => f - t).find((d) => d >= 0 && d < len);
 
 const Callout: React.FC<{x: number; y: number; r: number; k: number; label: string}> = ({x, y, r, k, label}) => {
@@ -128,7 +134,7 @@ export const Guess: React.FC<{edit: string}> = ({edit}) => {
   // caption word
   const words = SCENES.flatMap((s) => s.words.map((w) => ({...w, at: START[s.id] + w.startFrame, end: START[s.id] + w.endFrame, sceneEnd: START[s.id] + s.durationInFrames})));
   let wi = -1; words.forEach((w, j) => { if (f >= w.at) wi = j; });
-  const word = wi >= 0 && f < words[wi].sceneEnd && f < Math.max(words[wi].end, words[wi].at + 2) ? words[wi] : null;
+  const word = wi >= 0 && f < words[wi].sceneEnd && f < Math.max(words[wi].end + (cfg.style === 'deadzzz' ? 8 : 0), words[wi].at + 2) ? words[wi] : null;
   // capChunk (viral refs 2026-11-22): 2-4 word phrase captions, the word being said in colour; chunk breaks at punctuation / scene change
   const CH: number[] = []; { let c = 0, n = 0; words.forEach((w, j) => { if (j > 0 && (n >= (cfg.capChunk ?? 1) || /[.,?!…]$/.test(words[j - 1].word) || words[j - 1].sceneEnd !== w.sceneEnd)) { c++; n = 0; } CH.push(c); n++; }); }
   const chunk = word && cfg.capChunk ? words.map((w, j) => ({...w, j})).filter((w) => CH[w.j] === CH[wi]) : null;
@@ -203,11 +209,16 @@ export const Guess: React.FC<{edit: string}> = ({edit}) => {
         <div style={{fontFamily: MONT, fontWeight: 800, fontSize: 170, color: '#fff', WebkitTextStroke: '8px #000', paintOrder: 'stroke fill', transform: `translateX(${-lf * 6}px)`, opacity: 0.92}}>◀◀</div>
       </AbsoluteFill>}
     </div>
-    <div style={{position: 'absolute', left: 0, width: 1080, opacity: cfg.topFade ? interpolate(f, [cfg.topFade * 30 - 9, cfg.topFade * 30], [1, 0], clamp) : 1, ...(cfg.topY ? {top: cfg.topY} : {bottom: 1920 - top + 3}), display: 'flex', justifyContent: 'center'}}>
+    {cfg.style !== 'deadzzz' && <div style={{position: 'absolute', left: 0, width: 1080, opacity: cfg.topFade ? interpolate(f, [cfg.topFade * 30 - 9, cfg.topFade * 30], [1, 0], clamp) : 1, ...(cfg.topY ? {top: cfg.topY} : {bottom: 1920 - top + 3}), display: 'flex', justifyContent: 'center'}}>
       <div style={{fontFamily: cfg.topFont ?? MONT, fontWeight: 700, fontSize: cfg.topSize ?? 58, lineHeight: `${Math.round((cfg.topSize ?? 58) * 1.12)}px`, color: 'white', textAlign: 'center', maxWidth: 940, transform: `scale(${topPopK})`, ...(cfg.topY ? {WebkitTextStroke: '7px #000', paintOrder: 'stroke fill', textShadow: '0 3px 8px rgba(0,0,0,0.7)'} : {})}}>
         {TOP.split(' ').slice(0, -1).map((w, i) => <span key={i} style={{color: cfg.hl?.[w] ?? (TOP === cfg.top ? (cfg.topColor ?? 'white') : '#FFE14A')}}>{w} </span>)}<span style={{whiteSpace: 'nowrap', color: cfg.hl?.[TOP.split(' ').pop()!] ?? (TOP === cfg.top ? (cfg.topColor ?? 'white') : '#FFE14A')}}>{TOP.split(' ').pop()}{!cfg.noSkull && <Img src={staticFile('res/skull.png')} style={{width: 50, height: 50, verticalAlign: '-6px', marginLeft: 4}} />}</span>
       </div>
-    </div>
+    </div>}
+    {cfg.style === 'deadzzz' && <div style={{position: 'absolute', left: 40, width: 1000, bottom: 1920 - top + 14, display: 'flex', justifyContent: 'center', transform: `scale(${dzPop(f) * topPopK})`}}>
+      <div style={{fontFamily: DZ, fontWeight: 700, fontSize: cfg.topSize ?? 50, lineHeight: 1.18, letterSpacing: '0.05em', textTransform: 'uppercase', textAlign: 'center', color: '#fff'}}>
+        {TOP.split(' ').map((w, i) => { const c = cfg.hl?.[w] ?? '#FFFFFF'; return <span key={i} style={{color: c, textShadow: dzGlow(c === '#FFFFFF' ? 'rgba(255,255,255,0.75)' : c)}}>{w} </span>; })}
+      </div>
+    </div>}
     {cfg.popMid && (cfg.extras ?? []).filter((e) => e.kind === 'png' || e.kind === 'txt').map((e, i) => { const t0 = xat(e), d = e.dur ?? 30, k = f - t0; if (k < 0 || k >= d) return null;
       // small -> big pop in the middle of the box, a little see-through, with 3 expanding echo rings of the same emoji
       const grow = (q: number) => interpolate(q, [0, 7, 10, 13], [0.15, 1.12, 0.96, 1], clamp), sz = e.size ?? 300, fade = k > d - 7 ? (d - k) / 7 : 1;
@@ -222,7 +233,11 @@ export const Guess: React.FC<{edit: string}> = ({edit}) => {
       const sc = k < 6 ? interpolate(k, [0, 3, 6], [0.2, 1.25, 1], clamp) : 1, op = k > d - 6 ? (d - k) / 6 : 1, sz = e.size ?? 210;
       return <Img key={'png' + i} src={staticFile(`res/${e.file}`)} style={{position: 'absolute', left: (e.x ?? 800) - sz / 2, top: (e.y ?? 880) - sz / 2, width: sz, height: sz, objectFit: 'contain', opacity: op, transform: `scale(${sc}) rotate(${8 * Math.sin(k / 3)}deg)`, filter: 'drop-shadow(0 6px 10px rgba(0,0,0,0.5))'}} />; })}
     {word && (word as {spk?: string}).spk && <div style={{position: 'absolute', left: 0, width: 1080, top: 985, textAlign: 'center'}}><span style={{fontFamily: MONT, fontWeight: 800, fontSize: 34, color: '#fff', background: (word as {spk?: string}).spk === 'HER' ? '#FF4F9A' : (word as {spk?: string}).spk === 'HIM' ? '#2F8CFF' : '#F28C28', borderRadius: 10, padding: '2px 14px'}}>{(word as {spk?: string}).spk}</span></div>}
-    {word && <div style={{position: 'absolute', left: 0, width: 1080, top: cfg.capY ?? 1060, textAlign: 'center', ...(wk < 2 ? {transform: `scaleX(${wk === 0 ? 1.35 : 1.15})`, filter: `blur(${wk === 0 ? 5 : 2.5}px)`, opacity: 0.85} : {})}}>
+    {word && cfg.style === 'deadzzz' && <div style={{position: 'absolute', left: 50, width: 980, top: (cfg.capY ?? 1060) - 10, textAlign: 'center', fontFamily: DZ, fontWeight: 700, fontSize: cfg.capSize ?? 58, lineHeight: 1.2, letterSpacing: '0.05em', textTransform: 'uppercase'}}>
+      {(chunk ?? [{...word, j: wi}]).filter((w) => w.j <= wi).map((w) => { const k = f - w.at, c = cfg.capHl?.[dzKey(w.word)] ?? '#FFFFFF';
+        return <span key={w.j} style={{display: 'inline-block', marginRight: '0.3em', color: c, textShadow: dzGlow(c === '#FFFFFF' ? 'rgba(255,255,255,0.75)' : c), transform: `scale(${dzPop(k)})`, opacity: Math.min(1, (k + 1) / 2), filter: k < 2 ? 'blur(2px)' : undefined}}>{star(w.word)}</span>; })}
+    </div>}
+    {word && cfg.style !== 'deadzzz' && <div style={{position: 'absolute', left: 0, width: 1080, top: cfg.capY ?? 1060, textAlign: 'center', ...(wk < 2 ? {transform: `scaleX(${wk === 0 ? 1.35 : 1.15})`, filter: `blur(${wk === 0 ? 5 : 2.5}px)`, opacity: 0.85} : {})}}>
       <span style={cfg.capCycle ? {fontFamily: MONT, fontWeight: 900, fontSize: cfg.capSize ?? (cfg.capChunk ? 64 : 80), ...(cfg.capChunk ? {display: 'inline-block', maxWidth: 900, lineHeight: 1.15} : {}), ...(cfg.capPill ? {background: 'rgba(0,0,0,0.62)', borderRadius: 22, padding: '8px 26px 12px', WebkitTextStroke: '12px #000'} : {}), color: ['#2EE8F2', '#3BE83B', '#FFE14A', '#FFFFFF'][wi % 4], WebkitTextStroke: '10px #000', paintOrder: 'stroke fill', textShadow: '0 4px 10px rgba(0,0,0,0.75)', textTransform: 'uppercase'} : {fontFamily: MONT, fontWeight: 800, fontSize: 68, color: '#FFFFFF', WebkitTextStroke: '7px #000', paintOrder: 'stroke fill', textShadow: '0 3px 8px rgba(0,0,0,0.7)'}}>{chunk ? chunk.map((w) => <span key={w.j} style={{color: w.j === wi ? '#3BE83B' : '#FFFFFF'}}>{star(w.word)} </span>) : star(word.word)}</span>
     </div>}
     {(cfg.ctaEnd || (f >= ctaFrom && f < ctaTo)) && <div style={{position: 'absolute', left: 0, width: 1080, top: cfg.ctaEnd ? 1745 : 1250, textAlign: 'center', fontFamily: MONT, fontWeight: 800, fontStyle: 'italic', fontSize: 42, color: '#fff', WebkitTextStroke: '5px #000', paintOrder: 'stroke fill', opacity: cfg.ctaEnd ? 0.8 : Math.min(1, (f - ctaFrom) / 5), ...(cfg.ctaEnd ? {fontSize: 34} : {})}}>{cfg.cta}</div>}

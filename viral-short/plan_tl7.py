@@ -33,6 +33,15 @@ cfg = {'tltravel': {
         {'at': ['main_b', 'Instagram'], 'kind': 'sfx', 'file': 'r_huh.mp3', 'v': 0.35},
         {'at': ['main_d', 'funny'], 'kind': 'sfx', 'file': 'r_correct.mp3', 'v': 0.4}],
     'ask': [{'at': ['main_c', 'second'], 'text': 'Would you wear the wig? 💀'}]}}
+# Deadzzz version (same cut): Lemon Milk neon captions in 3-word lines, SE grade (tools/grade_se.sh), no skull, keyword colours.
+import copy
+gen['tltraveldz'] = gen['tltravel']
+dz = copy.deepcopy(cfg['tltravel'])
+dz.update({'style': 'deadzzz', 'src': 'tl_travel_se.mp4', 'noSkull': True, 'capChunk': 3, 'capSize': 60,
+           'top': 'Trevor Lawrence on his wig superfans', 'hl': {'wig': '#FF1A1A', 'superfans': '#FF1A1A'}, 'topSize': 54,
+           'capHl': {'whack': '#FF1A1A', 'first': '#FFB020', 'biggest': '#2E9BFF', 'fans': '#2E9BFF', 'traveling': '#3BE83B', 'trevors': '#3BE83B',
+                     'algorithm': '#E81CE8', 'instagram': '#E81CE8', 'second': '#FFB020', 'funny': '#3BE83B', 'dude': '#FF1A1A'}})
+cfg['tltraveldz'] = dz
 json.dump(gen, open('src/edits.gen.json', 'w')); json.dump(cfg, open('src/vp.cfg.json', 'w'), indent=1)
 print({k: sum(s['durationInFrames'] for s in v) / 30 for k, v in gen.items()}, 's')
 for s in gen['tltravel']: print(s['id'], ' '.join(w['word'] for w in s['words']))

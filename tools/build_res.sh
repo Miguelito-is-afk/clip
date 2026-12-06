@@ -25,4 +25,5 @@ cp "$R/skull.png" "$O/e_skull.png"; cp "$R/skull.png" "$O/skull.png"; cp "$R/men
 cp "$R/BGSONGS/Trevor Lawrence Audios/Say Goodbye - Lodoni.mp3" "$O/goodbye.mp3"; cp "$R/BGSONGS/yung kai - blue (Lyrics).mp3" "$O/blue.mp3"
 # fonts
 cp public/fonts/Montserrat-Black.woff2 "$O/Montserrat-Black.woff2"; cp public/fonts/inter-latin-700-normal.woff2 "$O/Inter-Bold.woff2"
+cp public/fonts/LEMONMILK-Bold.otf "$O/LEMONMILK-Bold.otf"
 echo "res ok: $(ls "$O" | wc -l) files"

@@ -166,5 +166,192 @@
     "text": "Would you wear the wig? \ud83d\udc80"
    }
   ]
+ },
+ "tltraveldz": {
+  "top": "Trevor Lawrence on his wig superfans",
+  "hl": {
+   "wig": "#FF1A1A",
+   "superfans": "#FF1A1A"
+  },
+  "cta": "",
+  "music": [
+   "goodbye",
+   50
+  ],
+  "musicVol": 0.38,
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "src": "tl_travel_se.mp4",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "tints": [
+   [
+    [
+     "hook",
+     "whack"
+    ],
+    "R"
+   ],
+   [
+    [
+     "main",
+     "Everybody"
+    ],
+    "G"
+   ],
+   [
+    [
+     "main_d",
+     "funny"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "first"
+   ],
+   [
+    "hook",
+    "dude"
+   ],
+   [
+    "main",
+    "biggest"
+   ],
+   [
+    "main",
+    "Traveling"
+   ],
+   [
+    "main",
+    "us"
+   ],
+   [
+    "main_b",
+    "follow"
+   ],
+   [
+    "main_b",
+    "algorithm"
+   ],
+   [
+    "main_c",
+    "second"
+   ],
+   [
+    "main_c",
+    "obviously"
+   ],
+   [
+    "main_d",
+    "pretty"
+   ]
+  ],
+  "blowouts": [
+   [
+    "main_d",
+    "funny"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "hook",
+    "whack"
+   ]
+  ],
+  "streaks": [
+   [
+    "main_b"
+   ],
+   [
+    "main_c"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "whack"
+    ],
+    "off": 6,
+    "kind": "sfx",
+    "file": "r_fah.mp3",
+    "v": 0.4
+   },
+   {
+    "at": [
+     "hook",
+     "whack"
+    ],
+    "off": 10,
+    "kind": "png",
+    "file": "e_laugh.png",
+    "dur": 34,
+    "x": 820,
+    "y": 700,
+    "size": 200,
+    "sfx": "r_ayo.mp3",
+    "sv": 0.3
+   },
+   {
+    "at": [
+     "main",
+     "us"
+    ],
+    "kind": "sfx",
+    "file": "r_suspense.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "main_b",
+     "Instagram"
+    ],
+    "kind": "sfx",
+    "file": "r_huh.mp3",
+    "v": 0.35
+   },
+   {
+    "at": [
+     "main_d",
+     "funny"
+    ],
+    "kind": "sfx",
+    "file": "r_correct.mp3",
+    "v": 0.4
+   }
+  ],
+  "ask": [
+   {
+    "at": [
+     "main_c",
+     "second"
+    ],
+    "text": "Would you wear the wig? \ud83d\udc80"
+   }
+  ],
+  "style": "deadzzz",
+  "noSkull": true,
+  "capChunk": 3,
+  "capSize": 60,
+  "topSize": 54,
+  "capHl": {
+   "whack": "#FF1A1A",
+   "first": "#FFB020",
+   "biggest": "#2E9BFF",
+   "fans": "#2E9BFF",
+   "traveling": "#3BE83B",
+   "trevors": "#3BE83B",
+   "algorithm": "#E81CE8",
+   "instagram": "#E81CE8",
+   "second": "#FFB020",
+   "funny": "#3BE83B",
+   "dude": "#FF1A1A"
+  }
  }
 }
