@@ -1,34 +1,41 @@
 {
- "tltiger": {
-  "top": "Trevor Lawrence got Tiger's game-worn auto",
+ "tlticket": {
+  "top": "Trevor Lawrence signed a ton of these but never had one",
   "hl": {
-   "Tiger's": "#58EE28"
+   "never": "#FF2A2A"
   },
   "cta": "",
   "music": [
    "goodbye",
-   90
+   40
   ],
   "musicVol": 0.41,
   "intro": true,
   "hardcut": true,
   "cutSfx": "flash.mp3",
-  "src": "tl_tiger.mp4",
+  "src": "tl_ticket.mp4",
   "ctaAt": null,
   "track": "",
   "calls": [],
   "tints": [
    [
     [
+     "hook",
+     "never"
+    ],
+    "R"
+   ],
+   [
+    [
      "main_b",
-     "Exquisite"
+     "signed"
     ],
     "G"
    ],
    [
     [
-     "main_d",
-     "Wow"
+     "main_c",
+     "me"
     ],
     "G"
    ]
@@ -37,78 +44,73 @@
   "punch": [
    [
     "hook",
-    "me"
+    "signed"
    ],
    [
     "hook",
-    "golfer"
+    "ton"
    ],
    [
     "main",
-    "toes"
+    "gift"
+   ],
+   [
+    "main",
+    "two"
    ],
    [
     "main_b",
-    "four"
+    "ticket"
    ],
    [
     "main_b2",
-    "Tiger"
+    "national"
+   ],
+   [
+    "main_b2",
+    "MVP"
+   ],
+   [
+    "main_b2",
+    "signature"
+   ],
+   [
+    "main_b2",
+    "Clemson"
    ],
    [
     "main_c",
-    "Patch"
+    "sweet"
    ],
    [
     "main_c",
-    "9.5"
-   ],
-   [
-    "main_d",
-    "Tiger"
-   ],
-   [
-    "main_d",
-    "shirt"
-   ],
-   [
-    "main_d",
-    "glove"
-   ],
-   [
-    "main_d",
-    "cap"
-   ],
-   [
-    "main_d",
-    "package"
+    "Thank"
    ]
   ],
   "blowouts": [
    [
-    "hook",
+    "main_c",
     "me"
    ]
   ],
   "blackFlash": [
    [
-    "main_d"
+    "main_b2"
    ]
   ],
   "streaks": [
    [
-    "main_c"
+    "main_b"
    ],
    [
-    "main_d",
-    "that"
+    "main_c"
    ]
   ],
   "extras": [
    {
     "at": [
-     "main_c",
-     "Patch"
+     "main_b",
+     "ticket"
     ],
     "kind": "ov",
     "file": "r_gflash.mp4",
@@ -117,40 +119,31 @@
    },
    {
     "at": [
-     "main_c",
-     "Patch"
+     "main_b",
+     "ticket"
     ],
     "off": 2,
-    "kind": "sfx",
-    "file": "r_money.mp3",
-    "v": 0.45
-   },
-   {
-    "at": [
-     "main_c",
-     "9.5"
-    ],
     "kind": "sfx",
     "file": "r_ding.mp3",
     "v": 0.4
    },
    {
     "at": [
-     "main_d",
-     "Wow"
+     "main_b2",
+     "MVP"
     ],
     "kind": "sfx",
     "file": "r_wow.mp3",
-    "v": 0.35
+    "v": 0.3
    },
    {
     "at": [
-     "hook",
-     "awesome"
+     "main_c",
+     "Thank"
     ],
     "kind": "png",
     "file": "e_heart.png",
-    "dur": 14,
+    "dur": 18,
     "x": 820,
     "y": 700,
     "size": 170,
@@ -161,10 +154,10 @@
   "ask": [
    {
     "at": [
-     "main_d",
+     "main_c",
      "So"
     ],
-    "text": "Would you ever sell this? \ud83e\udd14"
+    "text": "What would you gift Trevor? \ud83c\udf81"
    }
   ]
  }
