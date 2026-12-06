@@ -1,42 +1,43 @@
 {
- "tlcelly": {
+ "tlgolf": {
   "style": "deadzzz",
   "noSkull": true,
   "capChunk": 3,
   "capSize": 60,
   "topSize": 52,
-  "top": "Trevor Lawrence's next TD celly might be a PSA 10",
+  "top": "Trevor Lawrence picks his dream golf foursome",
   "hl": {
-   "PSA": "#3BE83B",
-   "10": "#3BE83B",
-   "celly": "#FFB020"
+   "dream": "#3BE83B",
+   "golf": "#2E9BFF",
+   "foursome": "#FFB020"
   },
   "capHl": {
-   "celly": "#FFB020",
-   "touchdown": "#2E9BFF",
-   "tuddy": "#2E9BFF",
-   "dance": "#FF1A1A",
-   "choreographed": "#E81CE8",
-   "1010": "#3BE83B",
-   "psa": "#3BE83B",
-   "best": "#3BE83B",
-   "grade": "#3BE83B",
-   "easy": "#2E9BFF",
-   "collectors": "#FFB020",
-   "stadium": "#2E9BFF",
-   "point": "#FFB020",
-   "like": "#FFFFFF"
+   "jesus": "#FFB020",
+   "unbelievable": "#E81CE8",
+   "foursome": "#FFB020",
+   "golf": "#2E9BFF",
+   "week": "#FF1A1A",
+   "tiger": "#FFB020",
+   "goat": "#3BE83B",
+   "sick": "#3BE83B",
+   "chris": "#2E9BFF",
+   "stapleton": "#2E9BFF",
+   "mom": "#E81CE8",
+   "dad": "#E81CE8",
+   "anybody": "#3BE83B",
+   "prepared": "#FF1A1A",
+   "artist": "#E81CE8"
   },
   "cta": "",
   "music": [
    "goodbye",
-   70
+   55
   ],
-  "musicVol": 0.42,
+  "musicVol": 0.4,
   "intro": true,
   "hardcut": true,
   "cutSfx": "flash.mp3",
-  "src": "tl_celly_se.mp4",
+  "src": "tl_golf_se.mp4",
   "ctaAt": null,
   "track": "",
   "calls": [],
@@ -44,22 +45,14 @@
    [
     [
      "hook",
-     "10-10",
-     1
+     "Jesus"
     ],
     "G"
    ],
    [
     [
-     "main_b",
-     "dance"
-    ],
-    "R"
-   ],
-   [
-    [
-     "main_c",
-     "10-10"
+     "main_g",
+     "goat"
     ],
     "G"
    ]
@@ -68,85 +61,87 @@
   "punch": [
    [
     "hook",
-    "10-10"
+    "throw"
    ],
    [
     "hook",
-    "easy"
+    "Jesus"
    ],
    [
     "hook",
-    "like"
+    "good"
+   ],
+   [
+    "hook",
+    "unbelievable"
    ],
    [
     "main",
-    "celly"
-   ],
-   [
-    "main",
-    "touchdown"
-   ],
-   [
-    "main",
-    "depends"
+    "foursome"
    ],
    [
     "main_b",
-    "tuddy"
-   ],
-   [
-    "main_b",
-    "choreographed"
-   ],
-   [
-    "main_b",
-    "stadium"
-   ],
-   [
-    "main_b",
-    "point"
+    "anybody"
    ],
    [
     "main_c",
-    "PSA"
+    "prepared"
    ],
    [
     "main_c",
-    "best"
+    "week"
    ],
    [
-    "main_c",
-    "point"
+    "main_d",
+    "tiger"
+   ],
+   [
+    "main_g",
+    "goat"
+   ],
+   [
+    "main_g",
+    "sick"
+   ],
+   [
+    "main_e",
+    "Stapleton",
+    1
+   ],
+   [
+    "main_e",
+    "mom"
+   ],
+   [
+    "main_e",
+    "chat"
    ]
   ],
   "blowouts": [
    [
     "hook",
-    "10-10",
-    1
+    "Jesus"
    ]
   ],
   "blackFlash": [
    [
-    "main_c"
+    "main_d"
    ]
   ],
   "streaks": [
    [
-    "main_b"
+    "main_c",
+    "We"
    ],
    [
-    "main_c",
-    "So",
-    1
+    "main_e"
    ]
   ],
   "extras": [
    {
     "at": [
      "hook",
-     "10-10",
-     1
+     "Jesus"
     ],
     "kind": "ov",
     "file": "r_gflash.mp4",
@@ -156,18 +151,7 @@
    {
     "at": [
      "hook",
-     "10-10",
-     1
-    ],
-    "off": 2,
-    "kind": "sfx",
-    "file": "r_correct.mp3",
-    "v": 0.45
-   },
-   {
-    "at": [
-     "hook",
-     "like"
+     "unbelievable"
     ],
     "kind": "sfx",
     "file": "r_wow.mp3",
@@ -175,23 +159,20 @@
    },
    {
     "at": [
-     "main_b",
-     "dance"
+     "main_c",
+     "week"
     ],
-    "off": 4,
     "kind": "png",
-    "file": "e_laugh.png",
-    "dur": 30,
+    "file": "e_think.png",
+    "dur": 28,
     "x": 820,
     "y": 700,
-    "size": 190,
-    "sfx": "r_huh.mp3",
-    "sv": 0.35
+    "size": 170
    },
    {
     "at": [
-     "main_c",
-     "10-10"
+     "main_g",
+     "goat"
     ],
     "kind": "sfx",
     "file": "r_ding.mp3",
@@ -199,24 +180,26 @@
    },
    {
     "at": [
-     "main",
-     "depends"
+     "main_e",
+     "mom"
     ],
     "kind": "png",
-    "file": "e_think.png",
-    "dur": 26,
+    "file": "e_heart.png",
+    "dur": 30,
     "x": 820,
     "y": 700,
-    "size": 170
+    "size": 170,
+    "sfx": "r_aww.mp3",
+    "sv": 0.3
    }
   ],
   "ask": [
    {
     "at": [
-     "main_c",
-     "best"
+     "main_g",
+     "goat"
     ],
-    "text": "Should Trevor do this celly? \ud83c\udfc8"
+    "text": "Who is in YOUR dream foursome? \u26f3"
    }
   ]
  }
