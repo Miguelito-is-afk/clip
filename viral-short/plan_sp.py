@@ -109,7 +109,7 @@ cfg['spmoney'] = {**BASE, 'src': 'sp_money.mp4', 'music': ['chess_n', 2.4],
 # 4) First million subs in one week at 16 (B-roll of the live counter), Emma: "300,000 slogging away… I need to do a backflip".
 s = make('subs')
 gen['spsubs'] = [
-    s('hook', 2012.28, 2019.95, [(2012.28, TWO), (2012.76, (1250, 1.05, 520)), (2017.14, SL), (2018.56, (1250, 1.05, 520))]),
+    s('hook', 2012.28, 2019.95, [(2012.28, TWO), (2012.76, (600, 1.05, 480)), (2017.14, SL), (2018.56, (640, 1.05, 480))]),
     s('main', 1998.15, 2012.28, [(1998.15, (760, 1.1, 480)), (2001.12, SL), (2003.13, (1050, 1.0, 540)), (2007.26, SL), (2008.76, TWO)]),
 ]
 cfg['spsubs'] = {**BASE, 'src': 'sp_subs.mp4', 'music': ['monkeys_n', 0.5],
