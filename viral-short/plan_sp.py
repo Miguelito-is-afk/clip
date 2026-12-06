@@ -5,11 +5,11 @@
 # Music per mood, loudness-matched to -20 LUFS (res/*_n.mp3) at 0.3 ~= 14 dB under the voices (campaign: voice clearly audible).
 import json
 
-OFF = {'mom': 871.5, 'fame': 1080.5, 'money': 2299.5, 'subs': 1997.5}
+OFF = {'mom': 871.5, 'fame': 1080.5, 'money': 2299.5, 'subs': 1997.5, 'fifa': 1630, 'rules': 1741.5, 'school': 326.5, 'boxes': 2149, 'emma': 2963.5}
 FIX = {'mom': {},
        'fame': {"domino's": 'dominoes'},
        'money': {},
-       'subs': {}}
+       'subs': {}, 'fifa': {}, 'rules': {'niece,': 'niche,'}, 'school': {}, 'boxes': {}, 'emma': {}}
 
 def words(clip, med=True):
     TX, off = json.load(open('footage/speed.json')), 0
@@ -120,6 +120,92 @@ cfg['spsubs'] = {**BASE, 'src': 'sp_subs.mp4', 'music': ['monkeys_n', 0.5],
     'extras': [{'at': ['hook', 'back'], 'off': 6, 'kind': 'png', 'file': 'e_laugh.png', 'dur': 36, 'x': 830, 'y': 720, 'size': 190, 'sfx': 'r_ayo.mp3', 'sv': 0.2},
                {'at': ['main', 'week'], 'off': 6, 'kind': 'sfx', 'file': 'r_wow.mp3', 'v': 0.25}],
     'ask': [{'at': ['main', 'week', 1], 'text': 'How fast did you hit 1k? 👀'}]}
+
+# ---- batch 2 (user: "make more clips") ----
+E = lambda x, z=1.1, y=450: (x, z, y)          # Emma at face x
+S = lambda x, z=1.15, y=470: (x, z, y)         # Speed at face x
+
+# 5) FIFA/Fox/YouTube gave him game rights: "I can stream games? What?" -> Emma: imagining the money "t-t-t"? "No, the streams."
+s = make('fifa')
+gen['spfifa'] = [
+    s('hook', 1694.65, 1700.15, [(1694.65, (820, 1.0, 540)), (1698.49, S(940))]),
+    s('main', 1630.65, 1638.85, [(1630.65, E(820, 1.15)), (1633.21, (1000, 1.0, 540)), (1637.05, (1040, 1.0, 540))], drop=('deal,',)),
+    s('main_b', 1672.05, 1681.42, [(1672.05, (920, 1.0, 540)), (1675.47, E(720)), (1677.26, S(900))]),
+    s('main_c', 1689.60, 1690.50, [(1689.60, (840, 1.0, 540))]),
+]
+cfg['spfifa'] = {**BASE, 'src': 'sp_fifa.mp4', 'music': ['dubist_n', 2.0],
+    'top': 'Speed got FIFA rights… his first thought wasn’t money', 'hl': {'FIFA': '#58EE28', 'money': '#58EE28'},
+    'tints': [[['main_b', 'crazy'], 'G']],
+    'punch': [['hook', 'money'], ['hook', 'streams'], ['main', 'FIFA'], ['main', 'rights'], ['main_b', 'lose'], ['main_b', 'stream'], ['main_c', 'first']],
+    'blowouts': [['main_b', 'games']], 'blackFlash': [], 'streaks': [['main_b'], ['main_c']],
+    'extras': [{'at': ['hook', 'Nah'], 'kind': 'png', 'file': 'e_laugh.png', 'dur': 36, 'x': 830, 'y': 720, 'size': 190, 'sfx': 'r_huh.mp3', 'sv': 0.2},
+               {'at': ['main_b', 'games'], 'off': 3, 'kind': 'sfx', 'file': 'r_wow.mp3', 'v': 0.22}],
+    'ask': [{'at': ['main_c', 'first'], 'text': 'Content or the money first? 🤔'}]}
+
+# 6) His rules: discipline, find your niche -> "I'm Speed. I'm the fastest man alive. I bark. Sui, that's me."
+s = make('rules')
+gen['sprules'] = [
+    s('hook', 1767.85, 1772.62, [(1767.85, S(840, 1.18)), (1770.89, (940, 1.0, 540))]),
+    s('main', 1742.45, 1743.40, [(1742.45, (800, 1.0, 540))]),
+    s('main_b', 1755.27, 1756.55, [(1755.27, S(880, 1.18))]),
+    s('main_c', 1757.60, 1763.10, [(1757.60, S(880, 1.18)), (1759.05, (880, 1.0, 540)), (1760.63, (960, 1.0, 540))]),
+    s('main_d', 1764.30, 1767.60, [(1764.30, S(840, 1.18))]),
+]
+cfg['sprules'] = {**BASE, 'src': 'sp_rules.mp4', 'music': ['sigilo_n', 5.4],
+    'top': 'Speed’s rules if you want to make it as a creator', 'hl': {'rules': '#58EE28'},
+    'tints': [[['hook', 'bark'], 'G']],
+    'punch': [['hook', 'fastest'], ['hook', 'Sui'], ['main', 'rules'], ['main_b', 'one'], ['main_c', 'show'], ['main_c', 'reps'], ['main_d', 'niche']],
+    'blowouts': [['hook', 'Sui']], 'blackFlash': [], 'streaks': [['main_c'], ['main_d']],
+    'extras': [{'at': ['main_c', 'discipline'], 'kind': 'sfx', 'file': 'r_correct.mp3', 'v': 0.25}],
+    'ask': [{'at': ['main_d', 'Find', 1], 'text': 'What’s your niche? 👀'}]}
+
+# 7) Back to school at 16 while streaming -> kicked out, isolated -> "yo, I'm just trying to make friends here."
+s = make('school')
+gen['spschool'] = [
+    s('hook', 351.56, 355.20, [(351.56, S(930))], tx='small'),
+    s('main', 327.10, 331.60, [(327.10, (920, 1.0, 540)), (330.12, E(740))]),
+    s('main_b', 332.12, 347.30, [(332.12, E(740)), (332.46, S(860)), (337.17, E(820)), (339.01, S(940))]),
+    s('main_c', 347.70, 351.56, [(347.70, E(860)), (349.47, S(930))]),
+]
+cfg['spschool'] = {**BASE, 'src': 'sp_school.mp4', 'music': ['blueyk_n', 23.5], 'noSkull': True,
+    'top': 'Speed went back to school at 16… nobody talked to him', 'hl': {'nobody': '#FF2A2A'},
+    'tints': [[['main_c', 'isolated'], 'R']],
+    'punch': [['hook', 'friends'], ['main', 'fame'], ['main_b', 'normal'], ['main_b', 'school'], ['main_b', 'famous'], ['main_c', 'nobody']],
+    'blowouts': [], 'blackFlash': [], 'streaks': [['main_b'], ['main_c']],
+    'extras': [{'at': ['main_c', 'nobody'], 'kind': 'png', 'file': 'e_sob.png', 'dur': 34, 'x': 830, 'y': 760, 'size': 190, 'sfx': 'r_aww.mp3', 'sv': 0.2}],
+    'ask': [{'at': ['main_c', 'talk'], 'text': 'Would you have talked to him? 🤔'}]}
+
+# 8) His 3-box test for brand deals (fits who I am / fans love it / sustainable) -> "if it fits those three boxes, I give it a go." "So smart."
+s = make('boxes')
+gen['spboxes'] = [
+    s('hook', 2179.45, 2184.95, [(2179.45, E(840)), (2180.47, S(960)), (2184.56, E(680))]),
+    s('main', 2149.70, 2153.30, [(2149.70, E(820))]),
+    s('main_b', 2158.55, 2160.10, [(2158.55, E(820)), (2158.86, S(960))]),
+    s('main_c', 2163.48, 2164.35, [(2163.48, E(820))]),
+    s('main_d', 2164.45, 2179.20, [(2164.45, E(820)), (2165.12, S(960))], drop=('now.',)),
+]
+cfg['spboxes'] = {**BASE, 'src': 'sp_boxes.mp4', 'music': ['uranium_n', 9.3], 'noSkull': True,
+    'top': 'Speed’s 3-box test before he says yes to any brand deal', 'hl': {'3-box': '#58EE28'},
+    'tints': [[['main_d', 'fake'], 'R'], [['hook', 'go'], 'G']],
+    'punch': [['hook', 'three'], ['main', 'work'], ['main_b', 'three'], ['main_d', 'first'], ['main_d', 'second'], ['main_d', 'third'], ['main_d', 'sustainable']],
+    'blowouts': [], 'blackFlash': [], 'streaks': [['main_d']],
+    'extras': [{'at': ['hook', 'smart'], 'kind': 'sfx', 'file': 'r_correct.mp3', 'v': 0.28}],
+    'ask': [{'at': ['main_d', 'third'], 'text': 'Which box matters most? 👀'}]}
+
+# 9) Speed asks Emma how to keep the hype after launch -> cherry on the icing vs the cake -> "focus on the product and your customer."
+s = make('emma')
+gen['spemma'] = [
+    s('hook', 3015.65, 3018.00, [(3015.65, E(780))]),
+    s('main', 2964.40, 2970.90, [(2964.40, E(880)), (2965.09, S(960))]),
+    s('main_b', 2995.47, 3015.30, [(2995.47, E(800)), (2997.62, (1020, 1.0, 540)), (2998.70, (860, 1.0, 540)), (3004.21, TWO), (3007.92, E(840))]),
+]
+cfg['spemma'] = {**BASE, 'src': 'sp_emma.mp4', 'music': ['buzeira_n', 19.3], 'noSkull': True,
+    'top': 'Emma Grede’s advice to Speed on keeping the hype', 'hl': {'hype': '#58EE28'},
+    'tints': [[['main_b', 'cake'], 'G']],
+    'punch': [['hook', 'product'], ['hook', 'customer'], ['main', 'sustain'], ['main_b', 'everybody'], ['main_b', 'cherry'], ['main_b', 'two'], ['main_b', 'startup']],
+    'blowouts': [], 'blackFlash': [], 'streaks': [['main_b']],
+    'extras': [],
+    'ask': [{'at': ['main_b', 'apparel'], 'text': 'Would you buy his shoe? 👟'}]}
 
 json.dump(gen, open('src/edits.gen.json', 'w')); json.dump(cfg, open('src/vp.cfg.json', 'w'), indent=1)
 for k, v in gen.items():

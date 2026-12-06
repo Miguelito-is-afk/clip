@@ -490,5 +490,532 @@
     "text": "How fast did you hit 1k? \ud83d\udc40"
    }
   ]
+ },
+ "spfifa": {
+  "cta": "",
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "rizz": [],
+  "blurOff": [
+   [
+    0,
+    99999
+   ]
+  ],
+  "wm": {
+   "file": "wm_aspire.png",
+   "x": 22,
+   "y": 432,
+   "w": 354
+  },
+  "musicVol": 0.3,
+  "src": "sp_fifa.mp4",
+  "music": [
+   "dubist_n",
+   2.0
+  ],
+  "top": "Speed got FIFA rights\u2026 his first thought wasn\u2019t money",
+  "hl": {
+   "FIFA": "#58EE28",
+   "money": "#58EE28"
+  },
+  "tints": [
+   [
+    [
+     "main_b",
+     "crazy"
+    ],
+    "G"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "money"
+   ],
+   [
+    "hook",
+    "streams"
+   ],
+   [
+    "main",
+    "FIFA"
+   ],
+   [
+    "main",
+    "rights"
+   ],
+   [
+    "main_b",
+    "lose"
+   ],
+   [
+    "main_b",
+    "stream"
+   ],
+   [
+    "main_c",
+    "first"
+   ]
+  ],
+  "blowouts": [
+   [
+    "main_b",
+    "games"
+   ]
+  ],
+  "blackFlash": [],
+  "streaks": [
+   [
+    "main_b"
+   ],
+   [
+    "main_c"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "Nah"
+    ],
+    "kind": "png",
+    "file": "e_laugh.png",
+    "dur": 36,
+    "x": 830,
+    "y": 720,
+    "size": 190,
+    "sfx": "r_huh.mp3",
+    "sv": 0.2
+   },
+   {
+    "at": [
+     "main_b",
+     "games"
+    ],
+    "off": 3,
+    "kind": "sfx",
+    "file": "r_wow.mp3",
+    "v": 0.22
+   }
+  ],
+  "ask": [
+   {
+    "at": [
+     "main_c",
+     "first"
+    ],
+    "text": "Content or the money first? \ud83e\udd14"
+   }
+  ]
+ },
+ "sprules": {
+  "cta": "",
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "rizz": [],
+  "blurOff": [
+   [
+    0,
+    99999
+   ]
+  ],
+  "wm": {
+   "file": "wm_aspire.png",
+   "x": 22,
+   "y": 432,
+   "w": 354
+  },
+  "musicVol": 0.3,
+  "src": "sp_rules.mp4",
+  "music": [
+   "sigilo_n",
+   5.4
+  ],
+  "top": "Speed\u2019s rules if you want to make it as a creator",
+  "hl": {
+   "rules": "#58EE28"
+  },
+  "tints": [
+   [
+    [
+     "hook",
+     "bark"
+    ],
+    "G"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "fastest"
+   ],
+   [
+    "hook",
+    "Sui"
+   ],
+   [
+    "main",
+    "rules"
+   ],
+   [
+    "main_b",
+    "one"
+   ],
+   [
+    "main_c",
+    "show"
+   ],
+   [
+    "main_c",
+    "reps"
+   ],
+   [
+    "main_d",
+    "niche"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "Sui"
+   ]
+  ],
+  "blackFlash": [],
+  "streaks": [
+   [
+    "main_c"
+   ],
+   [
+    "main_d"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "main_c",
+     "discipline"
+    ],
+    "kind": "sfx",
+    "file": "r_correct.mp3",
+    "v": 0.25
+   }
+  ],
+  "ask": [
+   {
+    "at": [
+     "main_d",
+     "Find",
+     1
+    ],
+    "text": "What\u2019s your niche? \ud83d\udc40"
+   }
+  ]
+ },
+ "spschool": {
+  "cta": "",
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "rizz": [],
+  "blurOff": [
+   [
+    0,
+    99999
+   ]
+  ],
+  "wm": {
+   "file": "wm_aspire.png",
+   "x": 22,
+   "y": 432,
+   "w": 354
+  },
+  "musicVol": 0.3,
+  "src": "sp_school.mp4",
+  "music": [
+   "blueyk_n",
+   23.5
+  ],
+  "noSkull": true,
+  "top": "Speed went back to school at 16\u2026 nobody talked to him",
+  "hl": {
+   "nobody": "#FF2A2A"
+  },
+  "tints": [
+   [
+    [
+     "main_c",
+     "isolated"
+    ],
+    "R"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "friends"
+   ],
+   [
+    "main",
+    "fame"
+   ],
+   [
+    "main_b",
+    "normal"
+   ],
+   [
+    "main_b",
+    "school"
+   ],
+   [
+    "main_b",
+    "famous"
+   ],
+   [
+    "main_c",
+    "nobody"
+   ]
+  ],
+  "blowouts": [],
+  "blackFlash": [],
+  "streaks": [
+   [
+    "main_b"
+   ],
+   [
+    "main_c"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "main_c",
+     "nobody"
+    ],
+    "kind": "png",
+    "file": "e_sob.png",
+    "dur": 34,
+    "x": 830,
+    "y": 760,
+    "size": 190,
+    "sfx": "r_aww.mp3",
+    "sv": 0.2
+   }
+  ],
+  "ask": [
+   {
+    "at": [
+     "main_c",
+     "talk"
+    ],
+    "text": "Would you have talked to him? \ud83e\udd14"
+   }
+  ]
+ },
+ "spboxes": {
+  "cta": "",
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "rizz": [],
+  "blurOff": [
+   [
+    0,
+    99999
+   ]
+  ],
+  "wm": {
+   "file": "wm_aspire.png",
+   "x": 22,
+   "y": 432,
+   "w": 354
+  },
+  "musicVol": 0.3,
+  "src": "sp_boxes.mp4",
+  "music": [
+   "uranium_n",
+   9.3
+  ],
+  "noSkull": true,
+  "top": "Speed\u2019s 3-box test before he says yes to any brand deal",
+  "hl": {
+   "3-box": "#58EE28"
+  },
+  "tints": [
+   [
+    [
+     "main_d",
+     "fake"
+    ],
+    "R"
+   ],
+   [
+    [
+     "hook",
+     "go"
+    ],
+    "G"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "three"
+   ],
+   [
+    "main",
+    "work"
+   ],
+   [
+    "main_b",
+    "three"
+   ],
+   [
+    "main_d",
+    "first"
+   ],
+   [
+    "main_d",
+    "second"
+   ],
+   [
+    "main_d",
+    "third"
+   ],
+   [
+    "main_d",
+    "sustainable"
+   ]
+  ],
+  "blowouts": [],
+  "blackFlash": [],
+  "streaks": [
+   [
+    "main_d"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "smart"
+    ],
+    "kind": "sfx",
+    "file": "r_correct.mp3",
+    "v": 0.28
+   }
+  ],
+  "ask": [
+   {
+    "at": [
+     "main_d",
+     "third"
+    ],
+    "text": "Which box matters most? \ud83d\udc40"
+   }
+  ]
+ },
+ "spemma": {
+  "cta": "",
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "rizz": [],
+  "blurOff": [
+   [
+    0,
+    99999
+   ]
+  ],
+  "wm": {
+   "file": "wm_aspire.png",
+   "x": 22,
+   "y": 432,
+   "w": 354
+  },
+  "musicVol": 0.3,
+  "src": "sp_emma.mp4",
+  "music": [
+   "buzeira_n",
+   19.3
+  ],
+  "noSkull": true,
+  "top": "Emma Grede\u2019s advice to Speed on keeping the hype",
+  "hl": {
+   "hype": "#58EE28"
+  },
+  "tints": [
+   [
+    [
+     "main_b",
+     "cake"
+    ],
+    "G"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "product"
+   ],
+   [
+    "hook",
+    "customer"
+   ],
+   [
+    "main",
+    "sustain"
+   ],
+   [
+    "main_b",
+    "everybody"
+   ],
+   [
+    "main_b",
+    "cherry"
+   ],
+   [
+    "main_b",
+    "two"
+   ],
+   [
+    "main_b",
+    "startup"
+   ]
+  ],
+  "blowouts": [],
+  "blackFlash": [],
+  "streaks": [
+   [
+    "main_b"
+   ]
+  ],
+  "extras": [],
+  "ask": [
+   {
+    "at": [
+     "main_b",
+     "apparel"
+    ],
+    "text": "Would you buy his shoe? \ud83d\udc5f"
+   }
+  ]
  }
 }
