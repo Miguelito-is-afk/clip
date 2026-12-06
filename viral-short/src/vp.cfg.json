@@ -1,53 +1,34 @@
 {
- "tlnt": {
-  "top": "This card was a $20,000 pull in 2021",
+ "tltiger": {
+  "top": "Trevor Lawrence got Tiger's game-worn auto",
   "hl": {
-   "$20,000": "#58EE28"
-  },
-  "top2": {
-   "text": "Now? Maybe $200-$500",
-   "at": 6.6,
-   "dur": 2.2
+   "Tiger's": "#58EE28"
   },
   "cta": "",
   "music": [
    "goodbye",
-   60
+   90
   ],
   "musicVol": 0.41,
   "intro": true,
   "hardcut": true,
   "cutSfx": "flash.mp3",
-  "src": "tl_nt.mp4",
+  "src": "tl_tiger.mp4",
   "ctaAt": null,
   "track": "",
   "calls": [],
   "tints": [
    [
     [
-     "hook",
-     "20,000"
-    ],
-    "G"
-   ],
-   [
-    [
-     "hook_b",
-     "maybe"
-    ],
-    "R"
-   ],
-   [
-    [
-     "main",
-     "15,000"
+     "main_b",
+     "Exquisite"
     ],
     "G"
    ],
    [
     [
      "main_d",
-     "Justin"
+     "Wow"
     ],
     "G"
    ]
@@ -56,69 +37,78 @@
   "punch": [
    [
     "hook",
-    "god"
+    "me"
    ],
    [
     "hook",
-    "2021"
-   ],
-   [
-    "hook",
-    "now"
-   ],
-   [
-    "hook_b",
-    "200"
+    "golfer"
    ],
    [
     "main",
-    "patch"
+    "toes"
    ],
    [
     "main_b",
-    "rookie"
+    "four"
    ],
    [
-    "main_b",
-    "RPA"
+    "main_b2",
+    "Tiger"
    ],
    [
     "main_c",
-    "chasing"
+    "Patch"
+   ],
+   [
+    "main_c",
+    "9.5"
    ],
    [
     "main_d",
-    "slide"
+    "Tiger"
    ],
    [
     "main_d",
-    "name"
+    "shirt"
+   ],
+   [
+    "main_d",
+    "glove"
+   ],
+   [
+    "main_d",
+    "cap"
+   ],
+   [
+    "main_d",
+    "package"
    ]
   ],
   "blowouts": [
    [
     "hook",
-    "20,000"
+    "me"
    ]
   ],
   "blackFlash": [
    [
-    "main_c"
+    "main_d"
    ]
   ],
   "streaks": [
    [
-    "main_b"
+    "main_c"
    ],
    [
-    "main_d"
+    "main_d",
+    "that"
    ]
   ],
   "extras": [
    {
     "at": [
-     "hook",
-     "20,000"
+     "main_c",
+     "Patch"
     ],
     "kind": "ov",
     "file": "r_gflash.mp4",
@@ -127,8 +117,8 @@
    },
    {
     "at": [
-     "hook",
-     "20,000"
+     "main_c",
+     "Patch"
     ],
     "off": 2,
     "kind": "sfx",
@@ -137,17 +127,17 @@
    },
    {
     "at": [
-     "hook_b",
-     "maybe"
+     "main_c",
+     "9.5"
     ],
     "kind": "sfx",
-    "file": "r_fah.mp3",
+    "file": "r_ding.mp3",
     "v": 0.4
    },
    {
     "at": [
-     "main_b",
-     "RPA"
+     "main_d",
+     "Wow"
     ],
     "kind": "sfx",
     "file": "r_wow.mp3",
@@ -155,30 +145,26 @@
    },
    {
     "at": [
-     "main_d"
+     "hook",
+     "awesome"
     ],
-    "kind": "sfx",
-    "file": "r_suspense.mp3",
-    "v": 0.35
-   },
-   {
-    "at": [
-     "main_d",
-     "Justin"
-    ],
-    "off": -12,
-    "kind": "sfx",
-    "file": "r_riser.mp3",
-    "v": 0.3
+    "kind": "png",
+    "file": "e_heart.png",
+    "dur": 14,
+    "x": 820,
+    "y": 700,
+    "size": 170,
+    "sfx": "r_aww.mp3",
+    "sv": 0.3
    }
   ],
   "ask": [
    {
     "at": [
      "main_d",
-     "see"
+     "So"
     ],
-    "text": "Hold it or sell it? \ud83e\udd14"
+    "text": "Would you ever sell this? \ud83e\udd14"
    }
   ]
  }
