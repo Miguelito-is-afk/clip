@@ -1,357 +1,223 @@
 {
- "tltravel": {
-  "top": "Trevor Lawrence's honest first take on his wig superfans",
-  "hl": {
-   "honest": "#FF2A2A"
-  },
-  "cta": "",
-  "music": [
-   "goodbye",
-   50
-  ],
-  "musicVol": 0.38,
-  "intro": true,
-  "hardcut": true,
-  "cutSfx": "flash.mp3",
-  "src": "tl_travel.mp4",
-  "ctaAt": null,
-  "track": "",
-  "calls": [],
-  "tints": [
-   [
-    [
-     "hook",
-     "whack"
-    ],
-    "R"
-   ],
-   [
-    [
-     "main",
-     "Everybody"
-    ],
-    "G"
-   ],
-   [
-    [
-     "main_d",
-     "funny"
-    ],
-    "G"
-   ]
-  ],
-  "rizz": [],
-  "punch": [
-   [
-    "hook",
-    "first"
-   ],
-   [
-    "hook",
-    "dude"
-   ],
-   [
-    "main",
-    "biggest"
-   ],
-   [
-    "main",
-    "Traveling"
-   ],
-   [
-    "main",
-    "us"
-   ],
-   [
-    "main_b",
-    "follow"
-   ],
-   [
-    "main_b",
-    "algorithm"
-   ],
-   [
-    "main_c",
-    "second"
-   ],
-   [
-    "main_c",
-    "obviously"
-   ],
-   [
-    "main_d",
-    "pretty"
-   ]
-  ],
-  "blowouts": [
-   [
-    "main_d",
-    "funny"
-   ]
-  ],
-  "blackFlash": [
-   [
-    "hook",
-    "whack"
-   ]
-  ],
-  "streaks": [
-   [
-    "main_b"
-   ],
-   [
-    "main_c"
-   ]
-  ],
-  "extras": [
-   {
-    "at": [
-     "hook",
-     "whack"
-    ],
-    "off": 6,
-    "kind": "sfx",
-    "file": "r_fah.mp3",
-    "v": 0.4
-   },
-   {
-    "at": [
-     "hook",
-     "whack"
-    ],
-    "off": 10,
-    "kind": "png",
-    "file": "e_laugh.png",
-    "dur": 34,
-    "x": 820,
-    "y": 700,
-    "size": 200,
-    "sfx": "r_ayo.mp3",
-    "sv": 0.3
-   },
-   {
-    "at": [
-     "main",
-     "us"
-    ],
-    "kind": "sfx",
-    "file": "r_suspense.mp3",
-    "v": 0.3
-   },
-   {
-    "at": [
-     "main_b",
-     "Instagram"
-    ],
-    "kind": "sfx",
-    "file": "r_huh.mp3",
-    "v": 0.35
-   },
-   {
-    "at": [
-     "main_d",
-     "funny"
-    ],
-    "kind": "sfx",
-    "file": "r_correct.mp3",
-    "v": 0.4
-   }
-  ],
-  "ask": [
-   {
-    "at": [
-     "main_c",
-     "second"
-    ],
-    "text": "Would you wear the wig? \ud83d\udc80"
-   }
-  ]
- },
- "tltraveldz": {
-  "top": "Trevor Lawrence on his wig superfans",
-  "hl": {
-   "wig": "#FF1A1A",
-   "superfans": "#FF1A1A"
-  },
-  "cta": "",
-  "music": [
-   "goodbye",
-   50
-  ],
-  "musicVol": 0.38,
-  "intro": true,
-  "hardcut": true,
-  "cutSfx": "flash.mp3",
-  "src": "tl_travel_se.mp4",
-  "ctaAt": null,
-  "track": "",
-  "calls": [],
-  "tints": [
-   [
-    [
-     "hook",
-     "whack"
-    ],
-    "R"
-   ],
-   [
-    [
-     "main",
-     "Everybody"
-    ],
-    "G"
-   ],
-   [
-    [
-     "main_d",
-     "funny"
-    ],
-    "G"
-   ]
-  ],
-  "rizz": [],
-  "punch": [
-   [
-    "hook",
-    "first"
-   ],
-   [
-    "hook",
-    "dude"
-   ],
-   [
-    "main",
-    "biggest"
-   ],
-   [
-    "main",
-    "Traveling"
-   ],
-   [
-    "main",
-    "us"
-   ],
-   [
-    "main_b",
-    "follow"
-   ],
-   [
-    "main_b",
-    "algorithm"
-   ],
-   [
-    "main_c",
-    "second"
-   ],
-   [
-    "main_c",
-    "obviously"
-   ],
-   [
-    "main_d",
-    "pretty"
-   ]
-  ],
-  "blowouts": [
-   [
-    "main_d",
-    "funny"
-   ]
-  ],
-  "blackFlash": [
-   [
-    "hook",
-    "whack"
-   ]
-  ],
-  "streaks": [
-   [
-    "main_b"
-   ],
-   [
-    "main_c"
-   ]
-  ],
-  "extras": [
-   {
-    "at": [
-     "hook",
-     "whack"
-    ],
-    "off": 6,
-    "kind": "sfx",
-    "file": "r_fah.mp3",
-    "v": 0.4
-   },
-   {
-    "at": [
-     "hook",
-     "whack"
-    ],
-    "off": 10,
-    "kind": "png",
-    "file": "e_laugh.png",
-    "dur": 34,
-    "x": 820,
-    "y": 700,
-    "size": 200,
-    "sfx": "r_ayo.mp3",
-    "sv": 0.3
-   },
-   {
-    "at": [
-     "main",
-     "us"
-    ],
-    "kind": "sfx",
-    "file": "r_suspense.mp3",
-    "v": 0.3
-   },
-   {
-    "at": [
-     "main_b",
-     "Instagram"
-    ],
-    "kind": "sfx",
-    "file": "r_huh.mp3",
-    "v": 0.35
-   },
-   {
-    "at": [
-     "main_d",
-     "funny"
-    ],
-    "kind": "sfx",
-    "file": "r_correct.mp3",
-    "v": 0.4
-   }
-  ],
-  "ask": [
-   {
-    "at": [
-     "main_c",
-     "second"
-    ],
-    "text": "Would you wear the wig? \ud83d\udc80"
-   }
-  ],
+ "tlcelly": {
   "style": "deadzzz",
   "noSkull": true,
   "capChunk": 3,
   "capSize": 60,
-  "topSize": 54,
+  "topSize": 52,
+  "top": "Trevor Lawrence's next TD celly might be a PSA 10",
+  "hl": {
+   "PSA": "#3BE83B",
+   "10": "#3BE83B",
+   "celly": "#FFB020"
+  },
   "capHl": {
-   "whack": "#FF1A1A",
-   "first": "#FFB020",
-   "biggest": "#2E9BFF",
-   "fans": "#2E9BFF",
-   "traveling": "#3BE83B",
-   "trevors": "#3BE83B",
-   "algorithm": "#E81CE8",
-   "instagram": "#E81CE8",
-   "second": "#FFB020",
-   "funny": "#3BE83B",
-   "dude": "#FF1A1A"
-  }
+   "celly": "#FFB020",
+   "touchdown": "#2E9BFF",
+   "tuddy": "#2E9BFF",
+   "dance": "#FF1A1A",
+   "choreographed": "#E81CE8",
+   "1010": "#3BE83B",
+   "psa": "#3BE83B",
+   "best": "#3BE83B",
+   "grade": "#3BE83B",
+   "easy": "#2E9BFF",
+   "collectors": "#FFB020",
+   "stadium": "#2E9BFF",
+   "point": "#FFB020",
+   "like": "#FFFFFF"
+  },
+  "cta": "",
+  "music": [
+   "goodbye",
+   70
+  ],
+  "musicVol": 0.42,
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "src": "tl_celly_se.mp4",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "tints": [
+   [
+    [
+     "hook",
+     "10-10",
+     1
+    ],
+    "G"
+   ],
+   [
+    [
+     "main_b",
+     "dance"
+    ],
+    "R"
+   ],
+   [
+    [
+     "main_c",
+     "10-10"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "10-10"
+   ],
+   [
+    "hook",
+    "easy"
+   ],
+   [
+    "hook",
+    "like"
+   ],
+   [
+    "main",
+    "celly"
+   ],
+   [
+    "main",
+    "touchdown"
+   ],
+   [
+    "main",
+    "depends"
+   ],
+   [
+    "main_b",
+    "tuddy"
+   ],
+   [
+    "main_b",
+    "choreographed"
+   ],
+   [
+    "main_b",
+    "stadium"
+   ],
+   [
+    "main_b",
+    "point"
+   ],
+   [
+    "main_c",
+    "PSA"
+   ],
+   [
+    "main_c",
+    "best"
+   ],
+   [
+    "main_c",
+    "point"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "10-10",
+    1
+   ]
+  ],
+  "blackFlash": [
+   [
+    "main_c"
+   ]
+  ],
+  "streaks": [
+   [
+    "main_b"
+   ],
+   [
+    "main_c",
+    "So",
+    1
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "10-10",
+     1
+    ],
+    "kind": "ov",
+    "file": "r_gflash.mp4",
+    "dur": 30,
+    "op": 0.9
+   },
+   {
+    "at": [
+     "hook",
+     "10-10",
+     1
+    ],
+    "off": 2,
+    "kind": "sfx",
+    "file": "r_correct.mp3",
+    "v": 0.45
+   },
+   {
+    "at": [
+     "hook",
+     "like"
+    ],
+    "kind": "sfx",
+    "file": "r_wow.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "main_b",
+     "dance"
+    ],
+    "off": 4,
+    "kind": "png",
+    "file": "e_laugh.png",
+    "dur": 30,
+    "x": 820,
+    "y": 700,
+    "size": 190,
+    "sfx": "r_huh.mp3",
+    "sv": 0.35
+   },
+   {
+    "at": [
+     "main_c",
+     "10-10"
+    ],
+    "kind": "sfx",
+    "file": "r_ding.mp3",
+    "v": 0.4
+   },
+   {
+    "at": [
+     "main",
+     "depends"
+    ],
+    "kind": "png",
+    "file": "e_think.png",
+    "dur": 26,
+    "x": 820,
+    "y": 700,
+    "size": 170
+   }
+  ],
+  "ask": [
+   {
+    "at": [
+     "main_c",
+     "best"
+    ],
+    "text": "Should Trevor do this celly? \ud83c\udfc8"
+   }
+  ]
  }
 }
