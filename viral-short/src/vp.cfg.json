@@ -1,43 +1,21 @@
 {
- "tlgolf": {
-  "style": "deadzzz",
-  "noSkull": true,
-  "capChunk": 3,
-  "capSize": 60,
-  "topSize": 52,
-  "top": "Trevor Lawrence picks his dream golf foursome",
+ "tlpeyton": {
+  "top": "Who Trevor Lawrence calls when it's not going well",
   "hl": {
-   "dream": "#3BE83B",
-   "golf": "#2E9BFF",
-   "foursome": "#FFB020"
-  },
-  "capHl": {
-   "jesus": "#FFB020",
-   "unbelievable": "#E81CE8",
-   "foursome": "#FFB020",
-   "golf": "#2E9BFF",
-   "week": "#FF1A1A",
-   "tiger": "#FFB020",
-   "goat": "#3BE83B",
-   "sick": "#3BE83B",
-   "chris": "#2E9BFF",
-   "stapleton": "#2E9BFF",
-   "mom": "#E81CE8",
-   "dad": "#E81CE8",
-   "anybody": "#3BE83B",
-   "prepared": "#FF1A1A",
-   "artist": "#E81CE8"
+   "not": "#FF2A2A",
+   "going": "#FF2A2A",
+   "well": "#FF2A2A"
   },
   "cta": "",
   "music": [
    "goodbye",
-   55
+   20
   ],
   "musicVol": 0.4,
   "intro": true,
   "hardcut": true,
   "cutSfx": "flash.mp3",
-  "src": "tl_golf_se.mp4",
+  "src": "tl_peyton.mp4",
   "ctaAt": null,
   "track": "",
   "calls": [],
@@ -45,14 +23,21 @@
    [
     [
      "hook",
-     "Jesus"
+     "interceptions"
+    ],
+    "R"
+   ],
+   [
+    [
+     "main",
+     "relationship"
     ],
     "G"
    ],
    [
     [
-     "main_g",
-     "goat"
+     "main_b",
+     "one"
     ],
     "G"
    ]
@@ -61,97 +46,109 @@
   "punch": [
    [
     "hook",
-    "throw"
+    "challenges"
    ],
    [
     "hook",
-    "Jesus"
+    "Indy"
    ],
    [
     "hook",
-    "good"
+    "led"
    ],
    [
     "hook",
-    "unbelievable"
+    "interceptions"
    ],
    [
     "main",
-    "foursome"
+    "real"
+   ],
+   [
+    "main",
+    "relationship"
+   ],
+   [
+    "main",
+    "text"
+   ],
+   [
+    "main",
+    "great"
    ],
    [
     "main_b",
-    "anybody"
+    "look"
+   ],
+   [
+    "main_b",
+    "call"
+   ],
+   [
+    "main_b",
+    "one"
    ],
    [
     "main_c",
-    "prepared"
+    "rookie"
    ],
    [
     "main_c",
-    "week"
+    "not"
    ],
    [
-    "main_d",
-    "tiger"
-   ],
-   [
-    "main_g",
-    "goat"
-   ],
-   [
-    "main_g",
-    "sick"
-   ],
-   [
-    "main_e",
-    "Stapleton",
-    1
-   ],
-   [
-    "main_e",
-    "mom"
-   ],
-   [
-    "main_e",
-    "chat"
+    "main_c",
+    "perspective"
    ]
   ],
   "blowouts": [
    [
     "hook",
-    "Jesus"
+    "interceptions"
    ]
   ],
   "blackFlash": [
    [
-    "main_d"
+    "main_c"
    ]
   ],
   "streaks": [
    [
-    "main_c",
-    "We"
+    "main_b"
    ],
    [
-    "main_e"
+    "main_c",
+    "during"
    ]
   ],
   "extras": [
    {
     "at": [
      "hook",
-     "Jesus"
+     "interceptions"
     ],
-    "kind": "ov",
-    "file": "r_gflash.mp4",
-    "dur": 30,
-    "op": 0.9
+    "off": 4,
+    "kind": "sfx",
+    "file": "r_fah.mp3",
+    "v": 0.35
    },
    {
     "at": [
      "hook",
-     "unbelievable"
+     "interceptions"
+    ],
+    "off": 10,
+    "kind": "png",
+    "file": "e_laugh.png",
+    "dur": 34,
+    "x": 820,
+    "y": 700,
+    "size": 200
+   },
+   {
+    "at": [
+     "main",
+     "relationship"
     ],
     "kind": "sfx",
     "file": "r_wow.mp3",
@@ -159,47 +156,30 @@
    },
    {
     "at": [
-     "main_c",
-     "week"
-    ],
-    "kind": "png",
-    "file": "e_think.png",
-    "dur": 28,
-    "x": 820,
-    "y": 700,
-    "size": 170
-   },
-   {
-    "at": [
-     "main_g",
-     "goat"
+     "main_b",
+     "one"
     ],
     "kind": "sfx",
-    "file": "r_ding.mp3",
+    "file": "r_correct.mp3",
     "v": 0.4
    },
    {
     "at": [
-     "main_e",
-     "mom"
+     "main_c",
+     "not"
     ],
-    "kind": "png",
-    "file": "e_heart.png",
-    "dur": 30,
-    "x": 820,
-    "y": 700,
-    "size": 170,
-    "sfx": "r_aww.mp3",
-    "sv": 0.3
+    "kind": "sfx",
+    "file": "r_suspense.mp3",
+    "v": 0.3
    }
   ],
   "ask": [
    {
     "at": [
-     "main_g",
-     "goat"
+     "main_b",
+     "He"
     ],
-    "text": "Who is in YOUR dream foursome? \u26f3"
+    "text": "Who would YOU call? \ud83d\udcde"
    }
   ]
  }
