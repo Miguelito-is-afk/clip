@@ -1,35 +1,41 @@
 {
- "tlpen": {
-  "top": "Peyton Manning told Trevor Lawrence the same thing",
+ "tltravel": {
+  "top": "Trevor Lawrence's honest first take on his wig superfans",
   "hl": {
-   "Peyton": "#58EE28",
-   "Manning": "#58EE28"
+   "honest": "#FF2A2A"
   },
   "cta": "",
   "music": [
    "goodbye",
-   10
+   50
   ],
-  "musicVol": 0.4,
+  "musicVol": 0.38,
   "intro": true,
   "hardcut": true,
   "cutSfx": "flash.mp3",
-  "src": "tl_tauto.mp4",
+  "src": "tl_travel.mp4",
   "ctaAt": null,
   "track": "",
   "calls": [],
   "tints": [
    [
     [
+     "hook",
+     "whack"
+    ],
+    "R"
+   ],
+   [
+    [
      "main",
-     "goated"
+     "Everybody"
     ],
     "G"
    ],
    [
     [
-     "hook_b",
-     "Peyton"
+     "main_d",
+     "funny"
     ],
     "G"
    ]
@@ -38,54 +44,55 @@
   "punch": [
    [
     "hook",
-    "told"
+    "first"
    ],
    [
-    "hook_b",
-    "Manning"
-   ],
-   [
-    "main",
-    "awesome"
+    "hook",
+    "dude"
    ],
    [
     "main",
-    "sick"
+    "biggest"
    ],
    [
     "main",
-    "pen"
+    "Traveling"
+   ],
+   [
+    "main",
+    "us"
    ],
    [
     "main_b",
-    "look"
+    "follow"
    ],
    [
     "main_b",
-    "big"
+    "algorithm"
    ],
    [
     "main_c",
-    "autos"
+    "second"
    ],
    [
     "main_c",
-    "beautiful"
+    "obviously"
    ],
    [
-    "main_c",
-    "goated"
+    "main_d",
+    "pretty"
    ]
   ],
   "blowouts": [
    [
-    "hook_b",
-    "Peyton"
+    "main_d",
+    "funny"
    ]
   ],
   "blackFlash": [
    [
-    "main_c"
+    "hook",
+    "whack"
    ]
   ],
   "streaks": [
@@ -93,70 +100,70 @@
     "main_b"
    ],
    [
-    "main_c",
-    "Every"
+    "main_c"
    ]
   ],
   "extras": [
    {
     "at": [
+     "hook",
+     "whack"
+    ],
+    "off": 6,
+    "kind": "sfx",
+    "file": "r_fah.mp3",
+    "v": 0.4
+   },
+   {
+    "at": [
+     "hook",
+     "whack"
+    ],
+    "off": 10,
+    "kind": "png",
+    "file": "e_laugh.png",
+    "dur": 34,
+    "x": 820,
+    "y": 700,
+    "size": 200,
+    "sfx": "r_ayo.mp3",
+    "sv": 0.3
+   },
+   {
+    "at": [
      "main",
-     "goated"
+     "us"
     ],
     "kind": "sfx",
-    "file": "r_ding.mp3",
-    "v": 0.4
-   },
-   {
-    "at": [
-     "main_c",
-     "goated"
-    ],
-    "kind": "ov",
-    "file": "r_gflash.mp4",
-    "dur": 30,
-    "op": 0.9
-   },
-   {
-    "at": [
-     "main_c",
-     "goated"
-    ],
-    "off": 2,
-    "kind": "sfx",
-    "file": "r_correct.mp3",
-    "v": 0.4
-   },
-   {
-    "at": [
-     "hook_b",
-     "Peyton"
-    ],
-    "off": 3,
-    "kind": "sfx",
-    "file": "r_wow.mp3",
-    "v": 0.35
+    "file": "r_suspense.mp3",
+    "v": 0.3
    },
    {
     "at": [
      "main_b",
-     "look"
+     "Instagram"
     ],
-    "kind": "png",
-    "file": "e_think.png",
-    "dur": 30,
-    "x": 820,
-    "y": 720,
-    "size": 170
+    "kind": "sfx",
+    "file": "r_huh.mp3",
+    "v": 0.35
+   },
+   {
+    "at": [
+     "main_d",
+     "funny"
+    ],
+    "kind": "sfx",
+    "file": "r_correct.mp3",
+    "v": 0.4
    }
   ],
   "ask": [
    {
     "at": [
      "main_c",
-     "Every"
+     "second"
     ],
-    "text": "Best autograph in the NFL? \u270d\ufe0f"
+    "text": "Would you wear the wig? \ud83d\udc80"
    }
   ]
  }
