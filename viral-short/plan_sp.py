@@ -207,6 +207,39 @@ cfg['spemma'] = {**BASE, 'src': 'sp_emma.mp4', 'music': ['buzeira_n', 19.3], 'no
     'extras': [],
     'ask': [{'at': ['main_b', 'apparel'], 'text': 'Would you buy his shoe? 👟'}]}
 
+# ---- Deadzzz versions (user's preset packs: vipfx texts, SE Speed Edits cc/text_anim, EDITING PACK CCs, snow overlay) ----
+# Same cuts. Lemon Milk caps + neon glow, 3-word lines, key words coloured, SE grade (tools/grade_se.sh -> sp_<clip>_se.mp4),
+# vipfx falling-snow overlay (screen, 40 %) over the box for the whole clip. Music/SFX/logo unchanged.
+import copy
+B, G, M, R, O = '#2E9BFF', '#3BE83B', '#E81CE8', '#FF1A1A', '#FFB020'
+DZ = {
+ 'spmom': ("Speed streamed in secret at 15... until his mom found out", {'found': R, 'out': R},
+           {'secret': O, '15': O, 'mom': M, 'youtube': R, 'internet': B, '$20': G, 'paycheck': G, 'google': B, 'adsense': B, 'dad': M, 'streaming': B, 'career': G, 'here': G, 'reason': M}),
+ 'spfame': ("Millions watch Speed... then he's alone in his hotel room", {'alone': R},
+           {'gum': O, 'deli': O, 'mall': B, 'restaurant': B, 'family': M, 'relax': G, 'one': R, 'person': R, 'dominoes': O, 'boom': R, 'earth': G, 'indonesia': G, 'mirror': M, 'hotel': B, 'whoa': R}),
+ 'spmoney': ("Speed made six figures at 15... and bought just 2 cars", {'six': G, 'figures': G},
+           {'money': G, 'six': G, 'figures': G, '15': O, 'pc': B, 'two': O, 'cars': O, 'tours': M, 'content': B, 'house': G, 'mom': M, 'dad': M, 'car': O, 'turn': R}),
+ 'spsubs': ("Speed hit 1 million subscribers in one week at 16", {'one': G, 'week': G},
+           {'million': G, 'subscribers': B, 'week': G, '16': O, 'fast': R, '300000': O, 'backflip': M, 'happening': R}),
+ 'spfifa': ("Speed got FIFA rights... his first thought wasn't money", {'FIFA': G, 'money': G},
+           {'fifa': G, 'fox': B, 'youtube': R, 'rights': O, 'games': G, 'crazy': R, 'money': G, 'streams': B, 'mind': M}),
+ 'sprules': ("Speed's rules if you want to make it as a creator", {'rules': G},
+           {'discipline': R, 'one': O, 'two': O, 'niche': G, 'yourself': G, 'speed': B, 'fastest': O, 'alive': O, 'bark': M, 'sui': G, 'reps': B, 'hours': B, 'rules': G}),
+ 'spschool': ("Speed went back to school at 16... nobody talked to him", {'nobody': R},
+           {'school': B, '16': O, 'kicked': R, 'out': R, 'famous': O, 'isolated': M, 'nobody': R, 'friends': G, 'normal': B, 'fame': O}),
+ 'spboxes': ("Speed's 3-box test before he says yes to any brand deal", {'3-box': G},
+           {'three': G, 'boxes': G, 'first': O, 'second': O, 'third': O, 'fans': B, 'fake': R, 'sustainable': M, 'smart': G, 'go': G}),
+ 'spemma': ("Emma Grede's advice to Speed on keeping the hype", {'hype': G},
+           {'hype': G, 'cherry': R, 'cake': M, 'product': B, 'customer': O, 'two': O, 'startup': B, 'marketing': O}),
+}
+for k, (top, hl, caphl) in DZ.items():
+    n = sum(x['durationInFrames'] for x in gen[k])
+    d = copy.deepcopy(cfg[k]); gen[k + 'dz'] = gen[k]
+    d.update({'style': 'deadzzz', 'noSkull': True, 'capChunk': 3, 'capSize': 60, 'topSize': 46, 'src': d['src'].replace('.mp4', '_se.mp4'),
+              'top': top, 'hl': hl, 'capHl': caphl})
+    d['extras'] = d['extras'] + [{'at': ['hook'], 'off': o, 'kind': 'ov', 'file': 'r_snow.mp4', 'dur': min(300, n - o), 'op': 0.4} for o in range(0, n, 300)]
+    cfg[k + 'dz'] = d
+
 json.dump(gen, open('src/edits.gen.json', 'w')); json.dump(cfg, open('src/vp.cfg.json', 'w'), indent=1)
 for k, v in gen.items():
     print(k, round(sum(x['durationInFrames'] for x in v) / 30, 1), 's')

@@ -1017,5 +1017,1474 @@
     "text": "Would you buy his shoe? \ud83d\udc5f"
    }
   ]
+ },
+ "spmomdz": {
+  "cta": "",
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "rizz": [],
+  "blurOff": [
+   [
+    0,
+    99999
+   ]
+  ],
+  "wm": {
+   "file": "wm_aspire.png",
+   "x": 22,
+   "y": 432,
+   "w": 354
+  },
+  "musicVol": 0.3,
+  "src": "sp_mom_se.mp4",
+  "music": [
+   "einaudi_n",
+   35
+  ],
+  "noSkull": true,
+  "top": "Speed streamed in secret at 15... until his mom found out",
+  "hl": {
+   "found": "#FF1A1A",
+   "out": "#FF1A1A"
+  },
+  "tints": [
+   [
+    [
+     "main_b",
+     "internet"
+    ],
+    "R"
+   ],
+   [
+    [
+     "main_d",
+     "here"
+    ],
+    "G"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "reason"
+   ],
+   [
+    "main",
+    "secret"
+   ],
+   [
+    "main",
+    "15"
+   ],
+   [
+    "main_b",
+    "find"
+   ],
+   [
+    "main_b",
+    "doing",
+    1
+   ],
+   [
+    "main_c",
+    "$20"
+   ],
+   [
+    "main_c",
+    "paycheck"
+   ],
+   [
+    "main_d",
+    "moved"
+   ],
+   [
+    "main_d",
+    "streaming"
+   ]
+  ],
+  "blowouts": [
+   [
+    "main_d",
+    "here"
+   ]
+  ],
+  "blackFlash": [],
+  "streaks": [
+   [
+    "main_c"
+   ],
+   [
+    "main_d"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "main_c",
+     "paycheck"
+    ],
+    "kind": "png",
+    "file": "e_sob.png",
+    "dur": 34,
+    "x": 830,
+    "y": 760,
+    "size": 190
+   },
+   {
+    "at": [
+     "main_b",
+     "whoa"
+    ],
+    "kind": "sfx",
+    "file": "r_huh.mp3",
+    "v": 0.25
+   },
+   {
+    "at": [
+     "hook"
+    ],
+    "off": 0,
+    "kind": "ov",
+    "file": "r_snow.mp4",
+    "dur": 300,
+    "op": 0.4
+   },
+   {
+    "at": [
+     "hook"
+    ],
+    "off": 300,
+    "kind": "ov",
+    "file": "r_snow.mp4",
+    "dur": 300,
+    "op": 0.4
+   },
+   {
+    "at": [
+     "hook"
+    ],
+    "off": 600,
+    "kind": "ov",
+    "file": "r_snow.mp4",
+    "dur": 300,
+    "op": 0.4
+   },
+   {
+    "at": [
+     "hook"
+    ],
+    "off": 900,
+    "kind": "ov",
+    "file": "r_snow.mp4",
+    "dur": 20,
+    "op": 0.4
+   }
+  ],
+  "ask": [
+   {
+    "at": [
+     "main_d",
+     "dad"
+    ],
+    "text": "Would your parents let you? \ud83e\udd14"
+   }
+  ],
+  "style": "deadzzz",
+  "capChunk": 3,
+  "capSize": 60,
+  "topSize": 46,
+  "capHl": {
+   "secret": "#FFB020",
+   "15": "#FFB020",
+   "mom": "#E81CE8",
+   "youtube": "#FF1A1A",
+   "internet": "#2E9BFF",
+   "$20": "#3BE83B",
+   "paycheck": "#3BE83B",
+   "google": "#2E9BFF",
+   "adsense": "#2E9BFF",
+   "dad": "#E81CE8",
+   "streaming": "#2E9BFF",
+   "career": "#3BE83B",
+   "here": "#3BE83B",
+   "reason": "#E81CE8"
+  }
+ },
+ "spfamedz": {
+  "cta": "",
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "rizz": [],
+  "blurOff": [
+   [
+    0,
+    99999
+   ]
+  ],
+  "wm": {
+   "file": "wm_aspire.png",
+   "x": 22,
+   "y": 432,
+   "w": 354
+  },
+  "musicVol": 0.3,
+  "src": "sp_fame_se.mp4",
+  "music": [
+   "interstellar_n",
+   140
+  ],
+  "noSkull": true,
+  "top": "Millions watch Speed... then he's alone in his hotel room",
+  "hl": {
+   "alone": "#FF1A1A"
+  },
+  "tints": [
+   [
+    [
+     "main_c",
+     "Boom"
+    ],
+    "R"
+   ],
+   [
+    [
+     "main_e",
+     "Indonesia"
+    ],
+    "G"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "mirror"
+   ],
+   [
+    "main_b",
+    "gum"
+   ],
+   [
+    "main_b",
+    "restaurant"
+   ],
+   [
+    "main_c",
+    "one"
+   ],
+   [
+    "main_c",
+    "dominoes"
+   ],
+   [
+    "main_d",
+    "earth"
+   ],
+   [
+    "main_e",
+    "all"
+   ]
+  ],
+  "blowouts": [],
+  "blackFlash": [],
+  "streaks": [
+   [
+    "main_d"
+   ],
+   [
+    "main_e"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "main_c",
+     "Boom"
+    ],
+    "off": 18,
+    "kind": "png",
+    "file": "e_laugh.png",
+    "dur": 40,
+    "x": 830,
+    "y": 700,
+    "size": 190,
+    "sfx": "r_wow.mp3",
+    "sv": 0.22
+   },
+   {
+    "at": [
+     "hook"
+    ],
+    "off": 0,
+    "kind": "ov",
+    "file": "r_snow.mp4",
+    "dur": 300,
+    "op": 0.4
+   },
+   {
+    "at": [
+     "hook"
+    ],
+    "off": 300,
+    "kind": "ov",
+    "file": "r_snow.mp4",
+    "dur": 300,
+    "op": 0.4
+   },
+   {
+    "at": [
+     "hook"
+    ],
+    "off": 600,
+    "kind": "ov",
+    "file": "r_snow.mp4",
+    "dur": 300,
+    "op": 0.4
+   },
+   {
+    "at": [
+     "hook"
+    ],
+    "off": 900,
+    "kind": "ov",
+    "file": "r_snow.mp4",
+    "dur": 177,
+    "op": 0.4
+   }
+  ],
+  "ask": [
+   {
+    "at": [
+     "main_e",
+     "Indonesia"
+    ],
+    "text": "Would you trade it for fame? \ud83e\udd14"
+   }
+  ],
+  "style": "deadzzz",
+  "capChunk": 3,
+  "capSize": 60,
+  "topSize": 46,
+  "capHl": {
+   "gum": "#FFB020",
+   "deli": "#FFB020",
+   "mall": "#2E9BFF",
+   "restaurant": "#2E9BFF",
+   "family": "#E81CE8",
+   "relax": "#3BE83B",
+   "one": "#FF1A1A",
+   "person": "#FF1A1A",
+   "dominoes": "#FFB020",
+   "boom": "#FF1A1A",
+   "earth": "#3BE83B",
+   "indonesia": "#3BE83B",
+   "mirror": "#E81CE8",
+   "hotel": "#2E9BFF",
+   "whoa": "#FF1A1A"
+  }
+ },
+ "spmoneydz": {
+  "cta": "",
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "rizz": [],
+  "blurOff": [
+   [
+    0,
+    99999
+   ]
+  ],
+  "wm": {
+   "file": "wm_aspire.png",
+   "x": 22,
+   "y": 432,
+   "w": 354
+  },
+  "musicVol": 0.3,
+  "src": "sp_money_se.mp4",
+  "music": [
+   "chess_n",
+   2.4
+  ],
+  "top": "Speed made six figures at 15... and bought just 2 cars",
+  "hl": {
+   "six": "#3BE83B",
+   "figures": "#3BE83B"
+  },
+  "tints": [
+   [
+    [
+     "main_b",
+     "six"
+    ],
+    "G"
+   ],
+   [
+    [
+     "main_f",
+     "house"
+    ],
+    "G"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "turn"
+   ],
+   [
+    "main",
+    "15"
+   ],
+   [
+    "main_c",
+    "PC"
+   ],
+   [
+    "main_d",
+    "two"
+   ],
+   [
+    "main_d",
+    "drive"
+   ],
+   [
+    "main_e",
+    "tours"
+   ],
+   [
+    "main_e",
+    "content"
+   ],
+   [
+    "main_f",
+    "mom"
+   ],
+   [
+    "main_f",
+    "dad"
+   ]
+  ],
+  "blowouts": [],
+  "blackFlash": [],
+  "streaks": [
+   [
+    "main_c"
+   ],
+   [
+    "main_e"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "main_b",
+     "six"
+    ],
+    "off": 4,
+    "kind": "sfx",
+    "file": "r_money.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "main_f",
+     "house"
+    ],
+    "kind": "png",
+    "file": "e_heart.png",
+    "dur": 34,
+    "x": 830,
+    "y": 760,
+    "size": 180,
+    "sfx": "r_aww.mp3",
+    "sv": 0.22
+   },
+   {
+    "at": [
+     "hook"
+    ],
+    "off": 0,
+    "kind": "ov",
+    "file": "r_snow.mp4",
+    "dur": 300,
+    "op": 0.4
+   },
+   {
+    "at": [
+     "hook"
+    ],
+    "off": 300,
+    "kind": "ov",
+    "file": "r_snow.mp4",
+    "dur": 300,
+    "op": 0.4
+   },
+   {
+    "at": [
+     "hook"
+    ],
+    "off": 600,
+    "kind": "ov",
+    "file": "r_snow.mp4",
+    "dur": 300,
+    "op": 0.4
+   },
+   {
+    "at": [
+     "hook"
+    ],
+    "off": 900,
+    "kind": "ov",
+    "file": "r_snow.mp4",
+    "dur": 4,
+    "op": 0.4
+   }
+  ],
+  "ask": [
+   {
+    "at": [
+     "main_f",
+     "dad"
+    ],
+    "text": "What would you buy first? \ud83d\udcb8"
+   }
+  ],
+  "style": "deadzzz",
+  "noSkull": true,
+  "capChunk": 3,
+  "capSize": 60,
+  "topSize": 46,
+  "capHl": {
+   "money": "#3BE83B",
+   "six": "#3BE83B",
+   "figures": "#3BE83B",
+   "15": "#FFB020",
+   "pc": "#2E9BFF",
+   "two": "#FFB020",
+   "cars": "#FFB020",
+   "tours": "#E81CE8",
+   "content": "#2E9BFF",
+   "house": "#3BE83B",
+   "mom": "#E81CE8",
+   "dad": "#E81CE8",
+   "car": "#FFB020",
+   "turn": "#FF1A1A"
+  }
+ },
+ "spsubsdz": {
+  "cta": "",
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "rizz": [],
+  "blurOff": [
+   [
+    0,
+    99999
+   ]
+  ],
+  "wm": {
+   "file": "wm_aspire.png",
+   "x": 22,
+   "y": 432,
+   "w": 354
+  },
+  "musicVol": 0.3,
+  "src": "sp_subs_se.mp4",
+  "music": [
+   "monkeys_n",
+   0.5
+  ],
+  "top": "Speed hit 1 million subscribers in one week at 16",
+  "hl": {
+   "one": "#3BE83B",
+   "week": "#3BE83B"
+  },
+  "tints": [
+   [
+    [
+     "main",
+     "week"
+    ],
+    "G"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "back"
+   ],
+   [
+    "hook",
+    "happening"
+   ],
+   [
+    "main",
+    "million"
+   ],
+   [
+    "main",
+    "16"
+   ],
+   [
+    "main",
+    "fast"
+   ]
+  ],
+  "blowouts": [
+   [
+    "main",
+    "week"
+   ]
+  ],
+  "blackFlash": [],
+  "streaks": [],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "back"
+    ],
+    "off": 6,
+    "kind": "png",
+    "file": "e_laugh.png",
+    "dur": 36,
+    "x": 830,
+    "y": 720,
+    "size": 190,
+    "sfx": "r_ayo.mp3",
+    "sv": 0.2
+   },
+   {
+    "at": [
+     "main",
+     "week"
+    ],
+    "off": 6,
+    "kind": "sfx",
+    "file": "r_wow.mp3",
+    "v": 0.25
+   },
+   {
+    "at": [
+     "hook"
+    ],
+    "off": 0,
+    "kind": "ov",
+    "file": "r_snow.mp4",
+    "dur": 300,
+    "op": 0.4
+   },
+   {
+    "at": [
+     "hook"
+    ],
+    "off": 300,
+    "kind": "ov",
+    "file": "r_snow.mp4",
+    "dur": 300,
+    "op": 0.4
+   },
+   {
+    "at": [
+     "hook"
+    ],
+    "off": 600,
+    "kind": "ov",
+    "file": "r_snow.mp4",
+    "dur": 54,
+    "op": 0.4
+   }
+  ],
+  "ask": [
+   {
+    "at": [
+     "main",
+     "week",
+     1
+    ],
+    "text": "How fast did you hit 1k? \ud83d\udc40"
+   }
+  ],
+  "style": "deadzzz",
+  "noSkull": true,
+  "capChunk": 3,
+  "capSize": 60,
+  "topSize": 46,
+  "capHl": {
+   "million": "#3BE83B",
+   "subscribers": "#2E9BFF",
+   "week": "#3BE83B",
+   "16": "#FFB020",
+   "fast": "#FF1A1A",
+   "300000": "#FFB020",
+   "backflip": "#E81CE8",
+   "happening": "#FF1A1A"
+  }
+ },
+ "spfifadz": {
+  "cta": "",
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "rizz": [],
+  "blurOff": [
+   [
+    0,
+    99999
+   ]
+  ],
+  "wm": {
+   "file": "wm_aspire.png",
+   "x": 22,
+   "y": 432,
+   "w": 354
+  },
+  "musicVol": 0.3,
+  "src": "sp_fifa_se.mp4",
+  "music": [
+   "dubist_n",
+   2.0
+  ],
+  "top": "Speed got FIFA rights... his first thought wasn't money",
+  "hl": {
+   "FIFA": "#3BE83B",
+   "money": "#3BE83B"
+  },
+  "tints": [
+   [
+    [
+     "main_b",
+     "crazy"
+    ],
+    "G"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "money"
+   ],
+   [
+    "hook",
+    "streams"
+   ],
+   [
+    "main",
+    "FIFA"
+   ],
+   [
+    "main",
+    "rights"
+   ],
+   [
+    "main_b",
+    "lose"
+   ],
+   [
+    "main_b",
+    "stream"
+   ],
+   [
+    "main_c",
+    "first"
+   ]
+  ],
+  "blowouts": [
+   [
+    "main_b",
+    "games"
+   ]
+  ],
+  "blackFlash": [],
+  "streaks": [
+   [
+    "main_b"
+   ],
+   [
+    "main_c"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "Nah"
+    ],
+    "kind": "png",
+    "file": "e_laugh.png",
+    "dur": 36,
+    "x": 830,
+    "y": 720,
+    "size": 190,
+    "sfx": "r_huh.mp3",
+    "sv": 0.2
+   },
+   {
+    "at": [
+     "main_b",
+     "games"
+    ],
+    "off": 3,
+    "kind": "sfx",
+    "file": "r_wow.mp3",
+    "v": 0.22
+   },
+   {
+    "at": [
+     "hook"
+    ],
+    "off": 0,
+    "kind": "ov",
+    "file": "r_snow.mp4",
+    "dur": 300,
+    "op": 0.4
+   },
+   {
+    "at": [
+     "hook"
+    ],
+    "off": 300,
+    "kind": "ov",
+    "file": "r_snow.mp4",
+    "dur": 300,
+    "op": 0.4
+   },
+   {
+    "at": [
+     "hook"
+    ],
+    "off": 600,
+    "kind": "ov",
+    "file": "r_snow.mp4",
+    "dur": 119,
+    "op": 0.4
+   }
+  ],
+  "ask": [
+   {
+    "at": [
+     "main_c",
+     "first"
+    ],
+    "text": "Content or the money first? \ud83e\udd14"
+   }
+  ],
+  "style": "deadzzz",
+  "noSkull": true,
+  "capChunk": 3,
+  "capSize": 60,
+  "topSize": 46,
+  "capHl": {
+   "fifa": "#3BE83B",
+   "fox": "#2E9BFF",
+   "youtube": "#FF1A1A",
+   "rights": "#FFB020",
+   "games": "#3BE83B",
+   "crazy": "#FF1A1A",
+   "money": "#3BE83B",
+   "streams": "#2E9BFF",
+   "mind": "#E81CE8"
+  }
+ },
+ "sprulesdz": {
+  "cta": "",
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "rizz": [],
+  "blurOff": [
+   [
+    0,
+    99999
+   ]
+  ],
+  "wm": {
+   "file": "wm_aspire.png",
+   "x": 22,
+   "y": 432,
+   "w": 354
+  },
+  "musicVol": 0.3,
+  "src": "sp_rules_se.mp4",
+  "music": [
+   "sigilo_n",
+   5.4
+  ],
+  "top": "Speed's rules if you want to make it as a creator",
+  "hl": {
+   "rules": "#3BE83B"
+  },
+  "tints": [
+   [
+    [
+     "hook",
+     "bark"
+    ],
+    "G"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "fastest"
+   ],
+   [
+    "hook",
+    "Sui"
+   ],
+   [
+    "main",
+    "rules"
+   ],
+   [
+    "main_b",
+    "one"
+   ],
+   [
+    "main_c",
+    "show"
+   ],
+   [
+    "main_c",
+    "reps"
+   ],
+   [
+    "main_d",
+    "niche"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "Sui"
+   ]
+  ],
+  "blackFlash": [],
+  "streaks": [
+   [
+    "main_c"
+   ],
+   [
+    "main_d"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "main_c",
+     "discipline"
+    ],
+    "kind": "sfx",
+    "file": "r_correct.mp3",
+    "v": 0.25
+   },
+   {
+    "at": [
+     "hook"
+    ],
+    "off": 0,
+    "kind": "ov",
+    "file": "r_snow.mp4",
+    "dur": 300,
+    "op": 0.4
+   },
+   {
+    "at": [
+     "hook"
+    ],
+    "off": 300,
+    "kind": "ov",
+    "file": "r_snow.mp4",
+    "dur": 174,
+    "op": 0.4
+   }
+  ],
+  "ask": [
+   {
+    "at": [
+     "main_d",
+     "Find",
+     1
+    ],
+    "text": "What\u2019s your niche? \ud83d\udc40"
+   }
+  ],
+  "style": "deadzzz",
+  "noSkull": true,
+  "capChunk": 3,
+  "capSize": 60,
+  "topSize": 46,
+  "capHl": {
+   "discipline": "#FF1A1A",
+   "one": "#FFB020",
+   "two": "#FFB020",
+   "niche": "#3BE83B",
+   "yourself": "#3BE83B",
+   "speed": "#2E9BFF",
+   "fastest": "#FFB020",
+   "alive": "#FFB020",
+   "bark": "#E81CE8",
+   "sui": "#3BE83B",
+   "reps": "#2E9BFF",
+   "hours": "#2E9BFF",
+   "rules": "#3BE83B"
+  }
+ },
+ "spschooldz": {
+  "cta": "",
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "rizz": [],
+  "blurOff": [
+   [
+    0,
+    99999
+   ]
+  ],
+  "wm": {
+   "file": "wm_aspire.png",
+   "x": 22,
+   "y": 432,
+   "w": 354
+  },
+  "musicVol": 0.3,
+  "src": "sp_school_se.mp4",
+  "music": [
+   "blueyk_n",
+   23.5
+  ],
+  "noSkull": true,
+  "top": "Speed went back to school at 16... nobody talked to him",
+  "hl": {
+   "nobody": "#FF1A1A"
+  },
+  "tints": [
+   [
+    [
+     "main_c",
+     "isolated"
+    ],
+    "R"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "friends"
+   ],
+   [
+    "main",
+    "fame"
+   ],
+   [
+    "main_b",
+    "normal"
+   ],
+   [
+    "main_b",
+    "school"
+   ],
+   [
+    "main_b",
+    "famous"
+   ],
+   [
+    "main_c",
+    "nobody"
+   ]
+  ],
+  "blowouts": [],
+  "blackFlash": [],
+  "streaks": [
+   [
+    "main_b"
+   ],
+   [
+    "main_c"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "main_c",
+     "nobody"
+    ],
+    "kind": "png",
+    "file": "e_sob.png",
+    "dur": 34,
+    "x": 830,
+    "y": 760,
+    "size": 190,
+    "sfx": "r_aww.mp3",
+    "sv": 0.2
+   },
+   {
+    "at": [
+     "hook"
+    ],
+    "off": 0,
+    "kind": "ov",
+    "file": "r_snow.mp4",
+    "dur": 300,
+    "op": 0.4
+   },
+   {
+    "at": [
+     "hook"
+    ],
+    "off": 300,
+    "kind": "ov",
+    "file": "r_snow.mp4",
+    "dur": 300,
+    "op": 0.4
+   },
+   {
+    "at": [
+     "hook"
+    ],
+    "off": 600,
+    "kind": "ov",
+    "file": "r_snow.mp4",
+    "dur": 215,
+    "op": 0.4
+   }
+  ],
+  "ask": [
+   {
+    "at": [
+     "main_c",
+     "talk"
+    ],
+    "text": "Would you have talked to him? \ud83e\udd14"
+   }
+  ],
+  "style": "deadzzz",
+  "capChunk": 3,
+  "capSize": 60,
+  "topSize": 46,
+  "capHl": {
+   "school": "#2E9BFF",
+   "16": "#FFB020",
+   "kicked": "#FF1A1A",
+   "out": "#FF1A1A",
+   "famous": "#FFB020",
+   "isolated": "#E81CE8",
+   "nobody": "#FF1A1A",
+   "friends": "#3BE83B",
+   "normal": "#2E9BFF",
+   "fame": "#FFB020"
+  }
+ },
+ "spboxesdz": {
+  "cta": "",
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "rizz": [],
+  "blurOff": [
+   [
+    0,
+    99999
+   ]
+  ],
+  "wm": {
+   "file": "wm_aspire.png",
+   "x": 22,
+   "y": 432,
+   "w": 354
+  },
+  "musicVol": 0.3,
+  "src": "sp_boxes_se.mp4",
+  "music": [
+   "uranium_n",
+   9.3
+  ],
+  "noSkull": true,
+  "top": "Speed's 3-box test before he says yes to any brand deal",
+  "hl": {
+   "3-box": "#3BE83B"
+  },
+  "tints": [
+   [
+    [
+     "main_d",
+     "fake"
+    ],
+    "R"
+   ],
+   [
+    [
+     "hook",
+     "go"
+    ],
+    "G"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "three"
+   ],
+   [
+    "main",
+    "work"
+   ],
+   [
+    "main_b",
+    "three"
+   ],
+   [
+    "main_d",
+    "first"
+   ],
+   [
+    "main_d",
+    "second"
+   ],
+   [
+    "main_d",
+    "third"
+   ],
+   [
+    "main_d",
+    "sustainable"
+   ]
+  ],
+  "blowouts": [],
+  "blackFlash": [],
+  "streaks": [
+   [
+    "main_d"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "smart"
+    ],
+    "kind": "sfx",
+    "file": "r_correct.mp3",
+    "v": 0.28
+   },
+   {
+    "at": [
+     "hook"
+    ],
+    "off": 0,
+    "kind": "ov",
+    "file": "r_snow.mp4",
+    "dur": 300,
+    "op": 0.4
+   },
+   {
+    "at": [
+     "hook"
+    ],
+    "off": 300,
+    "kind": "ov",
+    "file": "r_snow.mp4",
+    "dur": 300,
+    "op": 0.4
+   },
+   {
+    "at": [
+     "hook"
+    ],
+    "off": 600,
+    "kind": "ov",
+    "file": "r_snow.mp4",
+    "dur": 187,
+    "op": 0.4
+   }
+  ],
+  "ask": [
+   {
+    "at": [
+     "main_d",
+     "third"
+    ],
+    "text": "Which box matters most? \ud83d\udc40"
+   }
+  ],
+  "style": "deadzzz",
+  "capChunk": 3,
+  "capSize": 60,
+  "topSize": 46,
+  "capHl": {
+   "three": "#3BE83B",
+   "boxes": "#3BE83B",
+   "first": "#FFB020",
+   "second": "#FFB020",
+   "third": "#FFB020",
+   "fans": "#2E9BFF",
+   "fake": "#FF1A1A",
+   "sustainable": "#E81CE8",
+   "smart": "#3BE83B",
+   "go": "#3BE83B"
+  }
+ },
+ "spemmadz": {
+  "cta": "",
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "rizz": [],
+  "blurOff": [
+   [
+    0,
+    99999
+   ]
+  ],
+  "wm": {
+   "file": "wm_aspire.png",
+   "x": 22,
+   "y": 432,
+   "w": 354
+  },
+  "musicVol": 0.3,
+  "src": "sp_emma_se.mp4",
+  "music": [
+   "buzeira_n",
+   19.3
+  ],
+  "noSkull": true,
+  "top": "Emma Grede's advice to Speed on keeping the hype",
+  "hl": {
+   "hype": "#3BE83B"
+  },
+  "tints": [
+   [
+    [
+     "main_b",
+     "cake"
+    ],
+    "G"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "product"
+   ],
+   [
+    "hook",
+    "customer"
+   ],
+   [
+    "main",
+    "sustain"
+   ],
+   [
+    "main_b",
+    "everybody"
+   ],
+   [
+    "main_b",
+    "cherry"
+   ],
+   [
+    "main_b",
+    "two"
+   ],
+   [
+    "main_b",
+    "startup"
+   ]
+  ],
+  "blowouts": [],
+  "blackFlash": [],
+  "streaks": [
+   [
+    "main_b"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook"
+    ],
+    "off": 0,
+    "kind": "ov",
+    "file": "r_snow.mp4",
+    "dur": 300,
+    "op": 0.4
+   },
+   {
+    "at": [
+     "hook"
+    ],
+    "off": 300,
+    "kind": "ov",
+    "file": "r_snow.mp4",
+    "dur": 300,
+    "op": 0.4
+   },
+   {
+    "at": [
+     "hook"
+    ],
+    "off": 600,
+    "kind": "ov",
+    "file": "r_snow.mp4",
+    "dur": 260,
+    "op": 0.4
+   }
+  ],
+  "ask": [
+   {
+    "at": [
+     "main_b",
+     "apparel"
+    ],
+    "text": "Would you buy his shoe? \ud83d\udc5f"
+   }
+  ],
+  "style": "deadzzz",
+  "capChunk": 3,
+  "capSize": 60,
+  "topSize": 46,
+  "capHl": {
+   "hype": "#3BE83B",
+   "cherry": "#FF1A1A",
+   "cake": "#E81CE8",
+   "product": "#2E9BFF",
+   "customer": "#FFB020",
+   "two": "#FFB020",
+   "startup": "#2E9BFF",
+   "marketing": "#FFB020"
+  }
  }
 }

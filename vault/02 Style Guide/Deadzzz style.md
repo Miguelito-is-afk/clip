@@ -19,3 +19,10 @@ poori pack, vipfx pack (texts xml, snow overlay, Lemon Milk).
 ## How it is built here
 - Guess.tsx `style: 'deadzzz'`: Lemon Milk caps, neon same-colour glow, word pop-in, 3-word lines, coloured key words.
 - tools/grade_se.sh: curve (hi 1.19 / sh 0.88), warm soft-light colourize 35 %, soft glow, horizontal highlight streaks, sharpen.
+
+## Podcast use (IShowSpeed x Aspire, Dec 2026)
+- `plan_sp.py` makes `<id>dz` copies of every VverPaldo cut: same scenes/music/SFX/logo, Lemon Milk hook at **46 px**
+  (54 wraps to 3 lines in a 1000 px band), capSize 60, 3-word lines, per-clip `capHl`.
+- Source: `tools/grade_se.sh <raw> public/sp_<clip>_se.mp4 14`.
+- vipfx falling-snow overlay (`res/r_snow.mp4`) as `ov` extras every 300 frames over the box, screen blend at 40 %.
+- Hooks use plain ASCII (`...`, `'`): Lemon Milk has no curly quote / ellipsis glyphs.
