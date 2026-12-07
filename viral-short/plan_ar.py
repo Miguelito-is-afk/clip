@@ -17,13 +17,16 @@ AR = {  # hook (white line, yellow line), end card, emoji, music bed, extra colo
  'emma':   (("How do you keep", "the hype going?"), '*PRODUCT + CUSTOMER*', 'e_heart.png'),
 }
 GRAD = {'reason': f'{M}>{R}', 'million': f'{G}>{Y}', 'sui': f'{G}>{B}', 'cake': f'{M}>{O}', 'friends': f'{G}>{Y}', 'boxes': f'{G}>{Y}'}
+# wide two-shots can't fit 3:4: punch in on whoever talks (wide frame: Emma face ~(470,410), Speed ~(1420,400))
+SPK, EMW = [1420, 1.75, 430], [480, 1.75, 440]
+WIDE = {('fame', 'main_c', 111): SPK, ('subs', 'main', 318): SPK, ('subs', 'hook', 0): EMW, ('emma', 'main_b', 262): EMW}
 gen, cfg = {}, {}
 for c, (hook, end, emoji) in AR.items():
     k = 'sp' + c
     sc = copy.deepcopy(gen0[k])
     sc = sc[1:] + sc[:1]   # chronological: story, then the payoff line
     for s in sc:
-        s['crops'] = [[t, x, round(z * Z, 3), y - 20] for t, x, z, y in s['crops']]
+        s['crops'] = [[t] + WIDE.get((c, s['id'], t), [x, round(z * Z, 3), y - 20]) for t, x, z, y in s['crops']]
     c0 = cfg0[k + 'dz']
     hl = {**c0['capHl'], **{w: g for w, g in GRAD.items() if w in c0['capHl']}}
     gen[c] = sc
