@@ -1,0 +1,37 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:M;src:url('file:///home/user/clip/public/fonts/Montserrat-Black.woff2');font-weight:900}
+html,body{margin:0;background:#000}
+.sky{position:absolute;inset:0;background:linear-gradient(180deg,#140630 0%,#3a0b5e 28%,#a3176f 52%,#ff4f6d 68%,#ff9a3c 82%,#ffd166 100%)}
+.sun{position:absolute;border-radius:50%;background:linear-gradient(180deg,#fff3a8 0%,#ffb347 45%,#ff3c7a 100%);
+ -webkit-mask:repeating-linear-gradient(180deg,#000 0 26px,transparent 26px 34px);mask:repeating-linear-gradient(180deg,#000 0 26px,transparent 26px 34px)}
+.sea{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(180deg,#2a0a45,#0b0218)}
+.t{position:absolute;font-family:M;font-weight:900;color:#fff;text-align:center;left:0;right:0;letter-spacing:.02em}
+.grad{background:linear-gradient(180deg,#fff 0%,#ffe27a 45%,#ff5fa2 100%);-webkit-background-clip:text;color:transparent;filter:drop-shadow(0 8px 0 #2a0640) drop-shadow(0 0 30px rgba(255,80,160,.6))}
+svg{position:absolute;bottom:0}
+</style></head><body><div id="root"></div>
+<script>
+const P=`<path d="M0 0 C-6 -120 -2 -260 14 -400" stroke="#08020f" stroke-width="18" fill="none"/>
+<g fill="#08020f" transform="translate(14,-400)">
+<path d="M0 0 C60 -40 130 -30 190 20 C130 -5 70 0 0 10Z"/><path d="M0 0 C-60 -40 -130 -30 -190 20 C-130 -5 -70 0 0 10Z"/>
+<path d="M0 0 C40 -70 110 -100 170 -80 C110 -60 50 -30 0 8Z"/><path d="M0 0 C-40 -70 -110 -100 -170 -80 C-110 -60 -50 -30 0 8Z"/>
+<path d="M0 0 C10 -60 0 -110 -20 -140 C20 -110 25 -60 6 6Z"/><path d="M0 0 C50 10 110 60 130 120 C90 70 50 40 0 12Z"/><path d="M0 0 C-50 10 -110 60 -130 120 C-90 70 -50 40 0 12Z"/></g>`;
+const palm=(x,b,s,flip)=>`<g transform="translate(${x},${b}) scale(${flip?-s:s},${s})">${P}</g>`;
+const mode=location.hash.slice(1);
+let h='';
+if(mode==='pfp'){ // 800x800
+ h=`<div style="position:relative;width:800px;height:800px;overflow:hidden">
+ <div class="sky"></div><div class="sun" style="width:520px;height:520px;left:140px;top:250px"></div>
+ <div class="sea" style="height:150px"></div>
+ <svg width="800" height="800">${palm(70,800,1.25,false)}${palm(740,800,1.1,true)}</svg>
+ <div class="t grad" style="top:150px;font-size:230px;line-height:1">FGM</div>
+ <div class="t" style="top:420px;font-size:74px;text-shadow:0 6px 0 #2a0640,0 0 24px rgba(0,0,0,.5)">GTA VI</div></div>`;
+} else { // 2560x1440 banner, safe area 1546x423 centred
+ h=`<div style="position:relative;width:2560px;height:1440px;overflow:hidden">
+ <div class="sky"></div><div class="sun" style="width:900px;height:900px;left:830px;top:560px"></div>
+ <div class="sea" style="height:420px"></div>
+ <svg width="2560" height="1440">${palm(420,1440,1.9,false)}${palm(250,1440,1.4,true)}${palm(2150,1440,1.8,true)}${palm(2330,1440,1.35,false)}</svg>
+ <div class="t grad" style="top:585px;font-size:112px;line-height:1;-webkit-text-stroke:0">FOLTYN GTA MOMENTS</div>
+ <div class="t" style="top:745px;font-size:37px;text-shadow:0 4px 0 #2a0640,0 0 18px rgba(0,0,0,.6)">THE CRAZIEST GTA 6 CLIPS FROM @FOLTYNFAMILY · NEW CLIPS DAILY</div></div>`;
+}
+document.getElementById('root').innerHTML=h;
+</script></body></html>
