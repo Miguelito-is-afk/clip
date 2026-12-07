@@ -1,162 +1,198 @@
 {
- "tlpacks": {
-  "top": "Trevor Lawrence reacts to packs full of only HIM",
+ "cmachris": {
+  "top": "chris stapleton and mumford on one stage is unfair to everyone else",
   "hl": {
-   "only": "#FF2A2A",
-   "HIM": "#FF2A2A"
+   "unfair": "#58EE28"
   },
   "cta": "",
   "music": [
    "goodbye",
-   35
+   0
   ],
-  "musicVol": 0.4,
   "intro": true,
   "hardcut": true,
-  "cutSfx": "flash.mp3",
-  "src": "tl_packs.mp4",
+  "origAudio": true,
+  "capY": 1330,
+  "src": "cma.mp4",
   "ctaAt": null,
   "track": "",
   "calls": [],
-  "tints": [
-   [
-    [
-     "hook",
-     "weird"
-    ],
-    "R"
-   ],
-   [
-    [
-     "main_b",
-     "T-Law",
-     1
-    ],
-    "G"
-   ]
-  ],
+  "tints": [],
   "rizz": [],
   "punch": [
    [
-    "hook",
-    "you"
-   ],
-   [
-    "hook",
-    "weird"
-   ],
-   [
-    "hook",
-    "every"
-   ],
-   [
-    "hook",
-    "card",
-    1
-   ],
-   [
-    "main",
-    "digital"
-   ],
-   [
-    "main",
-    "backyardpacks"
-   ],
-   [
-    "main",
-    "house"
-   ],
-   [
-    "main_b",
-    "T-Law"
-   ],
-   [
-    "main_b",
-    "live"
-   ],
-   [
-    "main_b",
-    "T-Law",
-    1
-   ],
-   [
-    "main_b",
-    "Trevor"
+    "s2"
    ]
   ],
-  "blowouts": [
-   [
-    "hook",
-    "weird"
-   ]
-  ],
-  "blackFlash": [
-   [
-    "main_b"
-   ]
-  ],
-  "streaks": [
-   [
-    "main",
-    "where"
-   ],
-   [
-    "main_b",
-    "So"
-   ]
-  ],
-  "extras": [
-   {
-    "at": [
-     "hook",
-     "weird"
-    ],
-    "off": 4,
-    "kind": "sfx",
-    "file": "r_huh.mp3",
-    "v": 0.35
-   },
-   {
-    "at": [
-     "hook",
-     "card",
-     1
-    ],
-    "kind": "png",
-    "file": "e_skull.png",
-    "dur": 30,
-    "x": 820,
-    "y": 700,
-    "size": 190,
-    "sfx": "r_fah.mp3",
-    "sv": 0.3
-   },
-   {
-    "at": [
-     "main",
-     "backyardpacks"
-    ],
-    "kind": "sfx",
-    "file": "r_ding.mp3",
-    "v": 0.35
-   },
-   {
-    "at": [
-     "main_b",
-     "Trevor"
-    ],
-    "kind": "sfx",
-    "file": "r_wow.mp3",
-    "v": 0.3
-   }
-  ],
+  "blowouts": [],
+  "blackFlash": [],
+  "streaks": [],
+  "extras": [],
   "ask": [
    {
     "at": [
-     "main_b",
-     "every"
+     "s2"
     ],
-    "text": "Would YOU rip a T-Law pack? \ud83d\udd25"
+    "text": "rate this voice 1-10 \ud83d\udd25"
+   }
+  ]
+ },
+ "cmadebut": {
+  "top": "they did NOT have to go this hard on their CMAS debut",
+  "hl": {
+   "NOT": "#FF2A2A"
+  },
+  "cta": "",
+  "music": [
+   "goodbye",
+   0
+  ],
+  "intro": true,
+  "hardcut": true,
+  "origAudio": true,
+  "capY": 1330,
+  "src": "cma.mp4",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "tints": [],
+  "rizz": [],
+  "punch": [
+   [
+    "s1"
+   ],
+   [
+    "s2"
+   ]
+  ],
+  "blowouts": [],
+  "blackFlash": [],
+  "streaks": [],
+  "extras": [],
+  "ask": [
+   {
+    "at": [
+     "s2"
+    ],
+    "text": "who else got chills? \ud83e\udd76"
+   }
+  ]
+ },
+ "cmabrit": {
+  "top": "the british invasion of nashville was not on my 2026 bingo card",
+  "hl": {
+   "nashville": "#58EE28"
+  },
+  "cta": "",
+  "music": [
+   "goodbye",
+   0
+  ],
+  "intro": true,
+  "hardcut": true,
+  "origAudio": true,
+  "capY": 1330,
+  "src": "cma.mp4",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "tints": [],
+  "rizz": [],
+  "punch": [
+   [
+    "s2"
+   ]
+  ],
+  "blowouts": [],
+  "blackFlash": [],
+  "streaks": [],
+  "extras": [],
+  "ask": [
+   {
+    "at": [
+     "s3"
+    ],
+    "text": "would you see them live? \ud83c\udf9f\ufe0f"
+   }
+  ]
+ },
+ "cmaopen": {
+  "top": "mumford & sons at the CMAS. i repeat. mumford & sons at the CMAS",
+  "hl": {
+   "CMAS.": "#58EE28",
+   "CMAS": "#58EE28"
+  },
+  "cta": "",
+  "music": [
+   "goodbye",
+   0
+  ],
+  "intro": true,
+  "hardcut": true,
+  "origAudio": true,
+  "capY": 1330,
+  "src": "cma.mp4",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "tints": [],
+  "rizz": [],
+  "punch": [
+   [
+    "s1"
+   ]
+  ],
+  "blowouts": [],
+  "blackFlash": [],
+  "streaks": [],
+  "extras": [],
+  "ask": [
+   {
+    "at": [
+     "s2"
+    ],
+    "text": "did you catch this live? \ud83d\udc40"
+   }
+  ]
+ },
+ "cmamapleton": {
+  "top": "i'm officially naming the marcus mumford & chris stapleton duo, mapleton",
+  "hl": {
+   "mapleton": "#58EE28"
+  },
+  "cta": "",
+  "music": [
+   "goodbye",
+   0
+  ],
+  "intro": true,
+  "hardcut": true,
+  "origAudio": true,
+  "capY": 1330,
+  "src": "cma.mp4",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "tints": [],
+  "rizz": [],
+  "punch": [
+   [
+    "s1"
+   ],
+   [
+    "s4"
+   ]
+  ],
+  "blowouts": [],
+  "blackFlash": [],
+  "streaks": [],
+  "extras": [],
+  "ask": [
+   {
+    "at": [
+     "s4"
+    ],
+    "text": "rate this collab 1-10 \ud83d\udd25"
    }
   ]
  }
