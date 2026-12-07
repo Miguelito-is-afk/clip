@@ -30,7 +30,7 @@ const SHADOW = '0 4px 10px rgba(0,0,0,0.85), 0 0 3px rgba(0,0,0,0.6)';
 // one caption word: white, or coloured with glow; 'a>b' = horizontal gradient fill
 const Word: React.FC<{w: string; c?: string; k: number}> = ({w, c, k}) => {
   const ent = {transform: `scale(${interpolate(k, [0, 2, 4], [1.28, 1.06, 1], clamp)})`, filter: k < 3 ? `blur(${[4, 2, 1][k]}px)` : undefined, opacity: interpolate(k, [0, 2], [0.4, 1], clamp)};
-  const base: React.CSSProperties = {display: 'inline-block', margin: '0 0.14em', ...ent};
+  const base: React.CSSProperties = {display: 'inline-block', margin: '0 0.24em', ...ent};
   if (!c) return <span style={{...base, color: '#fff', textShadow: SHADOW}}>{w}</span>;
   if (c.includes('>')) { const [a, b] = c.split('>');
     return <span style={{...base, filter: `${ent.filter ?? ''} drop-shadow(0 0 8px ${a}) drop-shadow(0 3px 6px rgba(0,0,0,0.8))`}}>
@@ -53,9 +53,9 @@ export const Aspire: React.FC<{edit: string}> = ({edit}) => {
 
   // current scene / shot (the tail keeps the last scene's video running)
   const si = Math.min(SC.length - 1, SC.findIndex((s) => f >= START[s.id] && f < START[s.id] + s.durationInFrames) + (f >= BODY ? SC.length : 0));
-  const sc = SC[si < 0 ? SC.length - 1 : si], lf = f - START[sc.id];
+  const sc = SC[si < 0 ? SC.length - 1 : si], lf = tail >= 0 ? tail : f - START[sc.id];   // outro replays the last shot from its start
   const shots = sc.crops, ci = shots.filter(([t]) => t <= lf).length - 1, shot = shots[Math.max(0, ci)];
-  const shotEnd = shots[ci + 1]?.[0] ?? sc.durationInFrames + (sc === SC[SC.length - 1] ? cfg.end.tail : 0);
+  const shotEnd = tail >= 0 ? cfg.end.tail : shots[ci + 1]?.[0] ?? sc.durationInFrames;
   const [, cx, cz, cy] = shot;
   const push = 1 + 0.07 * Math.min(1, (lf - shot[0]) / Math.max(1, shotEnd - shot[0]));
   const pd = PUNCH.map((t) => f - t).find((d) => d >= 0 && d < 10), punch = pd === undefined ? 1 : interpolate(pd, [0, 2, 10], [1.08, 1.07, 1], clamp);
@@ -76,14 +76,15 @@ export const Aspire: React.FC<{edit: string}> = ({edit}) => {
   const HD = cfg.hookDur ?? 120, hk = f < HD ? interpolate(f, [4, 10, HD - 8, HD], [0, 1, 1, 0], clamp) : 0;
   const hs = interpolate(f, [4, 8, 11], [0.7, 1.06, 1], clamp);
   const ek = tail - 6, endS = interpolate(ek, [0, 5, 8, 11], [0.3, 1.12, 0.96, 1], clamp);
-  const vol = (fr: number) => fr >= BODY ? interpolate(fr - BODY, [0, 6], [1, 0], clamp) : 1;
 
   return <AbsoluteFill style={{background: '#000', overflow: 'hidden'}}>
     <AbsoluteFill style={{transform: `scale(${push * punch})`, transformOrigin: `50% 42%`, filter}}>
-      <Series>{SC.map((s, i) => <Series.Sequence key={s.id} durationInFrames={s.durationInFrames + (i === SC.length - 1 ? cfg.end.tail : 0)}>
-        <OffthreadVideo src={staticFile(cfg.src)} startFrom={Math.round(s.videoStartSec * 30)} volume={(fr) => i === SC.length - 1 ? vol(fr + START[s.id]) : 1}
-          style={{position: 'absolute', left: s === sc ? left : 0, top: s === sc ? top : 0, width: s === sc ? vw : 1920 * S0, height: s === sc ? vh : H}} />
-      </Series.Sequence>)}</Series>
+      <Series>{SC.map((s) => <Series.Sequence key={s.id} durationInFrames={s.durationInFrames}>
+        <OffthreadVideo src={staticFile(cfg.src)} startFrom={Math.round(s.videoStartSec * 30)} style={{position: 'absolute', left, top, width: vw, height: vh}} />
+      </Series.Sequence>)}
+        <Series.Sequence durationInFrames={cfg.end.tail}>
+          <OffthreadVideo src={staticFile(cfg.src)} muted startFrom={Math.round(SC[SC.length - 1].videoStartSec * 30)} style={{position: 'absolute', left, top, width: vw, height: vh}} />
+        </Series.Sequence></Series>
     </AbsoluteFill>
     {tint && <AbsoluteFill style={{background: tint[1], opacity: tint[0], mixBlendMode: 'multiply'}} />}
     <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 45%, transparent 55%, rgba(0,0,0,0.45) 100%)'}} />
