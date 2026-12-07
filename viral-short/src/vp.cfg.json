@@ -1,20 +1,20 @@
 {
- "tlplaybook": {
-  "top": "How big is Trevor Lawrence's NFL playbook?",
+ "tlpacks": {
+  "top": "Trevor Lawrence reacts to packs full of only HIM",
   "hl": {
-   "NFL": "#3BE83B",
-   "playbook?": "#3BE83B"
+   "only": "#FF2A2A",
+   "HIM": "#FF2A2A"
   },
   "cta": "",
   "music": [
    "goodbye",
-   0
+   35
   ],
   "musicVol": 0.4,
   "intro": true,
   "hardcut": true,
   "cutSfx": "flash.mp3",
-  "src": "tl_playbook.mp4",
+  "src": "tl_packs.mp4",
   "ctaAt": null,
   "track": "",
   "calls": [],
@@ -22,14 +22,15 @@
    [
     [
      "hook",
-     "hundreds"
+     "weird"
     ],
-    "G"
+    "R"
    ],
    [
     [
      "main_b",
-     "OTAs"
+     "T-Law",
+     1
     ],
     "G"
    ]
@@ -38,53 +39,55 @@
   "punch": [
    [
     "hook",
-    "installing"
+    "you"
    ],
    [
     "hook",
-    "entire"
+    "weird"
    ],
    [
     "hook",
-    "hundreds"
+    "every"
    ],
    [
     "hook",
-    "plays"
+    "card",
+    1
    ],
    [
     "main",
-    "playbook"
+    "digital"
    ],
    [
     "main",
-    "week"
+    "backyardpacks"
+   ],
+   [
+    "main",
+    "house"
    ],
    [
     "main_b",
-    "offense"
+    "T-Law"
    ],
    [
     "main_b",
-    "whole"
+    "live"
    ],
    [
     "main_b",
-    "OTAs"
+    "T-Law",
+    1
    ],
    [
     "main_b",
-    "own"
-   ],
-   [
-    "main_b",
-    "training"
+    "Trevor"
    ]
   ],
   "blowouts": [
    [
     "hook",
-    "hundreds"
+    "weird"
    ]
   ],
   "blackFlash": [
@@ -94,59 +97,66 @@
   ],
   "streaks": [
    [
+    "main",
+    "where"
+   ],
+   [
     "main_b",
-    "so"
+    "So"
    ]
   ],
   "extras": [
    {
     "at": [
      "hook",
-     "hundreds"
+     "weird"
     ],
+    "off": 4,
     "kind": "sfx",
-    "file": "r_shock.mp3",
+    "file": "r_huh.mp3",
     "v": 0.35
    },
    {
     "at": [
      "hook",
-     "plays"
+     "card",
+     1
     ],
-    "off": 6,
     "kind": "png",
-    "file": "e_think.png",
-    "dur": 28,
+    "file": "e_skull.png",
+    "dur": 30,
     "x": 820,
     "y": 700,
-    "size": 180
+    "size": 190,
+    "sfx": "r_fah.mp3",
+    "sv": 0.3
    },
    {
     "at": [
      "main",
-     "week"
-    ],
-    "kind": "sfx",
-    "file": "r_suspense.mp3",
-    "v": 0.3
-   },
-   {
-    "at": [
-     "main_b",
-     "same"
+     "backyardpacks"
     ],
     "kind": "sfx",
     "file": "r_ding.mp3",
     "v": 0.35
+   },
+   {
+    "at": [
+     "main_b",
+     "Trevor"
+    ],
+    "kind": "sfx",
+    "file": "r_wow.mp3",
+    "v": 0.3
    }
   ],
   "ask": [
    {
     "at": [
      "main_b",
-     "because"
+     "every"
     ],
-    "text": "Could YOU learn it in 3 months? \ud83e\udde0"
+    "text": "Would YOU rip a T-Law pack? \ud83d\udd25"
    }
   ]
  }
