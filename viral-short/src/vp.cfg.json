@@ -1,10 +1,5 @@
 {
- "tlpacks": {
-  "top": "Trevor Lawrence reacts to packs full of only HIM",
-  "hl": {
-   "only": "#FF2A2A",
-   "HIM": "#FF2A2A"
-  },
+ "fmboat": {
   "cta": "",
   "music": [
    "goodbye",
@@ -14,112 +9,266 @@
   "intro": true,
   "hardcut": true,
   "cutSfx": "flash.mp3",
-  "src": "tl_packs.mp4",
   "ctaAt": null,
   "track": "",
   "calls": [],
+  "rizz": [],
+  "src": "fm_boat.mp4",
+  "top": "bro really sank a whole boat with just bullets in gta 6",
+  "hl": {
+   "sank": "#58EE28"
+  },
   "tints": [
    [
     [
-     "hook",
-     "weird"
+     "main",
+     "stars"
     ],
     "R"
    ],
    [
     [
-     "main_b",
-     "T-Law",
-     1
+     "main",
+     "confirmed"
     ],
     "G"
    ]
   ],
-  "rizz": [],
   "punch": [
    [
     "hook",
-    "you"
+    "actually"
    ],
    [
     "hook",
-    "weird"
-   ],
-   [
-    "hook",
-    "every"
-   ],
-   [
-    "hook",
-    "card",
-    1
+    "underwater"
    ],
    [
     "main",
-    "digital"
+    "three"
    ],
    [
     "main",
-    "backyardpacks"
+    "bad"
    ],
    [
     "main",
-    "house"
+    "boat"
    ],
    [
-    "main_b",
-    "T-Law"
+    "main",
+    "headshot"
    ],
    [
-    "main_b",
-    "live"
+    "main",
+    "boat's"
    ],
    [
-    "main_b",
-    "T-Law",
-    1
+    "main",
+    "actually"
    ],
    [
-    "main_b",
-    "Trevor"
+    "main",
+    "Yes"
    ]
   ],
   "blowouts": [
    [
     "hook",
-    "weird"
+    "underwater"
    ]
   ],
   "blackFlash": [
    [
-    "main_b"
+    "main",
+    "headshot"
    ]
   ],
   "streaks": [
    [
     "main",
-    "where"
+    "Oh",
+    1
    ],
    [
-    "main_b",
-    "So"
+    "main",
+    "Okay",
+    1
    ]
   ],
   "extras": [
    {
     "at": [
-     "hook",
-     "weird"
+     "main",
+     "stars"
     ],
-    "off": 4,
     "kind": "sfx",
     "file": "r_huh.mp3",
     "v": 0.35
    },
    {
     "at": [
+     "main",
+     "headshot"
+    ],
+    "kind": "png",
+    "file": "e_skull.png",
+    "dur": 28,
+    "x": 820,
+    "y": 700,
+    "size": 180,
+    "sfx": "r_fah.mp3",
+    "sv": 0.3
+   },
+   {
+    "at": [
+     "main",
+     "boat's"
+    ],
+    "kind": "sfx",
+    "file": "r_wow.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "main",
+     "confirmed"
+    ],
+    "kind": "sfx",
+    "file": "r_correct.mp3",
+    "v": 0.4
+   }
+  ],
+  "ask": [
+   {
+    "at": [
+     "main",
+     "Yes"
+    ],
+    "text": "Did you know boats can sink in GTA 6? \ud83d\udea4"
+   }
+  ]
+ },
+ "fmcop": {
+  "cta": "",
+  "music": [
+   "goodbye",
+   35
+  ],
+  "musicVol": 0.4,
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "rizz": [],
+  "src": "fm_cop.mp4",
+  "top": "bro took a selfie with a cop in gta 6 and got WASTED",
+  "hl": {
+   "WASTED": "#FF2A2A"
+  },
+  "tints": [
+   [
+    [
      "hook",
-     "card",
+     "brutally"
+    ],
+    "R"
+   ],
+   [
+    [
+     "main",
+     "confirmed"
+    ],
+    "G"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "arrested"
+   ],
+   [
+    "hook",
+    "brutally"
+   ],
+   [
+    "hook",
+    "shot"
+   ],
+   [
+    "main",
+    "cop"
+   ],
+   [
+    "main",
+    "picture"
+   ],
+   [
+    "main",
+    "phone"
+   ],
+   [
+    "main",
+    "pop"
+   ],
+   [
+    "main",
+    "girl"
+   ],
+   [
+    "main",
+    "myth"
+   ]
+  ],
+  "blowouts": [
+   [
+    "main",
+    "pop"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "main",
+    "Yeah",
+    1
+   ]
+  ],
+  "streaks": [
+   [
+    "main",
+    "So"
+   ],
+   [
+    "main",
+    "It's"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "main",
+     "pop"
+    ],
+    "kind": "sfx",
+    "file": "r_camflash.mp3",
+    "v": 0.4
+   },
+   {
+    "at": [
+     "main",
+     "looking"
+    ],
+    "kind": "sfx",
+    "file": "r_shock.mp3",
+    "v": 0.35,
+    "off": 18
+   },
+   {
+    "at": [
+     "main",
+     "Yeah",
      1
     ],
     "kind": "png",
@@ -127,36 +276,320 @@
     "dur": 30,
     "x": 820,
     "y": 700,
-    "size": 190,
+    "size": 180,
     "sfx": "r_fah.mp3",
     "sv": 0.3
    },
    {
     "at": [
      "main",
-     "backyardpacks"
+     "confirmed"
     ],
     "kind": "sfx",
-    "file": "r_ding.mp3",
+    "file": "r_correct.mp3",
+    "v": 0.4
+   }
+  ],
+  "ask": [
+   {
+    "at": [
+     "main",
+     "myth"
+    ],
+    "text": "Would you risk the selfie? \ud83d\udcf8"
+   }
+  ]
+ },
+ "fmlazy": {
+  "cta": "",
+  "music": [
+   "goodbye",
+   35
+  ],
+  "musicVol": 0.4,
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "rizz": [],
+  "src": "fm_lazy.mp4",
+  "top": "the cops in gta 6 ran out of breath chasing him",
+  "hl": {
+   "breath": "#FF2A2A"
+  },
+  "tints": [
+   [
+    [
+     "main",
+     "AHHHHH"
+    ],
+    "R"
+   ],
+   [
+    [
+     "main",
+     "ran"
+    ],
+    "G"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "laziest"
+   ],
+   [
+    "hook",
+    "shape"
+   ],
+   [
+    "hook",
+    "GTA"
+   ],
+   [
+    "main",
+    "officers"
+   ],
+   [
+    "main",
+    "dead"
+   ],
+   [
+    "main",
+    "see"
+   ],
+   [
+    "main",
+    "fast"
+   ],
+   [
+    "main",
+    "tase"
+   ],
+   [
+    "main",
+    "breath"
+   ],
+   [
+    "main",
+    "way"
+   ]
+  ],
+  "blowouts": [
+   [
+    "main",
+    "AHHHHH"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "main",
+    "Officer",
+    1
+   ]
+  ],
+  "streaks": [
+   [
+    "main",
+    "Uh"
+   ],
+   [
+    "main",
+    "way"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "main",
+     "body"
+    ],
+    "kind": "sfx",
+    "file": "r_awk.mp3",
     "v": 0.35
    },
    {
     "at": [
-     "main_b",
-     "Trevor"
+     "main",
+     "AHHHHH"
     ],
     "kind": "sfx",
-    "file": "r_wow.mp3",
+    "file": "r_shock.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "main",
+     "breath"
+    ],
+    "kind": "png",
+    "file": "e_laugh.png",
+    "dur": 30,
+    "x": 820,
+    "y": 700,
+    "size": 180,
+    "sfx": "r_huh.mp3",
+    "sv": 0.3
+   },
+   {
+    "at": [
+     "main",
+     "Haha"
+    ],
+    "kind": "sfx",
+    "file": "r_ding.mp3",
     "v": 0.3
    }
   ],
   "ask": [
    {
     "at": [
-     "main_b",
-     "every"
+     "main",
+     "way"
     ],
-    "text": "Would YOU rip a T-Law pack? \ud83d\udd25"
+    "text": "Laziest cops ever or nah? \ud83d\ude2d"
+   }
+  ]
+ },
+ "fmclown": {
+  "cta": "",
+  "music": [
+   "goodbye",
+   35
+  ],
+  "musicVol": 0.4,
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "rizz": [],
+  "src": "fm_clown.mp4",
+  "top": "a killer clown was waiting in the gta 6 elevator",
+  "hl": {
+   "clown": "#FF2A2A"
+  },
+  "tints": [
+   [
+    [
+     "hook"
+    ],
+    "R"
+   ],
+   [
+    [
+     "main",
+     "clown",
+     1
+    ],
+    "R"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "gosh"
+   ],
+   [
+    "main",
+    "sign"
+   ],
+   [
+    "main",
+    "scared"
+   ],
+   [
+    "main",
+    "clown"
+   ],
+   [
+    "main",
+    "spawn"
+   ],
+   [
+    "main",
+    "lights",
+    1
+   ],
+   [
+    "main",
+    "kill"
+   ],
+   [
+    "main",
+    "gonna",
+    2
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "Oh"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "main",
+    "lights",
+    1
+   ]
+  ],
+  "streaks": [
+   [
+    "main",
+    "Hey",
+    1
+   ],
+   [
+    "main",
+    "What"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "main",
+     "scared"
+    ],
+    "kind": "sfx",
+    "file": "r_suspense.mp3",
+    "v": 0.35
+   },
+   {
+    "at": [
+     "main",
+     "spawn"
+    ],
+    "kind": "png",
+    "file": "e_sob.png",
+    "dur": 28,
+    "x": 820,
+    "y": 700,
+    "size": 170,
+    "sfx": "r_huh.mp3",
+    "sv": 0.3
+   },
+   {
+    "at": [
+     "hook",
+     "Oh"
+    ],
+    "kind": "sfx",
+    "file": "r_shock.mp3",
+    "v": 0.35
+   }
+  ],
+  "ask": [
+   {
+    "at": [
+     "main",
+     "Hey",
+     1
+    ],
+    "text": "Would you get in that elevator? \ud83e\udd21"
    }
   ]
  }
