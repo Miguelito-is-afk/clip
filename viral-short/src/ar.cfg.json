@@ -1,0 +1,614 @@
+{
+ "mom": {
+  "src": "sp_mom_4k.mp4",
+  "hook": [
+   "What happened when",
+   "Speed's mom found out?"
+  ],
+  "capHl": {
+   "secret": "#FFB020",
+   "15": "#FFB020",
+   "mom": "#E81CE8",
+   "youtube": "#FF1A1A",
+   "internet": "#2E9BFF",
+   "$20": "#3BE83B",
+   "paycheck": "#3BE83B",
+   "google": "#2E9BFF",
+   "adsense": "#2E9BFF",
+   "dad": "#E81CE8",
+   "streaming": "#2E9BFF",
+   "career": "#3BE83B",
+   "here": "#3BE83B",
+   "reason": "#E81CE8>#FF2A2A"
+  },
+  "tints": [
+   [
+    [
+     "main_b",
+     "internet"
+    ],
+    "R"
+   ],
+   [
+    [
+     "main_d",
+     "here"
+    ],
+    "G"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "reason"
+   ],
+   [
+    "main",
+    "secret"
+   ],
+   [
+    "main",
+    "15"
+   ],
+   [
+    "main_b",
+    "find"
+   ],
+   [
+    "main_b",
+    "doing",
+    1
+   ],
+   [
+    "main_c",
+    "$20"
+   ]
+  ],
+  "music": [
+   "einaudi_n",
+   35
+  ],
+  "musicVol": 0.5,
+  "end": {
+   "text": "*MOM IS THE REASON*",
+   "emoji": "e_heart.png",
+   "tail": 75
+  }
+ },
+ "fame": {
+  "src": "sp_fame_4k.mp4",
+  "hook": [
+   "What does fame",
+   "actually cost Speed?"
+  ],
+  "capHl": {
+   "gum": "#FFB020",
+   "deli": "#FFB020",
+   "mall": "#2E9BFF",
+   "restaurant": "#2E9BFF",
+   "family": "#E81CE8",
+   "relax": "#3BE83B",
+   "one": "#FF1A1A",
+   "person": "#FF1A1A",
+   "dominoes": "#FFB020",
+   "boom": "#FF1A1A",
+   "earth": "#3BE83B",
+   "indonesia": "#3BE83B",
+   "mirror": "#E81CE8",
+   "hotel": "#2E9BFF",
+   "whoa": "#FF1A1A"
+  },
+  "tints": [
+   [
+    [
+     "main_c",
+     "Boom"
+    ],
+    "R"
+   ],
+   [
+    [
+     "main_e",
+     "Indonesia"
+    ],
+    "G"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "mirror"
+   ],
+   [
+    "main_b",
+    "gum"
+   ],
+   [
+    "main_b",
+    "restaurant"
+   ],
+   [
+    "main_c",
+    "one"
+   ],
+   [
+    "main_c",
+    "dominoes"
+   ],
+   [
+    "main_d",
+    "earth"
+   ]
+  ],
+  "music": [
+   "interstellar_n",
+   140
+  ],
+  "musicVol": 0.5,
+  "end": {
+   "text": "*IT'S JUST ME*",
+   "emoji": "e_sob.png",
+   "tail": 75
+  }
+ },
+ "money": {
+  "src": "sp_money_4k.mp4",
+  "hook": [
+   "What does Speed actually",
+   "do with his money?"
+  ],
+  "capHl": {
+   "money": "#3BE83B",
+   "six": "#3BE83B",
+   "figures": "#3BE83B",
+   "15": "#FFB020",
+   "pc": "#2E9BFF",
+   "two": "#FFB020",
+   "cars": "#FFB020",
+   "tours": "#E81CE8",
+   "content": "#2E9BFF",
+   "house": "#3BE83B",
+   "mom": "#E81CE8",
+   "dad": "#E81CE8",
+   "car": "#FFB020",
+   "turn": "#FF1A1A"
+  },
+  "tints": [
+   [
+    [
+     "main_b",
+     "six"
+    ],
+    "G"
+   ],
+   [
+    [
+     "main_f",
+     "house"
+    ],
+    "G"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "turn"
+   ],
+   [
+    "main",
+    "15"
+   ],
+   [
+    "main_c",
+    "PC"
+   ],
+   [
+    "main_d",
+    "two"
+   ],
+   [
+    "main_d",
+    "drive"
+   ],
+   [
+    "main_e",
+    "tours"
+   ]
+  ],
+  "music": [
+   "chess_n",
+   2.4
+  ],
+  "musicVol": 0.5,
+  "end": {
+   "text": "*NOT ABOUT MONEY*",
+   "emoji": "e_think.png",
+   "tail": 75
+  }
+ },
+ "subs": {
+  "src": "sp_subs_4k.mp4",
+  "hook": [
+   "How fast did Speed",
+   "hit 1 million subs?"
+  ],
+  "capHl": {
+   "million": "#3BE83B>#FFE14A",
+   "subscribers": "#2E9BFF",
+   "week": "#3BE83B",
+   "16": "#FFB020",
+   "fast": "#FF1A1A",
+   "300000": "#FFB020",
+   "backflip": "#E81CE8",
+   "happening": "#FF1A1A"
+  },
+  "tints": [
+   [
+    [
+     "main",
+     "week"
+    ],
+    "G"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "back"
+   ],
+   [
+    "hook",
+    "happening"
+   ],
+   [
+    "main",
+    "million"
+   ],
+   [
+    "main",
+    "16"
+   ],
+   [
+    "main",
+    "fast"
+   ]
+  ],
+  "music": [
+   "monkeys_n",
+   0.5
+  ],
+  "musicVol": 0.5,
+  "end": {
+   "text": "*ONE WEEK*",
+   "emoji": "e_laugh.png",
+   "tail": 75
+  }
+ },
+ "fifa": {
+  "src": "sp_fifa_4k.mp4",
+  "hook": [
+   "What did Speed think",
+   "when FIFA reached out?"
+  ],
+  "capHl": {
+   "fifa": "#3BE83B",
+   "fox": "#2E9BFF",
+   "youtube": "#FF1A1A",
+   "rights": "#FFB020",
+   "games": "#3BE83B",
+   "crazy": "#FF1A1A",
+   "money": "#3BE83B",
+   "streams": "#2E9BFF",
+   "mind": "#E81CE8"
+  },
+  "tints": [
+   [
+    [
+     "main_b",
+     "crazy"
+    ],
+    "G"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "money"
+   ],
+   [
+    "hook",
+    "streams"
+   ],
+   [
+    "main",
+    "FIFA"
+   ],
+   [
+    "main",
+    "rights"
+   ],
+   [
+    "main_b",
+    "lose"
+   ],
+   [
+    "main_b",
+    "stream"
+   ]
+  ],
+  "music": [
+   "dubist_n",
+   2.0
+  ],
+  "musicVol": 0.5,
+  "end": {
+   "text": "*STREAMS FIRST*",
+   "emoji": "e_laugh.png",
+   "tail": 75
+  }
+ },
+ "rules": {
+  "src": "sp_rules_4k.mp4",
+  "hook": [
+   "Speed's rules to",
+   "make it as a creator"
+  ],
+  "capHl": {
+   "discipline": "#FF1A1A",
+   "one": "#FFB020",
+   "two": "#FFB020",
+   "niche": "#3BE83B",
+   "yourself": "#3BE83B",
+   "speed": "#2E9BFF",
+   "fastest": "#FFB020",
+   "alive": "#FFB020",
+   "bark": "#E81CE8",
+   "sui": "#3BE83B>#2E9BFF",
+   "reps": "#2E9BFF",
+   "hours": "#2E9BFF",
+   "rules": "#3BE83B"
+  },
+  "tints": [
+   [
+    [
+     "hook",
+     "bark"
+    ],
+    "G"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "fastest"
+   ],
+   [
+    "hook",
+    "Sui"
+   ],
+   [
+    "main",
+    "rules"
+   ],
+   [
+    "main_b",
+    "one"
+   ],
+   [
+    "main_c",
+    "show"
+   ],
+   [
+    "main_c",
+    "reps"
+   ]
+  ],
+  "music": [
+   "sigilo_n",
+   5.4
+  ],
+  "musicVol": 0.5,
+  "end": {
+   "text": "*SUI*",
+   "emoji": "e_laugh.png",
+   "tail": 75
+  }
+ },
+ "school": {
+  "src": "sp_school_4k.mp4",
+  "hook": [
+   "What happened when Speed",
+   "went back to school?"
+  ],
+  "capHl": {
+   "school": "#2E9BFF",
+   "16": "#FFB020",
+   "kicked": "#FF1A1A",
+   "out": "#FF1A1A",
+   "famous": "#FFB020",
+   "isolated": "#E81CE8",
+   "nobody": "#FF1A1A",
+   "friends": "#3BE83B>#FFE14A",
+   "normal": "#2E9BFF",
+   "fame": "#FFB020"
+  },
+  "tints": [
+   [
+    [
+     "main_c",
+     "isolated"
+    ],
+    "R"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "friends"
+   ],
+   [
+    "main",
+    "fame"
+   ],
+   [
+    "main_b",
+    "normal"
+   ],
+   [
+    "main_b",
+    "school"
+   ],
+   [
+    "main_b",
+    "famous"
+   ],
+   [
+    "main_c",
+    "nobody"
+   ]
+  ],
+  "music": [
+   "blueyk_n",
+   23.5
+  ],
+  "musicVol": 0.5,
+  "end": {
+   "text": "*JUST WANTED FRIENDS*",
+   "emoji": "e_sob.png",
+   "tail": 75
+  }
+ },
+ "boxes": {
+  "src": "sp_boxes_4k.mp4",
+  "hook": [
+   "How does Speed pick",
+   "his brand deals?"
+  ],
+  "capHl": {
+   "three": "#3BE83B",
+   "boxes": "#3BE83B>#FFE14A",
+   "first": "#FFB020",
+   "second": "#FFB020",
+   "third": "#FFB020",
+   "fans": "#2E9BFF",
+   "fake": "#FF1A1A",
+   "sustainable": "#E81CE8",
+   "smart": "#3BE83B",
+   "go": "#3BE83B"
+  },
+  "tints": [
+   [
+    [
+     "main_d",
+     "fake"
+    ],
+    "R"
+   ],
+   [
+    [
+     "hook",
+     "go"
+    ],
+    "G"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "three"
+   ],
+   [
+    "main",
+    "work"
+   ],
+   [
+    "main_b",
+    "three"
+   ],
+   [
+    "main_d",
+    "first"
+   ],
+   [
+    "main_d",
+    "second"
+   ],
+   [
+    "main_d",
+    "third"
+   ]
+  ],
+  "music": [
+   "uranium_n",
+   9.3
+  ],
+  "musicVol": 0.5,
+  "end": {
+   "text": "*THREE BOXES*",
+   "emoji": "e_think.png",
+   "tail": 75
+  }
+ },
+ "emma": {
+  "src": "sp_emma_4k.mp4",
+  "hook": [
+   "How do you keep",
+   "the hype going?"
+  ],
+  "capHl": {
+   "hype": "#3BE83B",
+   "cherry": "#FF1A1A",
+   "cake": "#E81CE8>#FFB020",
+   "product": "#2E9BFF",
+   "customer": "#FFB020",
+   "two": "#FFB020",
+   "startup": "#2E9BFF",
+   "marketing": "#FFB020"
+  },
+  "tints": [
+   [
+    [
+     "main_b",
+     "cake"
+    ],
+    "G"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "product"
+   ],
+   [
+    "hook",
+    "customer"
+   ],
+   [
+    "main",
+    "sustain"
+   ],
+   [
+    "main_b",
+    "everybody"
+   ],
+   [
+    "main_b",
+    "cherry"
+   ],
+   [
+    "main_b",
+    "two"
+   ]
+  ],
+  "music": [
+   "buzeira_n",
+   19.3
+  ],
+  "musicVol": 0.5,
+  "end": {
+   "text": "*PRODUCT + CUSTOMER*",
+   "emoji": "e_heart.png",
+   "tail": 75
+  }
+ }
+}
