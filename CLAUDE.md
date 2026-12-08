@@ -16,6 +16,8 @@ From the deadzzzshorts preset packs (vipfx texts, SE Speed Edits cc.xml + text_a
   blue #2E9BFF / green #3BE83B / magenta #E81CE8 / red #FF1A1A / orange #FFB020 with same-colour glow, dark drop shadow,
   elastic pop-in per word (1.39 -> 1). Captions build word by word in 3-word lines.
 - Grade: `tools/grade_se.sh` on the source (instead of grade.sh).
+- v2 (current, user ref): split-screen template `src/Deag.tsx` with the 11 deagzzz text styles (`src/deag/`), planner `plan_dg.py`,
+  timelines in `src/dg.gen.json`, render `Deag-<edit>`. Notes: `vault/02 Style Guide/Deadzzz style.md`, `Deagzzz text styles.md`.
 
 ## Render (one clip at a time, 4 cores)
 ```
