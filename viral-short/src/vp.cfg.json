@@ -1,93 +1,418 @@
 {
- "tlpacks": {
-  "top": "Trevor Lawrence reacts to packs full of only HIM",
-  "hl": {
-   "only": "#FF2A2A",
-   "HIM": "#FF2A2A"
-  },
+ "opthor": {
   "cta": "",
   "music": [
    "goodbye",
-   35
+   60
   ],
   "musicVol": 0.4,
   "intro": true,
   "hardcut": true,
   "cutSfx": "flash.mp3",
-  "src": "tl_packs.mp4",
   "ctaAt": null,
   "track": "",
   "calls": [],
+  "rizz": [],
+  "sat": 1.05,
+  "src": "op_thorhammer.mp4",
+  "top": "Ohnepixel tries to lift Thor's hammer in new Fortnite",
+  "hl": {
+   "Thor's": "#FF2A2A",
+   "hammer": "#FF2A2A"
+  },
   "tints": [
    [
     [
      "hook",
-     "weird"
+     "random"
     ],
     "R"
    ],
    [
     [
-     "main_b",
-     "T-Law",
-     1
+     "main_g",
+     "almost"
     ],
-    "G"
+    "R"
    ]
   ],
-  "rizz": [],
   "punch": [
    [
     "hook",
-    "you"
+    "worthy"
    ],
    [
     "hook",
-    "weird"
+    "random"
    ],
    [
-    "hook",
-    "every"
+    "main",
+    "Pick"
    ],
    [
-    "hook",
-    "card",
+    "main_b",
+    "watch"
+   ],
+   [
+    "main_b",
+    "Do"
+   ],
+   [
+    "main_c",
+    "What"
+   ],
+   [
+    "main_c",
+    "What",
     1
    ],
    [
-    "main",
-    "digital"
+    "main_d",
+    "come",
+    2
    ],
    [
-    "main",
-    "backyardpacks"
+    "main_e",
+    "can"
    ],
    [
-    "main",
-    "house"
-   ],
-   [
-    "main_b",
-    "T-Law"
-   ],
-   [
-    "main_b",
-    "live"
-   ],
-   [
-    "main_b",
-    "T-Law",
+    "main_e",
+    "can",
     1
    ],
    [
-    "main_b",
-    "Trevor"
+    "main_f",
+    "try"
+   ],
+   [
+    "main_g",
+    "almost"
    ]
   ],
   "blowouts": [
    [
     "hook",
-    "weird"
+    "random"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "main_e"
+   ]
+  ],
+  "streaks": [
+   [
+    "main_b",
+    "Hey"
+   ],
+   [
+    "main_d",
+    "Who"
+   ],
+   [
+    "main_g",
+    "No"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "random"
+    ],
+    "off": 4,
+    "kind": "sfx",
+    "file": "r_huh.mp3",
+    "v": 0.35
+   },
+   {
+    "at": [
+     "main_c",
+     "What"
+    ],
+    "kind": "png",
+    "file": "e_skull.png",
+    "dur": 28,
+    "x": 820,
+    "y": 700,
+    "size": 170,
+    "sfx": "r_fah.mp3",
+    "sv": 0.3
+   },
+   {
+    "at": [
+     "main_d",
+     "come"
+    ],
+    "kind": "sfx",
+    "file": "r_suspense.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "main_g",
+     "almost"
+    ],
+    "kind": "sfx",
+    "file": "r_aww.mp3",
+    "v": 0.3
+   }
+  ],
+  "ask": [
+   {
+    "at": [
+     "main_f",
+     "All"
+    ],
+    "text": "Are YOU worthy enough to lift it? \ud83d\udd28"
+   }
+  ]
+ },
+ "opthunder": {
+  "cta": "",
+  "music": [
+   "goodbye",
+   20
+  ],
+  "musicVol": 0.4,
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "rizz": [],
+  "sat": 1.05,
+  "src": "op_thunder.mp4",
+  "top": "Ohnepixel turns into LIGHTNING in the new Fortnite chapter",
+  "hl": {
+   "LIGHTNING": "#58EE28"
+  },
+  "tints": [
+   [
+    [
+     "main",
+     "Slam"
+    ],
+    "G"
+   ],
+   [
+    [
+     "main",
+     "BANG"
+    ],
+    "G"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "Twitch"
+   ],
+   [
+    "hook",
+    "Clip"
+   ],
+   [
+    "hook",
+    "feature"
+   ],
+   [
+    "main",
+    "What"
+   ],
+   [
+    "main",
+    "me",
+    1
+   ],
+   [
+    "main",
+    "slam"
+   ],
+   [
+    "main",
+    "slam",
+    1
+   ],
+   [
+    "main",
+    "slam",
+    2
+   ],
+   [
+    "main",
+    "BANG"
+   ],
+   [
+    "main_b",
+    "Oh"
+   ],
+   [
+    "main_b",
+    "need"
+   ]
+  ],
+  "blowouts": [
+   [
+    "main",
+    "BANG"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "main",
+    "What"
+   ]
+  ],
+  "streaks": [
+   [
+    "main"
+   ],
+   [
+    "main_b"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "main"
+    ],
+    "off": 6,
+    "kind": "sfx",
+    "file": "r_swoosh.mp3",
+    "v": 0.35
+   },
+   {
+    "at": [
+     "main",
+     "me",
+     1
+    ],
+    "kind": "sfx",
+    "file": "r_wow.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "main",
+     "BANG"
+    ],
+    "kind": "sfx",
+    "file": "r_shock.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "main_b",
+     "need"
+    ],
+    "kind": "png",
+    "file": "e_think.png",
+    "dur": 26,
+    "x": 820,
+    "y": 700,
+    "size": 170,
+    "sfx": "r_ding.mp3",
+    "sv": 0.3
+   }
+  ],
+  "ask": [
+   {
+    "at": [
+     "main",
+     "Oh"
+    ],
+    "text": "Is this the best new item? \u26a1"
+   }
+  ]
+ },
+ "oprevolver": {
+  "cta": "",
+  "music": [
+   "goodbye",
+   40
+  ],
+  "musicVol": 0.4,
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "rizz": [],
+  "sat": 1.05,
+  "src": "op_infpistol.mp4",
+  "top": "Ohnepixel finds the INFINITE revolver in new Fortnite",
+  "hl": {
+   "INFINITE": "#58EE28"
+  },
+  "tints": [
+   [
+    [
+     "main_b",
+     "Gold"
+    ],
+    "G"
+   ],
+   [
+    [
+     "main_c",
+     "Powerful"
+    ],
+    "G"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "Caedrel"
+   ],
+   [
+    "hook",
+    "have"
+   ],
+   [
+    "main",
+    "Infinity"
+   ],
+   [
+    "main",
+    "tower"
+   ],
+   [
+    "main_b",
+    "Gold"
+   ],
+   [
+    "main_b",
+    "god"
+   ],
+   [
+    "main_b",
+    "purple"
+   ],
+   [
+    "main_b",
+    "never"
+   ],
+   [
+    "main_c",
+    "Infinity"
+   ],
+   [
+    "main_c",
+    "Powerful"
+   ],
+   [
+    "main_c",
+    "revolver"
+   ]
+  ],
+  "blowouts": [
+   [
+    "main_c",
+    "Powerful"
    ]
   ],
   "blackFlash": [
@@ -97,66 +422,201 @@
   ],
   "streaks": [
    [
-    "main",
-    "where"
+    "main_b",
+    "Wait"
    ],
    [
-    "main_b",
-    "So"
+    "main_c"
    ]
   ],
   "extras": [
    {
     "at": [
      "hook",
-     "weird"
+     "have"
     ],
-    "off": 4,
+    "off": 3,
     "kind": "sfx",
-    "file": "r_huh.mp3",
-    "v": 0.35
-   },
-   {
-    "at": [
-     "hook",
-     "card",
-     1
-    ],
-    "kind": "png",
-    "file": "e_skull.png",
-    "dur": 30,
-    "x": 820,
-    "y": 700,
-    "size": 190,
-    "sfx": "r_fah.mp3",
-    "sv": 0.3
-   },
-   {
-    "at": [
-     "main",
-     "backyardpacks"
-    ],
-    "kind": "sfx",
-    "file": "r_ding.mp3",
-    "v": 0.35
+    "file": "r_ayo.mp3",
+    "v": 0.3
    },
    {
     "at": [
      "main_b",
-     "Trevor"
+     "Gold"
+    ],
+    "kind": "sfx",
+    "file": "r_money.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "main_b",
+     "purple"
     ],
     "kind": "sfx",
     "file": "r_wow.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "main_c",
+     "Powerful"
+    ],
+    "kind": "sfx",
+    "file": "r_ding.mp3",
+    "v": 0.35
+   }
+  ],
+  "ask": [
+   {
+    "at": [
+     "main_c",
+     "Infinity"
+    ],
+    "text": "Would YOU give it to Caedrel? \ud83e\udd14"
+   }
+  ]
+ },
+ "oplan": {
+  "cta": "",
+  "music": [
+   "goodbye",
+   80
+  ],
+  "musicVol": 0.4,
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "rizz": [],
+  "sat": 1.05,
+  "src": "op_where.mp4",
+  "top": "Ohnepixel roasts campers in the new Fortnite chapter",
+  "hl": {
+   "roasts": "#FF2A2A"
+  },
+  "tints": [
+   [
+    [
+     "hook",
+     "LAN"
+    ],
+    "R"
+   ],
+   [
+    [
+     "main_c",
+     "Wait"
+    ],
+    "R"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "LAN"
+   ],
+   [
+    "hook",
+    "chicken"
+   ],
+   [
+    "hook",
+    "mum"
+   ],
+   [
+    "main",
+    "F"
+   ],
+   [
+    "main_b",
+    "two"
+   ],
+   [
+    "main_b",
+    "Ping"
+   ],
+   [
+    "main_c",
+    "Upstairs"
+   ],
+   [
+    "main_c",
+    "upstairs",
+    1
+   ],
+   [
+    "main_c",
+    "Wait"
+   ],
+   [
+    "main_d",
+    "camping"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "mum"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "main_b"
+   ]
+  ],
+  "streaks": [
+   [
+    "main_c"
+   ],
+   [
+    "main_d"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "nuggets"
+    ],
+    "kind": "png",
+    "file": "e_laugh.png",
+    "dur": 28,
+    "x": 820,
+    "y": 700,
+    "size": 170,
+    "sfx": "r_huh.mp3",
+    "sv": 0.3
+   },
+   {
+    "at": [
+     "main_b",
+     "Ping"
+    ],
+    "kind": "sfx",
+    "file": "r_ding.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "main_d",
+     "camping"
+    ],
+    "kind": "sfx",
+    "file": "r_awk.mp3",
     "v": 0.3
    }
   ],
   "ask": [
    {
     "at": [
-     "main_b",
-     "every"
+     "main_c",
+     "Wait"
     ],
-    "text": "Would YOU rip a T-Law pack? \ud83d\udd25"
+    "text": "Do YOU camp in Fortnite? \ud83d\ude02"
    }
   ]
  }
