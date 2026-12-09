@@ -136,6 +136,63 @@ e = build('dg_where.mp4', WL, P, 95,
     extra_sfx=[['r_ding.mp3', tf(1, 3.14), 0.25], ['r_huh.mp3', tf(3, 11.36), 0.3], ['r_typing.mp3', tf(5, 13.9), 0.35]])
 G['dglan'] = e
 
+# ---------- 5. BUBBLE: "come in my bubble", team wipe, heal up, then placed #11 ----------
+WB = words('../footage/op/bubble_m.json', {22.12: 'Caedrel,'}, drop=(19.46, 19.62))
+P = [(3.6, 6.85, 'game', {'push': 0.08}), (6.85, 10.6, 'split', {}), (10.9, 13.95, 'split', {}), (15.0, 20.85, 'split', {}),
+     (21.95, 27.15, 'split', {}), (29.6, 31.0, 'cam', {}), (31.6, 33.2, 'split', {'freeze': True, 'bw': True, 'push': 0.12})]
+starts = [sum(FR(b - a) for a, b, _, _ in P[:i]) for i in range(len(P))]
+e = build('dg_bubble.mp4', WB, P, 112,
+    style_over={'come': 'cyan_italic', 'inside': 'red_stroke_lime', 'caedrel': 'split_green_red', 'on': 'yellow_shine', 'nice': 'white_yellow_accent'},
+    extra_caps=[cap(tf(0, 4.2), FR(2.4), 'money_lime', '*TEAM WIPED*', y=806),
+                cap(tf(6, 31.6), FR(1.6), 'aura_crimson_bevel', '*PLACED 11TH*', y=860)],
+    extra_fx=[{'f': 0, 'kind': 'lines', 'x': 540, 'y': 960, 'd': 50}, {'f': tf(0, 5.0), 'kind': 'shake', 'd': 8},
+              {'f': tf(1, 7.54), 'kind': 'punch'}, {'f': tf(1, 8.68), 'kind': 'shake', 'd': 8}, {'f': tf(2, 11.3), 'kind': 'punch'},
+              {'f': tf(3, 15.06), 'kind': 'punch'}, {'f': tf(3, 18.16), 'kind': 'lines', 'x': 540, 'y': 1390, 'd': 30},
+              {'f': tf(4, 22.12), 'kind': 'punch'}, {'f': tf(4, 25.32), 'kind': 'emoji', 'file': 'e_think.png', 'x': 540, 'y': 700, 'size': 150, 'd': 35},
+              {'f': tf(6, 31.6), 'kind': 'flash'}, {'f': tf(6, 31.6), 'kind': 'shake', 'd': 8},
+              {'f': tf(6, 31.85), 'kind': 'emoji', 'file': 'e_skull.png', 'x': 540, 'y': 700, 'size': 150, 'd': 40}],
+    extra_sfx=[['r_swoosh.mp3', 0, 0.35], ['r_money.mp3', tf(0, 4.2), 0.3], ['r_shock.mp3', tf(1, 8.68), 0.25], ['r_huh.mp3', tf(4, 25.4), 0.3],
+               ['r_fah.mp3', tf(6, 31.6), 0.35]])
+G['dgbubble'] = e
+
+# ---------- 6. GRENADE: "we have a grenade", one kill, "casual teamwork", "we need heals", "how do you drop?" ----------
+WG = words('../footage/op/granade_m.json', {1.06: 'yo,', 38.00: '130,', 38.94: 'casual', 3.02: 'grenade,', 24.11: 'guy?', 13.66: 'Nice,', 18.32: 'doing?', 4.02: 'up!'})
+P = [(0.45, 4.3, 'split', {}), (7.0, 10.3, 'game', {'push': 0.08}), (13.6, 16.3, 'split', {}), (17.3, 18.75, 'cam', {}), (20.3, 20.95, 'cam', {}),
+     (23.4, 24.7, 'split', {}), (25.85, 26.65, 'split', {}), (37.9, 39.75, 'split', {}), (40.6, 43.35, 'split', {}), (46.1, 48.55, 'split', {}),
+     (48.55, 50.15, 'split', {'freeze': True, 'bw': True, 'push': 0.12})]
+starts = [sum(FR(b - a) for a, b, _, _ in P[:i]) for i in range(len(P))]
+e = build('dg_granade.mp4', WG, P, 130,
+    style_over={'yeah': 'red_stroke_lime', 'nice': 'yellow_shine', 'what': 'pink_italic', 'heal': 'split_green_red', '130': 'money_lime', 'how': 'cyan_italic'},
+    extra_caps=[cap(tf(1, 7.2), FR(2.6), 'money_lime', '*FULL SEND*', y=806),
+                cap(tf(10, 48.55), FR(1.6), 'ending_gold_sweep', '*CASUAL TEAMWORK*', y=860)],
+    extra_fx=[{'f': tf(0, 3.02), 'kind': 'punch'}, {'f': tf(1, 7.0), 'kind': 'lines', 'x': 540, 'y': 960, 'd': FR(3.3)}, {'f': tf(1, 8.3), 'kind': 'shake', 'd': 10},
+              {'f': tf(2, 13.66), 'kind': 'punch'}, {'f': tf(3, 17.4), 'kind': 'punch'}, {'f': tf(4, 20.41), 'kind': 'shake', 'd': 8},
+              {'f': tf(4, 20.41), 'kind': 'emoji', 'file': 'e_skull.png', 'x': 540, 'y': 1300, 'size': 160, 'd': 20},
+              {'f': tf(6, 25.93), 'kind': 'punch'}, {'f': tf(7, 38.94), 'kind': 'punch'}, {'f': tf(8, 40.74), 'kind': 'lines', 'x': 540, 'y': 1390, 'd': 25},
+              {'f': tf(9, 47.39), 'kind': 'punch'}, {'f': tf(9, 47.39), 'kind': 'emoji', 'file': 'e_laugh.png', 'x': 860, 'y': 300, 'size': 150, 'd': 35},
+              {'f': tf(10, 48.55), 'kind': 'flash'}, {'f': tf(10, 48.55), 'kind': 'shake', 'd': 8}],
+    extra_sfx=[['r_riser.mp3', tf(0, 3.0), 0.25], ['r_shock.mp3', tf(1, 8.3), 0.25], ['r_huh.mp3', tf(4, 20.45), 0.3], ['r_money.mp3', tf(7, 38.0), 0.25],
+               ['r_awk.mp3', tf(9, 47.6), 0.3], ['r_fah.mp3', tf(10, 48.55), 0.35]])
+G['dggrenade'] = e
+
+# ---------- 7. HE LEFT: "be cool be cool", knock, "that's not me", "he left?" ----------
+WA = words('../footage/op/aaaa_m.json', {5.14: '79!', 0.14: 'no,'})
+P = [(0.0, 1.75, 'split', {}), (1.75, 5.0, 'game', {'push': 0.08}), (5.0, 7.65, 'split', {}), (9.9, 10.95, 'cam', {}), (12.8, 15.1, 'split', {}),
+     (16.6, 17.45, 'split', {}), (17.45, 19.05, 'split', {'freeze': True, 'bw': True, 'push': 0.12})]
+starts = [sum(FR(b - a) for a, b, _, _ in P[:i]) for i in range(len(P))]
+e = build('dg_aaaa.mp4', WA, P, 150,
+    style_over={'be': 'pink_italic', 'knocked': 'red_stroke_lime', 'no': 'cyan_italic', 'you': 'split_green_red', 'he': 'yellow_shine'},
+    extra_caps=[cap(tf(1, 2.0), FR(2.6), 'money_lime', '*LOCKED IN*', y=806),
+                cap(tf(6, 17.45), FR(1.6), 'aura_crimson_bevel', '*HE LEFT*', y=860)],
+    extra_fx=[{'f': tf(0, 0.34), 'kind': 'punch'}, {'f': tf(1, 1.75), 'kind': 'lines', 'x': 540, 'y': 960, 'd': FR(3.2)},
+              {'f': tf(2, 5.14), 'kind': 'punch'}, {'f': tf(2, 5.98), 'kind': 'shake', 'd': 10}, {'f': tf(2, 5.98), 'kind': 'flash'},
+              {'f': tf(3, 10.36), 'kind': 'punch'}, {'f': tf(4, 14.05), 'kind': 'punch'},
+              {'f': tf(5, 16.75), 'kind': 'emoji', 'file': 'e_think.png', 'x': 540, 'y': 700, 'size': 150, 'd': 25},
+              {'f': tf(6, 17.45), 'kind': 'flash'}, {'f': tf(6, 17.7), 'kind': 'emoji', 'file': 'e_laugh.png', 'x': 540, 'y': 700, 'size': 150, 'd': 40}],
+    extra_sfx=[['r_swoosh.mp3', tf(1, 1.75), 0.35], ['r_ding.mp3', tf(2, 5.72), 0.3], ['r_shock.mp3', tf(2, 5.98), 0.25], ['r_huh.mp3', tf(5, 16.8), 0.3],
+               ['r_fah.mp3', tf(6, 17.45), 0.35]])
+G['dghelleft'] = e
+
 # no caption under a callout
 for k, e in G.items():
     calls = [c for c in e['caps'] if c['style'] in ('aura_crimson_bevel', 'money_lime', 'checking_orange_type') and c.get('y')]
