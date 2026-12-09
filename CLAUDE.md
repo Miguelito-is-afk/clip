@@ -7,7 +7,7 @@ Style notes for reference: `vault/02 Style Guide/`.
 ## Layout
 - `viral-short/src/Guess.tsx` main edit template. Edits load from `vp.cfg.json` (VverPaldo), `sb.cfg.json` (plan_sb2.py), `jo.cfg.json` (plan_jo.py / fulltrack.py); scene data from `edits.gen.json`. Composition id: `Guess-<edit>`.
 - `viral-short/public/res/` per-edit assets (gitignored). Rebuild: `tools/get_resources.sh` then `tools/build_res.sh`.
-- `tools/`: transcribe.py, cuts.py, lag.py, peaks.py, grade.sh (CapCut 4K look, source only), export.sh, build_res.sh.
+- `tools/`: transcribe.py, cuts.py, lag.py, peaks.py, viral_score.py (0-100 heuristic: hook, hype words, loud peaks, pace, length), grade.sh (CapCut 4K look, source only), export.sh, build_res.sh.
 
 ## Deadzzz style (only when asked by name)
 From the deadzzzshorts preset packs (vipfx texts, SE Speed Edits cc.xml + text_anim.xml; notes in `vault/02 Style Guide/Deadzzz style.md`).

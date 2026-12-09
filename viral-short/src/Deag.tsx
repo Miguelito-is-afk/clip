@@ -10,7 +10,7 @@ import GEN from './dg.gen.json';
 // Lemon Milk is loaded in Guess.tsx (family 'LemonMilk')
 const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 type Crop = [number, number, number];   // centre x, centre y (1920x1080 source space), visible source width
-type Seg = {a: number; d: number; mode: 'split' | 'cam' | 'game'; cam?: Crop; game?: Crop; bw?: boolean; freeze?: boolean; push?: number};
+type Seg = {src?: string; a: number; d: number; mode: 'split' | 'cam' | 'game'; cam?: Crop; game?: Crop; bw?: boolean; freeze?: boolean; push?: number};
 type Cap = {f: number; d: number; style: DStyle; words: {text: string; at?: number}[]; accent?: number[]; y?: number; scale?: number};
 type Fx = {f: number; kind: 'emoji' | 'lines' | 'shake' | 'flash' | 'punch' | 'hearts'; d?: number; file?: string; x?: number; y?: number; size?: number; n?: number; lose?: number[]};
 type Edit = {src: string; srcVol?: number; seam?: number; music?: {file: string; from: number; vol: number}; segs: Seg[]; caps: Cap[]; fx: Fx[]; sfx: [string, number, number][]};
@@ -59,10 +59,10 @@ export const Deag: React.FC<{edit: string}> = ({edit}) => {
         const lf = f - starts[i], z = punch * (1 + (s.push ?? 0.05) * interpolate(lf, [0, s.d], [0, 1], clamp));
         return <Sequence key={i} from={starts[i]} durationInFrames={s.d} layout="none">
           {s.mode === 'split' ? <>
-            <div style={{position: 'absolute', top: 0}}><Panel src={e.src} a={s.a} crop={s.cam ?? CAM} W={1080} H={SEAM} zoom={z} /></div>
-            <div style={{position: 'absolute', top: SEAM}}><Panel src={e.src} a={s.a} crop={s.game ?? GAME} W={1080} H={1920 - SEAM} zoom={z} bw={s.bw} freeze={s.freeze} /></div>
+            <div style={{position: 'absolute', top: 0}}><Panel src={s.src ?? e.src} a={s.a} crop={s.cam ?? CAM} W={1080} H={SEAM} zoom={z} /></div>
+            <div style={{position: 'absolute', top: SEAM}}><Panel src={s.src ?? e.src} a={s.a} crop={s.game ?? GAME} W={1080} H={1920 - SEAM} zoom={z} bw={s.bw} freeze={s.freeze} /></div>
             <div style={{position: 'absolute', left: 0, top: SEAM - 3, width: 1080, height: 6, background: '#fff', boxShadow: '0 0 10px rgba(255,255,255,0.7)'}} />
-          </> : <Panel src={e.src} a={s.a} crop={s.mode === 'cam' ? (s.cam ?? [205, 455, 172]) : (s.game ?? [960, 540, 608])} W={1080} H={1920} zoom={z} bw={s.bw} freeze={s.freeze} />}
+          </> : <Panel src={s.src ?? e.src} a={s.a} crop={s.mode === 'cam' ? (s.cam ?? [205, 455, 172]) : (s.game ?? [960, 540, 608])} W={1080} H={1920} zoom={z} bw={s.bw} freeze={s.freeze} />}
         </Sequence>;
       })}
     </AbsoluteFill>
@@ -85,7 +85,7 @@ export const Deag: React.FC<{edit: string}> = ({edit}) => {
         y={c.y ?? (seg?.mode === 'split' ? SEAM : 806)} />;
     })}
     <AbsoluteFill style={{background: '#fff', opacity: flash}} />
-    {e.segs.map((s, i) => <Sequence key={'a' + i} from={starts[i]} durationInFrames={s.d}><Audio src={staticFile(e.src)} startFrom={Math.round(s.a * 30)} volume={e.srcVol ?? 1} /></Sequence>)}
+    {e.segs.map((s, i) => <Sequence key={'a' + i} from={starts[i]} durationInFrames={s.d}><Audio src={staticFile(s.src ?? e.src)} startFrom={Math.round(s.a * 30)} volume={e.srcVol ?? 1} /></Sequence>)}
     {e.music && <Audio src={staticFile(`res/${e.music.file}`)} startFrom={Math.round(e.music.from * 30)} volume={e.music.vol} />}
     {e.sfx.map(([file, t, v], i) => <Sequence key={'s' + i} from={Math.max(0, t)}><Audio src={staticFile(`res/${file}`)} volume={v} /></Sequence>)}
   </AbsoluteFill>;

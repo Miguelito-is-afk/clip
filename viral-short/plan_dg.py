@@ -25,12 +25,13 @@ def build(src, W, pieces, music_from, extra_caps=(), extra_fx=(), extra_sfx=(), 
     """pieces: (a, b, mode, opts). opts: bw, freeze, push, cam, game. Captions from words inside each piece.
     style_over: {first word of a caption chunk (lower, no punct): style}"""
     segs, caps, sfx, t, ri, wmap = [], [], [], 0, 0, []
-    for a, b, mode, o in pieces:
+    for a, b, mode, o0 in pieces:
         d = FR(b - a)
+        Wp = o0.get('W', W); o = {k: v for k, v in o0.items() if k != 'W'}   # per-piece words (montage of several sources)
         segs.append({'a': a, 'd': d, 'mode': mode, **o})
         if segs[-1:] and len(segs) > 1 and segs[-2]['mode'] != mode: sfx.append(['r_swoosh.mp3', t - 2, 0.3])
         if not o.get('freeze'):
-            ws = [(t + FR(s - a), t + FR(min(e, b) - a), w) for s, e, w in W if a - 0.01 <= s < b]
+            ws = [(t + FR(s - a), t + FR(min(e, b) - a), w) for s, e, w in Wp if a - 0.01 <= s < b]
             # chunk: 1-4 words, break after punctuation
             sent, cur = [], []
             for x in ws:
@@ -193,9 +194,96 @@ e = build('dg_aaaa.mp4', WA, P, 150,
                ['r_fah.mp3', tf(6, 17.45), 0.35]])
 G['dghelleft'] = e
 
+# ================= v2 cuts for a higher viral score (tools/viral_score.py): cold open on the loudest/funniest line, 12-18 s =================
+def cold(i):   # flash + whoosh on the hard cut after the cold open (piece 0 -> piece 1)
+    return [{'f': starts[i], 'kind': 'flash'}, {'f': starts[i], 'kind': 'shake', 'd': 6}], [['r_flash.mp3', starts[i], 0.35]]
+
+# ---------- 8. BUBBLE v2: opens on "Where where where? On top!" ----------
+P = [(25.3, 27.15, 'split', {}), (3.6, 6.85, 'game', {'push': 0.08}), (6.85, 10.6, 'split', {}), (15.0, 17.3, 'split', {}),
+     (21.95, 25.3, 'split', {}), (29.6, 31.0, 'cam', {}), (31.6, 33.2, 'split', {'freeze': True, 'bw': True, 'push': 0.12})]
+starts = [sum(FR(b - a) for a, b, _, _ in P[:i]) for i in range(len(P))]
+cf, cs = cold(1)
+e = build('dg_bubble.mp4', WB, P, 40,
+    style_over={'where': 'red_stroke_lime', 'come': 'cyan_italic', 'inside': 'split_green_red', 'caedrel': 'split_green_red', 'on': 'yellow_shine', 'nice': 'white_yellow_accent'},
+    extra_caps=[cap(tf(1, 4.0), FR(2.6), 'money_lime', '*TEAM WIPED*', y=806),
+                cap(tf(6, 31.6), FR(1.6), 'aura_crimson_bevel', '*PLACED 11TH*', y=860)],
+    extra_fx=cf + [{'f': 0, 'kind': 'punch'}, {'f': tf(0, 25.62), 'kind': 'punch'}, {'f': tf(0, 26.26), 'kind': 'shake', 'd': 8},
+              {'f': tf(1, 3.6), 'kind': 'lines', 'x': 540, 'y': 960, 'd': 50}, {'f': tf(1, 5.0), 'kind': 'shake', 'd': 8},
+              {'f': tf(2, 7.54), 'kind': 'punch'}, {'f': tf(2, 8.68), 'kind': 'shake', 'd': 8}, {'f': tf(3, 15.06), 'kind': 'punch'},
+              {'f': tf(3, 16.62), 'kind': 'lines', 'x': 540, 'y': 1390, 'd': 25}, {'f': tf(4, 22.12), 'kind': 'punch'},
+              {'f': tf(4, 24.5), 'kind': 'emoji', 'file': 'e_think.png', 'x': 540, 'y': 700, 'size': 150, 'd': 25},
+              {'f': tf(5, 29.73), 'kind': 'punch'}, {'f': tf(6, 31.6), 'kind': 'flash'}, {'f': tf(6, 31.6), 'kind': 'shake', 'd': 8},
+              {'f': tf(6, 31.85), 'kind': 'emoji', 'file': 'e_skull.png', 'x': 540, 'y': 700, 'size': 150, 'd': 40}],
+    extra_sfx=cs + [['r_shock.mp3', tf(0, 26.26), 0.25], ['r_money.mp3', tf(1, 4.0), 0.3], ['r_wow.mp3', tf(2, 8.68), 0.25], ['r_ding.mp3', tf(3, 15.06), 0.25],
+               ['r_huh.mp3', tf(4, 24.6), 0.3], ['r_fah.mp3', tf(6, 31.6), 0.35]])
+G['dgbubble2'] = e
+
+# ---------- 9. LAN v2: opens on "LAN party ... chicken nuggets from mum!" ----------
+P = [(10.1, 12.85, 'split', {}), (0.0, 0.6, 'cam', {}), (1.9, 4.2, 'split', {}), (4.9, 7.4, 'split', {}), (9.2, 10.1, 'split', {}),
+     (12.95, 13.9, 'cam', {}), (13.9, 15.3, 'split', {'freeze': True, 'bw': True, 'push': 0.12})]
+starts = [sum(FR(b - a) for a, b, _, _ in P[:i]) for i in range(len(P))]
+cf, cs = cold(1)
+e = build('dg_where.mp4', WL, P, 64,
+    style_over={'they\'re': 'white_yellow_accent', 'party': 'flag_tricolor', 'chicken': 'ending_gold_sweep', 'upstairs': 'red_stroke_lime', 'f': 'pink_italic', 'ping': 'cyan_italic'},
+    extra_caps=[cap(tf(6, 13.9), FR(1.4), 'aura_crimson_bevel', '*LAN PARTY*', y=860)],
+    extra_fx=cf + [{'f': 0, 'kind': 'punch'}, {'f': tf(0, 11.22), 'kind': 'punch'}, {'f': tf(0, 11.92), 'kind': 'lines', 'x': 540, 'y': 430, 'd': 25},
+              {'f': tf(0, 12.1), 'kind': 'emoji', 'file': 'e_laugh.png', 'x': 860, 'y': 300, 'size': 160, 'd': 30},
+              {'f': tf(1, 0.08), 'kind': 'punch'}, {'f': tf(2, 3.14), 'kind': 'punch'}, {'f': tf(3, 5.02), 'kind': 'punch'}, {'f': tf(3, 6.38), 'kind': 'shake', 'd': 6},
+              {'f': tf(4, 9.66), 'kind': 'punch'}, {'f': tf(5, 13.0), 'kind': 'punch'},
+              {'f': tf(6, 13.9), 'kind': 'flash'}, {'f': tf(6, 13.9), 'kind': 'shake', 'd': 8},
+              {'f': tf(6, 14.1), 'kind': 'emoji', 'file': 'e_laugh.png', 'x': 540, 'y': 700, 'size': 150, 'd': 35}],
+    extra_sfx=cs + [['r_huh.mp3', tf(0, 11.36), 0.3], ['r_ayo.mp3', tf(0, 12.3), 0.3], ['r_ding.mp3', tf(2, 3.14), 0.25], ['r_shock.mp3', tf(3, 6.38), 0.25],
+               ['r_awk.mp3', tf(4, 9.66), 0.3], ['r_fah.mp3', tf(6, 13.9), 0.35]])
+G['dglan2'] = e
+
+# ---------- 10. GRENADE v2: opens on "How do you drop? How do you drop?" ----------
+P = [(46.1, 48.55, 'split', {}), (2.0, 4.3, 'split', {}), (7.0, 9.3, 'game', {'push': 0.08}), (13.6, 16.3, 'split', {}), (17.3, 18.75, 'cam', {}),
+     (20.3, 20.95, 'cam', {}), (37.9, 39.75, 'split', {}), (40.6, 43.35, 'split', {}), (43.35, 44.95, 'split', {'freeze': True, 'bw': True, 'push': 0.12})]
+starts = [sum(FR(b - a) for a, b, _, _ in P[:i]) for i in range(len(P))]
+cf, cs = cold(1)
+e = build('dg_granade.mp4', WG, P, 88,
+    style_over={'yeah': 'red_stroke_lime', 'nice': 'yellow_shine', 'what': 'pink_italic', 'heal': 'split_green_red', '130': 'money_lime', 'how': 'cyan_italic', 'i': 'white_yellow_accent'},
+    extra_caps=[cap(tf(2, 7.1), FR(2.1), 'money_lime', '*FULL SEND*', y=806),
+                cap(tf(8, 43.35), FR(1.6), 'ending_gold_sweep', '*CASUAL TEAMWORK*', y=860)],
+    extra_fx=cf + [{'f': 0, 'kind': 'punch'}, {'f': tf(0, 47.39), 'kind': 'punch'}, {'f': tf(0, 48.15), 'kind': 'shake', 'd': 8},
+              {'f': tf(0, 47.5), 'kind': 'emoji', 'file': 'e_laugh.png', 'x': 860, 'y': 300, 'size': 150, 'd': 30},
+              {'f': tf(1, 3.02), 'kind': 'punch'}, {'f': tf(2, 7.0), 'kind': 'lines', 'x': 540, 'y': 960, 'd': FR(2.3)}, {'f': tf(2, 8.3), 'kind': 'shake', 'd': 10},
+              {'f': tf(3, 13.66), 'kind': 'punch'}, {'f': tf(4, 17.4), 'kind': 'punch'}, {'f': tf(5, 20.41), 'kind': 'shake', 'd': 8},
+              {'f': tf(5, 20.41), 'kind': 'emoji', 'file': 'e_skull.png', 'x': 540, 'y': 1300, 'size': 160, 'd': 20},
+              {'f': tf(6, 38.94), 'kind': 'punch'}, {'f': tf(7, 40.74), 'kind': 'lines', 'x': 540, 'y': 1390, 'd': 25}, {'f': tf(7, 41.8), 'kind': 'punch'},
+              {'f': tf(8, 43.35), 'kind': 'flash'}, {'f': tf(8, 43.35), 'kind': 'shake', 'd': 8}],
+    extra_sfx=cs + [['r_awk.mp3', tf(0, 47.6), 0.3], ['r_riser.mp3', tf(1, 2.0), 0.25], ['r_shock.mp3', tf(2, 8.3), 0.25], ['r_huh.mp3', tf(5, 20.45), 0.3],
+               ['r_money.mp3', tf(6, 38.0), 0.25], ['r_wow.mp3', tf(7, 41.8), 0.25], ['r_fah.mp3', tf(8, 43.35), 0.35]])
+G['dggrenade2'] = e
+
+# ---------- 11. BEST OF: first day in the new chapter (all the loudest beats, ~16 s) ----------
+P = [(8.9, 11.2, 'split', {'src': 'dg_thunder.mp4', 'W': WTH}),
+     (6.05, 8.05, 'split', {'src': 'dg_thorhammer.mp4', 'W': WT}), (22.5, 24.1, 'cam', {'src': 'dg_thorhammer.mp4', 'W': WT}),
+     (15.6, 17.2, 'split', {'src': 'dg_infpistol.mp4', 'W': WP}), (17.55, 19.1, 'split', {'src': 'dg_infpistol.mp4', 'W': WP}),
+     (22.05, 23.15, 'split', {'src': 'dg_infpistol.mp4', 'W': WP}),
+     (10.1, 12.85, 'split', {'src': 'dg_where.mp4', 'W': WL}), (16.6, 17.45, 'split', {'src': 'dg_aaaa.mp4', 'W': WA}),
+     (25.3, 26.2, 'split', {'src': 'dg_bubble.mp4', 'W': WB}),
+     (31.6, 33.2, 'split', {'src': 'dg_bubble.mp4', 'freeze': True, 'bw': True, 'push': 0.12})]
+starts = [sum(FR(b - a) for a, b, _, _ in P[:i]) for i in range(len(P))]
+e = build('dg_thunder.mp4', WTH, P, 10,
+    style_over={'slam': 'red_stroke_lime', 'bang': 'ending_gold_sweep', 'you\'re': 'white_yellow_accent', 'gold': 'yellow_shine', 'powerful': 'ending_gold_sweep',
+                'chicken': 'ending_gold_sweep', 'party': 'flag_tricolor', 'he': 'split_green_red', 'where': 'red_stroke_lime', 'wait': 'pink_italic'},
+    extra_caps=[cap(2, FR(2.2), 'checking_orange_type', "*OHNEPIXEL'S FIRST DAY IN NEW FORTNITE*", y=150, scale=0.6),
+                cap(tf(9, 31.6), FR(1.6), 'aura_crimson_bevel', '*PLACED 11TH*', y=860)],
+    extra_fx=[{'f': 0, 'kind': 'punch'}, {'f': tf(0, 9.36), 'kind': 'shake', 'd': 12}, {'f': tf(0, 9.36), 'kind': 'flash'},
+              {'f': tf(0, 9.36), 'kind': 'lines', 'x': 540, 'y': 1390, 'd': 30}] +
+             [{'f': starts[i], 'kind': 'punch'} for i in range(1, 9)] +
+             [{'f': tf(1, 7.78), 'kind': 'shake', 'd': 6}, {'f': tf(5, 22.14), 'kind': 'lines', 'x': 540, 'y': 1390, 'd': 25},
+              {'f': tf(6, 12.1), 'kind': 'emoji', 'file': 'e_laugh.png', 'x': 860, 'y': 300, 'size': 150, 'd': 30},
+              {'f': tf(7, 16.75), 'kind': 'emoji', 'file': 'e_think.png', 'x': 540, 'y': 700, 'size': 150, 'd': 25},
+              {'f': tf(9, 31.6), 'kind': 'flash'}, {'f': tf(9, 31.85), 'kind': 'emoji', 'file': 'e_skull.png', 'x': 540, 'y': 700, 'size': 150, 'd': 40}],
+    extra_sfx=[['r_typing.mp3', 2, 0.3], ['r_shock.mp3', tf(0, 9.36), 0.3], ['r_huh.mp3', tf(1, 7.85), 0.3], ['r_money.mp3', tf(3, 15.72), 0.25],
+               ['r_wow.mp3', tf(4, 17.94), 0.25], ['r_ding.mp3', tf(5, 22.14), 0.3], ['r_ayo.mp3', tf(6, 12.3), 0.3], ['r_fah.mp3', tf(9, 31.6), 0.35]])
+G['dgbest'] = e
+
 # no caption under a callout
 for k, e in G.items():
-    calls = [c for c in e['caps'] if c['style'] in ('aura_crimson_bevel', 'money_lime', 'checking_orange_type') and c.get('y')]
+    calls = [c for c in e['caps'] if c['style'] in ('aura_crimson_bevel', 'money_lime', 'checking_orange_type', 'ending_gold_sweep') and c.get('y') and abs(c['y'] - 840) < 150]
     keep = []
     for c in e['caps']:
         if c not in calls:
