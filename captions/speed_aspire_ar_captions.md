@@ -8,7 +8,7 @@ Follows the campaign doc: required tags per platform, #aspirewithemmagrede on Ti
 ```
 Would your parents have let you stream at 15? Speed's mom found out he was on YouTube, and his $20 AdSense check didn't win her over.
 
-@aspirewithemmagrede @emmagrede #aspirewithemmagrede #ishowspeed #streamer #parents #ad
+@aspirewithemmagrede @emmagrede #aspirewithemmagrede #ishowspeed #streamer #parents #fyp #viral #ad
 ```
 
 **Instagram Reels**
@@ -22,7 +22,7 @@ Full episode on YouTube, Apple Podcasts, Spotify or wherever you listen.
 
 **YouTube Shorts title**
 ```
-Speed's mom found out he was streaming at 15
+Speed's mom didn't know he was streaming at 15
 ```
 **YouTube Shorts description**
 ```
@@ -41,7 +41,7 @@ He can't even go to the deli for a pack of gum. Speed on what fame took from him
 
 Full episode on YouTube, Apple Podcasts, Spotify or wherever you listen.
 
-@aspirewithemmagrede @emmagrede #aspirewithemmagrede #ishowspeed #fame #podcast #ad
+@aspirewithemmagrede @emmagrede #aspirewithemmagrede #ishowspeed #fame #podcast #fyp #viral #ad
 ```
 
 **Instagram Reels**
@@ -55,7 +55,7 @@ Watch the full conversation on YouTube.
 
 **YouTube Shorts title**
 ```
-Speed on the lonely side of fame
+Why Speed can't even buy a pack of gum
 ```
 **YouTube Shorts description**
 ```
@@ -72,7 +72,7 @@ Six figures at 15, and he's only bought two cars. Speed on what he actually does
 
 Watch the full conversation on YouTube.
 
-@aspirewithemmagrede @emmagrede #aspirewithemmagrede #ishowspeed #money #creatoreconomy #ad
+@aspirewithemmagrede @emmagrede #aspirewithemmagrede #ishowspeed #money #creatoreconomy #fyp #viral #ad
 ```
 
 **Instagram Reels**
@@ -84,7 +84,7 @@ What would you buy first? Speed's first big purchase was a house for his mom, th
 
 **YouTube Shorts title**
 ```
-What Speed spends his money on
+Speed made six figures at 15. Here's where it went
 ```
 **YouTube Shorts description**
 ```
@@ -101,7 +101,7 @@ Full episode on YouTube, Apple Podcasts, Spotify or wherever you listen.
 ```
 One million subscribers in one week. He was 16.
 
-@aspirewithemmagrede @emmagrede #aspirewithemmagrede #ishowspeed #youtube #milestone #ad
+@aspirewithemmagrede @emmagrede #aspirewithemmagrede #ishowspeed #youtube #milestone #fyp #viral #ad
 ```
 
 **Instagram Reels**
@@ -115,7 +115,7 @@ Full episode on YouTube, Apple Podcasts, Spotify or wherever you listen.
 
 **YouTube Shorts title**
 ```
-Speed hit 1 million subs in one week at 16
+Speed hit 1 million subscribers in ONE week
 ```
 **YouTube Shorts description**
 ```
@@ -134,7 +134,7 @@ FIFA, Fox and YouTube gave him rights to stream games. Emma guessed he was think
 
 Full episode on YouTube, Apple Podcasts, Spotify or wherever you listen.
 
-@aspirewithemmagrede @emmagrede #aspirewithemmagrede #ishowspeed #fifa #football #ad
+@aspirewithemmagrede @emmagrede #aspirewithemmagrede #ishowspeed #fifa #football #fyp #viral #ad
 ```
 
 **Instagram Reels**
@@ -148,7 +148,7 @@ Watch the full conversation on YouTube.
 
 **YouTube Shorts title**
 ```
-Speed's first thought when FIFA reached out
+Speed's honest reaction when FIFA reached out
 ```
 **YouTube Shorts description**
 ```
@@ -165,7 +165,7 @@ Want to make it as a creator? Speed has two rules.
 
 Watch the full conversation on YouTube.
 
-@aspirewithemmagrede @emmagrede #aspirewithemmagrede #ishowspeed #contentcreator #creatortips #ad
+@aspirewithemmagrede @emmagrede #aspirewithemmagrede #ishowspeed #contentcreator #creatortips #fyp #viral #ad
 ```
 
 **Instagram Reels**
@@ -177,7 +177,7 @@ Rule one: discipline. Show up, put the hours in, put the reps in. Rule two: find
 
 **YouTube Shorts title**
 ```
-Speed's 2 rules for new creators
+Speed's 2 rules for making it as a creator
 ```
 **YouTube Shorts description**
 ```
@@ -194,7 +194,7 @@ Full episode on YouTube, Apple Podcasts, Spotify or wherever you listen.
 ```
 He went back to school at 16, already famous. Nobody would talk to him.
 
-@aspirewithemmagrede @emmagrede #aspirewithemmagrede #ishowspeed #school #realtalk #ad
+@aspirewithemmagrede @emmagrede #aspirewithemmagrede #ishowspeed #school #realtalk #fyp #viral #ad
 ```
 
 **Instagram Reels**
@@ -208,7 +208,7 @@ Full episode on YouTube, Apple Podcasts, Spotify or wherever you listen.
 
 **YouTube Shorts title**
 ```
-Speed tried going back to school at 16
+Nobody would talk to Speed at school
 ```
 **YouTube Shorts description**
 ```
@@ -227,7 +227,7 @@ Speed won't take a brand deal unless it ticks three boxes. Emma's verdict: so sm
 
 Full episode on YouTube, Apple Podcasts, Spotify or wherever you listen.
 
-@aspirewithemmagrede @emmagrede #aspirewithemmagrede #ishowspeed #branddeals #business #ad
+@aspirewithemmagrede @emmagrede #aspirewithemmagrede #ishowspeed #branddeals #business #fyp #viral #ad
 ```
 
 **Instagram Reels**
@@ -241,7 +241,7 @@ Watch the full conversation on YouTube.
 
 **YouTube Shorts title**
 ```
-Speed's 3-box test for brand deals
+Speed's 3 questions before any brand deal
 ```
 **YouTube Shorts description**
 ```
@@ -258,7 +258,7 @@ Speed asked Emma Grede how to keep the hype going after a launch. Her answer: fo
 
 Watch the full conversation on YouTube.
 
-@aspirewithemmagrede @emmagrede #aspirewithemmagrede #emmagrede #startup #business #ad
+@aspirewithemmagrede @emmagrede #aspirewithemmagrede #emmagrede #startup #business #fyp #viral #ad
 ```
 
 **Instagram Reels**
@@ -270,7 +270,7 @@ Marketing and content are the cherry on the icing. Emma Grede tells Speed what a
 
 **YouTube Shorts title**
 ```
-Emma Grede's advice to Speed on keeping the hype
+Emma Grede to Speed: focus on the cake, not the cherry
 ```
 **YouTube Shorts description**
 ```
