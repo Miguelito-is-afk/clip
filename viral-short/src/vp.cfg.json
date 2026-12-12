@@ -1,20 +1,19 @@
 {
- "tlplaybook2": {
-  "top": "How many NEW plays Trevor learns every week",
+ "tlleft": {
+  "top": "Why Trevor Lawrence throws better rolling LEFT",
   "hl": {
-   "NEW": "#3BE83B",
-   "plays": "#3BE83B"
+   "LEFT": "#3BE83B"
   },
   "cta": "",
   "music": [
    "goodbye",
-   0
+   25
   ],
   "musicVol": 0.4,
   "intro": true,
   "hardcut": true,
   "cutSfx": "flash.mp3",
-  "src": "tl_playbook2.mp4",
+  "src": "tl_travel.mp4",
   "ctaAt": null,
   "track": "",
   "calls": [],
@@ -22,113 +21,127 @@
    [
     [
      "hook",
-     "eight"
+     "best"
     ],
     "G"
    ],
    [
     [
-     "main_b",
-     "inventory"
+     "main_c",
+     "hated"
     ],
-    "G"
+    "R"
    ]
   ],
   "rizz": [],
   "punch": [
    [
     "hook",
-    "couple"
+    "better"
    ],
    [
     "hook",
-    "new"
+    "left"
    ],
    [
     "hook",
-    "eight"
+    "right"
    ],
    [
     "hook",
-    "10"
+    "best"
+   ],
+   [
+    "hook",
+    "life"
    ],
    [
     "main",
-    "playbook"
+    "God"
    ],
    [
     "main",
-    "week"
+    "drills"
+   ],
+   [
+    "main",
+    "rollouts"
    ],
    [
     "main_b",
-    "whole"
+    "kid"
    ],
    [
-    "main_b",
-    "inventory"
+    "main_c",
+    "only"
    ],
    [
-    "main_b",
-    "week"
+    "main_c",
+    "right"
    ],
    [
-    "main_b",
-    "formation"
+    "main_c",
+    "hated"
    ],
    [
-    "main_b",
-    "motion"
+    "main_d",
+    "left"
    ],
    [
-    "main_b",
-    "progression"
+    "main_d",
+    "only"
+   ],
+   [
+    "main_e",
+    "left"
    ]
   ],
   "blowouts": [
    [
     "hook",
-    "10"
+    "best"
    ]
   ],
   "blackFlash": [
    [
-    "main_b"
+    "main_c"
    ]
   ],
   "streaks": [
    [
-    "main_b",
-    "And"
+    "main_d"
+   ],
+   [
+    "main_e"
    ]
   ],
   "extras": [
    {
     "at": [
      "hook",
-     "10"
+     "best"
     ],
     "kind": "sfx",
-    "file": "r_shock.mp3",
+    "file": "r_wow.mp3",
     "v": 0.35
    },
    {
     "at": [
      "hook",
-     "week"
+     "life"
     ],
     "off": 4,
     "kind": "png",
-    "file": "e_think.png",
-    "dur": 28,
+    "file": "e_laugh.png",
+    "dur": 34,
     "x": 820,
     "y": 700,
-    "size": 180
+    "size": 200
    },
    {
     "at": [
      "main",
-     "week"
+     "God"
     ],
     "kind": "sfx",
     "file": "r_suspense.mp3",
@@ -136,8 +149,17 @@
    },
    {
     "at": [
-     "main_b",
-     "progression"
+     "main_c",
+     "hated"
+    ],
+    "kind": "sfx",
+    "file": "r_huh.mp3",
+    "v": 0.35
+   },
+   {
+    "at": [
+     "main_d",
+     "left"
     ],
     "kind": "sfx",
     "file": "r_ding.mp3",
@@ -147,10 +169,10 @@
   "ask": [
    {
     "at": [
-     "main_b",
-     "and"
+     "main_d",
+     "So"
     ],
-    "text": "Could YOU learn 10 plays a week? \ud83e\udde0"
+    "text": "Can YOU throw rolling left? \ud83c\udfc8"
    }
   ]
  }
