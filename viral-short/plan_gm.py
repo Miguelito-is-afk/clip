@@ -92,6 +92,49 @@ CLIPS = {
     punch=[('hook', 'dangerous'), ('main', 'alien'), ('main_b', 'Bermuda'), ('main_c', 'witchcraft'), ('main_c', 'UFO')],
     green=('main_b', 'Bermuda'), blow=('hook', 'Is'), wow=('main_c', 'UFO'),
     extras=[dict(at=['main_c', 'UFO'], kind='png', file='e_skull.png', dur=26, x=830, y=640, size=160, sfx='r_suspense.mp3', sv=0.3)]),
+  # batch 4 (user: "more clips of marlon ... make the edit entertaining"): Deadzzz, original colours, extra boosters:
+  # wide/tight zoom per scene, centre echo emoji pops (popMid), more reaction SFX, green-flash overlay on the payoff, black flash.
+  'dzkiss': dict(style='deadzzz', raw=True, src='Marlon/Marlon_00-47-34_1433_translation', name='Marlon',
+    top="Marlon's reaction to Gentle Monster's intelligent eyewear",
+    scenes=[('hook', 49.55, 52.35), ('main', 30.95, 33.0), ('main_b', 37.25, 38.75), ('main_c', 45.85, 48.3), ('main_d', 52.4, 56.15), ('main_e', 57.15, 59.4)],
+    track={30: 1140, 31: 780, 32: 960, 34: 1080, 35: 900, 37: 990, 47: 1080, 48.5: 1080, 50.5: 1050, 53: 720, 54: 960, 55: 700, 56: 900, 57: 900},
+    zoom={'hook': 1.25, 'main': 1.0, 'main_b': 1.0, 'main_c': 1.0, 'main_d': 1.2, 'main_e': 1.0},
+    fix={53.12: 'Jack,'},
+    capHl={'kiss': '#FF1A1A', 'lips': '#E81CE8', 'nice': '#E81CE8', 'incredible': '#3BE83B', 'accent': '#2E9BFF', 'cute': '#E81CE8', 'work': '#3BE83B'},
+    punch=[('hook', 'kiss'), ('hook', 'kiss', 1), ('main', 'talking'), ('main_b', 'lips'), ('main_c', 'nice'), ('main_c', 'Incredible'), ('main_d', 'accent'), ('main_e', 'cute')],
+    green=('main_c', 'Incredible'), blow=('hook', 'Are'), wow=('main_c', 'nice'),
+    extras=[dict(at=['hook', 'kiss'], kind='sfx', file='r_ayo.mp3', v=0.4, off=4),
+            dict(at=['main_c', 'nice'], kind='png', file='e_heart.png', dur=28, y=1250, size=260, sfx='r_aww.mp3', sv=0.3),
+            dict(at=['main_d', 'accent'], kind='png', file='e_laugh.png', dur=28, y=1250, size=260, sfx='r_huh.mp3', sv=0.3),
+            dict(at=['main_e', 'cute'], kind='sfx', file='r_fah.mp3', v=0.3)],
+    more=dict(popMid=True, blackFlash=[['hook', 'kiss', 1]], tints=[[['main_d', 'accent'], 'R']])),
+  'dztarot': dict(style='deadzzz', raw=True, src='Marlon/Marlon_00-45-47_1432_gemini', name='Marlon',
+    top="Marlon testing Gemini in Gentle Monster's intelligent eyewear",
+    scenes=[('hook', 42.0, 44.6), ('main', 0.85, 6.2), ('main_b', 9.0, 10.5), ('main_c', 15.9, 18.3), ('main_d', 22.35, 23.8)],
+    track={0: 720, 3: 640, 8: 860, 40: 760},
+    zoom={'hook': 1.3, 'main': 1.0, 'main_b': 1.3, 'main_c': 1.0, 'main_d': 1.35},
+    fix={2.36: 'Gemini,'},
+    capHl={'cool': '#3BE83B', 'slower': '#2E9BFF', 'viewers': '#FFB020', 'ace': '#FFB020', 'swords': '#FFB020', 'breakthrough': '#3BE83B', 'ideas': '#2E9BFF', 'clarity': '#E81CE8'},
+    punch=[('hook', 'cool'), ('hook', 'got'), ('main', 'slower'), ('main', 'viewers'), ('main_b', 'ace'), ('main_c', 'breakthrough'), ('main_d', 'clarity')],
+    green=('main_c', 'breakthrough'), blow=('hook', 'Yo'), wow=('main_b', 'ace'),
+    extras=[dict(at=['main', 'wait', 1], kind='sfx', file='r_huh.mp3', v=0.3),
+            dict(at=['main_b', 'swords'], kind='png', file='e_think.png', dur=28, y=1250, size=260, sfx='r_suspense.mp3', sv=0.3),
+            dict(at=['main_d', 'clarity'], kind='ov', file='r_gflash.mp4', dur=34, op=0.6, sfx='r_correct.mp3'),
+            dict(at=['hook', 'cool'], kind='sfx', file='r_wow.mp3', v=0.3)],
+    more=dict(popMid=True, blackFlash=[['main_b']])),
+  'dzswede2': dict(style='deadzzz', raw=True, src='Marlon/Marlon_00-20-10_1406_translation', name='Marlon',
+    top="Marlon vs the language barrier with Gentle Monster eyewear",
+    scenes=[('hook', 33.25, 36.05), ('main', 4.5, 8.2), ('main_b', 9.0, 10.8), ('main_c', 13.4, 24.6), ('main_d', 29.4, 30.75)],
+    track={4: 1150, 5: 1200, 6: 1000, 8: 990, 10: 840, 11: 810, 12: 900, 14: 1080, 15: 990, 16: 930, 17: 870, 19: 960, 20: 850, 21: 940, 23: 1320, 29: 840, 31: 700, 32: 960, 34: 950},
+    zoom={'hook': 1.0, 'main': 1.0, 'main_b': 1.0, 'main_c': 1.0, 'main_d': 1.25},
+    fix={**{t: '' for t in (10.1, 10.18, 10.28, 13.5, 13.86, 14.52, 14.8, 14.92, 15.96, 16.44, 16.46, 16.98, 17.42, 17.62, 17.98, 18.18, 18.46)}, 20.02: 'Marlon.', 21.1: 'LA', 21.22: '', 23.08: 'Malmö,'},
+    capHl={'sweden': '#3BE83B', 'marlon': '#2E9BFF', 'la': '#FFB020', 'malmö': '#3BE83B', 'craziest': '#FF1A1A', 'shot': '#FF1A1A', 'longer': '#E81CE8'},
+    punch=[('hook', 'craziest'), ('main', 'longer'), ('main', 'Sweden'), ('main_c', 'Marlon'), ('main_c', 'LA'), ('main_c', 'Sweden'), ('main_d', 'shot')],
+    green=('main_c', 'Sweden'), blow=('hook', 'That'), wow=('main_c', 'Marlon'),
+    extras=[dict(at=['main_b', 'talk'], kind='sfx', file='r_suspense.mp3', v=0.3, off=6),
+            dict(at=['main_c', 'Sweden'], kind='ov', file='r_gflash.mp4', dur=34, op=0.6, sfx='r_correct.mp3'),
+            dict(at=['main_d', 'shot'], kind='png', file='e_skull.png', dur=28, y=1250, size=260, sfx='r_fah.mp3', sv=0.3)],
+    more=dict(popMid=True, blackFlash=[['main_c', 'Hey']])),
 }
 
 def words_in(tx, a, b, fix):
@@ -173,6 +216,8 @@ def main():
             VP[k].pop('topY')
             VP[k]['extras'] += c.get('extras', [])
         if raw: VP[k]['raw'] = True
+        for kk, vv in c.get('more', {}).items():   # extra template keys (popMid, blackFlash, tints, whip...)
+            VP[k][kk] = vv if kk not in ('tints',) else VP[k]['tints'] + vv
         print(k, sum(s['durationInFrames'] for s in scenes) / FPS, 's', [(s['id'], len(s['words']), s['crops']) for s in scenes])
     json.dump(VP, open(f'{ROOT}/src/vp.cfg.json', 'w'), indent=1); json.dump(GEN, open(f'{ROOT}/src/edits.gen.json', 'w'))
 

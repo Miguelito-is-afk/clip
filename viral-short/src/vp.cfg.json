@@ -1075,5 +1075,470 @@
    "ufo": "#FFB020"
   },
   "raw": true
+ },
+ "dzkiss": {
+  "top": "Marlon's reaction to Gentle Monster's intelligent eyewear",
+  "hl": {},
+  "cta": "",
+  "music": [
+   "goodbye",
+   35
+  ],
+  "musicVol": 0.32,
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "src": "gm_dzkiss.mp4",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "noSkull": true,
+  "topSize": 50,
+  "tints": [
+   [
+    [
+     "main_c",
+     "Incredible"
+    ],
+    "G"
+   ],
+   [
+    [
+     "main_d",
+     "accent"
+    ],
+    "R"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "kiss"
+   ],
+   [
+    "hook",
+    "kiss",
+    1
+   ],
+   [
+    "main",
+    "talking"
+   ],
+   [
+    "main_b",
+    "lips"
+   ],
+   [
+    "main_c",
+    "nice"
+   ],
+   [
+    "main_c",
+    "Incredible"
+   ],
+   [
+    "main_d",
+    "accent"
+   ],
+   [
+    "main_e",
+    "cute"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "Are"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "hook",
+    "kiss",
+    1
+   ]
+  ],
+  "streaks": [
+   [
+    "main_b"
+   ],
+   [
+    "main_c"
+   ],
+   [
+    "main_d"
+   ],
+   [
+    "main_e"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "main_c",
+     "nice"
+    ],
+    "kind": "sfx",
+    "file": "r_wow.mp3",
+    "v": 0.3,
+    "off": 3
+   },
+   {
+    "at": [
+     "hook",
+     "kiss"
+    ],
+    "kind": "sfx",
+    "file": "r_ayo.mp3",
+    "v": 0.4,
+    "off": 4
+   },
+   {
+    "at": [
+     "main_c",
+     "nice"
+    ],
+    "kind": "png",
+    "file": "e_heart.png",
+    "dur": 28,
+    "y": 1250,
+    "size": 260,
+    "sfx": "r_aww.mp3",
+    "sv": 0.3
+   },
+   {
+    "at": [
+     "main_d",
+     "accent"
+    ],
+    "kind": "png",
+    "file": "e_laugh.png",
+    "dur": 28,
+    "y": 1250,
+    "size": 260,
+    "sfx": "r_huh.mp3",
+    "sv": 0.3
+   },
+   {
+    "at": [
+     "main_e",
+     "cute"
+    ],
+    "kind": "sfx",
+    "file": "r_fah.mp3",
+    "v": 0.3
+   }
+  ],
+  "style": "deadzzz",
+  "capChunk": 3,
+  "capSize": 60,
+  "topStroke": 6,
+  "capHl": {
+   "kiss": "#FF1A1A",
+   "lips": "#E81CE8",
+   "nice": "#E81CE8",
+   "incredible": "#3BE83B",
+   "accent": "#2E9BFF",
+   "cute": "#E81CE8",
+   "work": "#3BE83B"
+  },
+  "raw": true,
+  "popMid": true
+ },
+ "dztarot": {
+  "top": "Marlon testing Gemini in Gentle Monster's intelligent eyewear",
+  "hl": {},
+  "cta": "",
+  "music": [
+   "goodbye",
+   35
+  ],
+  "musicVol": 0.32,
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "src": "gm_dztarot.mp4",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "noSkull": true,
+  "topSize": 50,
+  "tints": [
+   [
+    [
+     "main_c",
+     "breakthrough"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "cool"
+   ],
+   [
+    "hook",
+    "got"
+   ],
+   [
+    "main",
+    "slower"
+   ],
+   [
+    "main",
+    "viewers"
+   ],
+   [
+    "main_b",
+    "ace"
+   ],
+   [
+    "main_c",
+    "breakthrough"
+   ],
+   [
+    "main_d",
+    "clarity"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "Yo"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "main_b"
+   ]
+  ],
+  "streaks": [
+   [
+    "main_b"
+   ],
+   [
+    "main_c"
+   ],
+   [
+    "main_d"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "main_b",
+     "ace"
+    ],
+    "kind": "sfx",
+    "file": "r_wow.mp3",
+    "v": 0.3,
+    "off": 3
+   },
+   {
+    "at": [
+     "main",
+     "wait",
+     1
+    ],
+    "kind": "sfx",
+    "file": "r_huh.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "main_b",
+     "swords"
+    ],
+    "kind": "png",
+    "file": "e_think.png",
+    "dur": 28,
+    "y": 1250,
+    "size": 260,
+    "sfx": "r_suspense.mp3",
+    "sv": 0.3
+   },
+   {
+    "at": [
+     "main_d",
+     "clarity"
+    ],
+    "kind": "ov",
+    "file": "r_gflash.mp4",
+    "dur": 34,
+    "op": 0.6,
+    "sfx": "r_correct.mp3"
+   },
+   {
+    "at": [
+     "hook",
+     "cool"
+    ],
+    "kind": "sfx",
+    "file": "r_wow.mp3",
+    "v": 0.3
+   }
+  ],
+  "style": "deadzzz",
+  "capChunk": 3,
+  "capSize": 60,
+  "topStroke": 6,
+  "capHl": {
+   "cool": "#3BE83B",
+   "slower": "#2E9BFF",
+   "viewers": "#FFB020",
+   "ace": "#FFB020",
+   "swords": "#FFB020",
+   "breakthrough": "#3BE83B",
+   "ideas": "#2E9BFF",
+   "clarity": "#E81CE8"
+  },
+  "raw": true,
+  "popMid": true
+ },
+ "dzswede2": {
+  "top": "Marlon vs the language barrier with Gentle Monster eyewear",
+  "hl": {},
+  "cta": "",
+  "music": [
+   "goodbye",
+   35
+  ],
+  "musicVol": 0.32,
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "src": "gm_dzswede2.mp4",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "noSkull": true,
+  "topSize": 50,
+  "tints": [
+   [
+    [
+     "main_c",
+     "Sweden"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "craziest"
+   ],
+   [
+    "main",
+    "longer"
+   ],
+   [
+    "main",
+    "Sweden"
+   ],
+   [
+    "main_c",
+    "Marlon"
+   ],
+   [
+    "main_c",
+    "LA"
+   ],
+   [
+    "main_c",
+    "Sweden"
+   ],
+   [
+    "main_d",
+    "shot"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "That"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "main_c",
+    "Hey"
+   ]
+  ],
+  "streaks": [
+   [
+    "main_b"
+   ],
+   [
+    "main_c"
+   ],
+   [
+    "main_d"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "main_c",
+     "Marlon"
+    ],
+    "kind": "sfx",
+    "file": "r_wow.mp3",
+    "v": 0.3,
+    "off": 3
+   },
+   {
+    "at": [
+     "main_b",
+     "talk"
+    ],
+    "kind": "sfx",
+    "file": "r_suspense.mp3",
+    "v": 0.3,
+    "off": 6
+   },
+   {
+    "at": [
+     "main_c",
+     "Sweden"
+    ],
+    "kind": "ov",
+    "file": "r_gflash.mp4",
+    "dur": 34,
+    "op": 0.6,
+    "sfx": "r_correct.mp3"
+   },
+   {
+    "at": [
+     "main_d",
+     "shot"
+    ],
+    "kind": "png",
+    "file": "e_skull.png",
+    "dur": 28,
+    "y": 1250,
+    "size": 260,
+    "sfx": "r_fah.mp3",
+    "sv": 0.3
+   }
+  ],
+  "style": "deadzzz",
+  "capChunk": 3,
+  "capSize": 60,
+  "topStroke": 6,
+  "capHl": {
+   "sweden": "#3BE83B",
+   "marlon": "#2E9BFF",
+   "la": "#FFB020",
+   "malm\u00f6": "#3BE83B",
+   "craziest": "#FF1A1A",
+   "shot": "#FF1A1A",
+   "longer": "#E81CE8"
+  },
+  "raw": true,
+  "popMid": true
  }
 }
