@@ -1,20 +1,19 @@
 {
- "tlpacks": {
-  "top": "Trevor Lawrence reacts to packs full of only HIM",
+ "tlqb": {
+  "top": "How often Trevor knows who's open pre-snap",
   "hl": {
-   "only": "#FF2A2A",
-   "HIM": "#FF2A2A"
+   "pre-snap": "#3BE83B"
   },
   "cta": "",
   "music": [
    "goodbye",
-   35
+   45
   ],
   "musicVol": 0.4,
   "intro": true,
   "hardcut": true,
   "cutSfx": "flash.mp3",
-  "src": "tl_packs.mp4",
+  "src": "tl_qbmind.mp4",
   "ctaAt": null,
   "track": "",
   "calls": [],
@@ -22,15 +21,14 @@
    [
     [
      "hook",
-     "weird"
+     "55%"
     ],
-    "R"
+    "G"
    ],
    [
     [
-     "main_b",
-     "T-Law",
-     1
+     "main_c",
+     "50"
     ],
     "G"
    ]
@@ -39,55 +37,54 @@
   "punch": [
    [
     "hook",
-    "you"
+    "55%"
    ],
    [
     "hook",
-    "weird"
+    "here"
    ],
    [
     "hook",
-    "every"
-   ],
-   [
-    "hook",
-    "card",
-    1
+    "there"
    ],
    [
     "main",
-    "digital"
+    "percentage"
    ],
    [
     "main",
-    "backyardpacks"
+    "pre-snaps"
    ],
    [
     "main",
-    "house"
+    "open"
    ],
    [
-    "main_b",
-    "T-Law"
+    "main",
+    "tough"
    ],
    [
-    "main_b",
-    "live"
-   ],
-   [
-    "main_b",
-    "T-Law",
+    "main",
+    "think",
     1
    ],
    [
     "main_b",
-    "Trevor"
+    "probably"
+   ],
+   [
+    "main_c",
+    "50"
+   ],
+   [
+    "main_c",
+    "60"
    ]
   ],
   "blowouts": [
    [
     "hook",
-    "weird"
+    "55%"
    ]
   ],
   "blackFlash": [
@@ -98,65 +95,57 @@
   "streaks": [
    [
     "main",
-    "where"
-   ],
-   [
-    "main_b",
-    "So"
+    "It"
    ]
   ],
   "extras": [
    {
     "at": [
      "hook",
-     "weird"
+     "55%"
     ],
-    "off": 4,
     "kind": "sfx",
-    "file": "r_huh.mp3",
-    "v": 0.35
+    "file": "r_correct.mp3",
+    "v": 0.4
    },
    {
     "at": [
      "hook",
-     "card",
-     1
-    ],
-    "kind": "png",
-    "file": "e_skull.png",
-    "dur": 30,
-    "x": 820,
-    "y": 700,
-    "size": 190,
-    "sfx": "r_fah.mp3",
-    "sv": 0.3
-   },
-   {
-    "at": [
-     "main",
-     "backyardpacks"
+     "there"
     ],
     "kind": "sfx",
-    "file": "r_ding.mp3",
+    "file": "r_swoosh.mp3",
     "v": 0.35
    },
    {
     "at": [
-     "main_b",
-     "Trevor"
+     "main",
+     "open"
     ],
     "kind": "sfx",
-    "file": "r_wow.mp3",
+    "file": "r_suspense.mp3",
     "v": 0.3
+   },
+   {
+    "at": [
+     "main_b",
+     "I"
+    ],
+    "kind": "png",
+    "file": "e_think.png",
+    "dur": 30,
+    "x": 820,
+    "y": 700,
+    "size": 170
    }
   ],
   "ask": [
    {
     "at": [
-     "main_b",
-     "every"
+     "main",
+     "but"
     ],
-    "text": "Would YOU rip a T-Law pack? \ud83d\udd25"
+    "text": "Could YOU read it pre-snap? \ud83e\udde0"
    }
   ]
  }
