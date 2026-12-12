@@ -1,93 +1,582 @@
 {
- "tlpacks": {
-  "top": "Trevor Lawrence reacts to packs full of only HIM",
-  "hl": {
-   "only": "#FF2A2A",
-   "HIM": "#FF2A2A"
-  },
+ "folgun": {
+  "style": "deadzzz",
+  "noSkull": true,
+  "capChunk": 3,
+  "capSize": 60,
+  "topSize": 50,
   "cta": "",
-  "music": [
-   "goodbye",
-   35
-  ],
-  "musicVol": 0.4,
+  "musicVol": 0.22,
   "intro": true,
   "hardcut": true,
   "cutSfx": "flash.mp3",
-  "src": "tl_packs.mp4",
   "ctaAt": null,
   "track": "",
   "calls": [],
+  "rizz": [],
+  "src": "fol_gun.mp4",
+  "music": [
+   "m_aura",
+   23
+  ],
+  "top": "Foltyn followed a gang in GTA 6 and got carjacked",
+  "hl": {
+   "gang": "#FF1A1A",
+   "GTA": "#2E9BFF",
+   "6": "#2E9BFF",
+   "carjacked": "#FF1A1A"
+  },
+  "capHl": {
+   "gun": "#FF1A1A",
+   "head": "#FF1A1A",
+   "calm": "#2E9BFF",
+   "drive": "#2E9BFF",
+   "lucia": "#E81CE8",
+   "stupid": "#FF1A1A",
+   "red": "#FF1A1A",
+   "light": "#FF1A1A",
+   "side": "#3BE83B",
+   "quest": "#3BE83B",
+   "happening": "#FFB020"
+  },
   "tints": [
    [
     [
      "hook",
-     "weird"
+     "gun"
     ],
     "R"
    ],
    [
     [
      "main_b",
-     "T-Law",
-     1
+     "stupid"
     ],
-    "G"
+    "R"
    ]
   ],
-  "rizz": [],
   "punch": [
    [
     "hook",
-    "you"
+    "gun"
    ],
    [
     "hook",
-    "weird"
-   ],
-   [
-    "hook",
-    "every"
-   ],
-   [
-    "hook",
-    "card",
-    1
+    "head?"
    ],
    [
     "main",
-    "digital"
+    "calm"
    ],
    [
     "main",
-    "backyardpacks"
-   ],
-   [
-    "main",
-    "house"
-   ],
-   [
-    "main_b",
-    "T-Law"
-   ],
-   [
-    "main_b",
-    "live"
-   ],
-   [
-    "main_b",
-    "T-Law",
+    "happening",
     1
    ],
    [
     "main_b",
-    "Trevor"
+    "do?"
+   ],
+   [
+    "main_b",
+    "Lucia."
+   ],
+   [
+    "main_b",
+    "stupid."
+   ],
+   [
+    "main_c",
+    "red"
+   ],
+   [
+    "main_c",
+    "side"
    ]
   ],
   "blowouts": [
    [
     "hook",
-    "weird"
+    "gun"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "main_b"
+   ]
+  ],
+  "streaks": [
+   [
+    "main_c"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "gun"
+    ],
+    "kind": "sfx",
+    "file": "r_shock.mp3",
+    "v": 0.35
+   },
+   {
+    "at": [
+     "main_b",
+     "Lucia."
+    ],
+    "kind": "sfx",
+    "file": "r_wow.mp3",
+    "v": 0.25
+   },
+   {
+    "at": [
+     "main_b",
+     "stupid."
+    ],
+    "kind": "png",
+    "file": "e_skull.png",
+    "dur": 26,
+    "x": 830,
+    "y": 640,
+    "size": 160,
+    "sfx": "r_huh.mp3",
+    "sv": 0.3
+   },
+   {
+    "at": [
+     "main_c",
+     "side"
+    ],
+    "kind": "sfx",
+    "file": "r_ding.mp3",
+    "v": 0.35
+   }
+  ],
+  "ask": [
+   {
+    "at": [
+     "main_c",
+     "red"
+    ],
+    "text": "Would YOU run the red light?"
+   }
+  ]
+ },
+ "folshot": {
+  "style": "deadzzz",
+  "noSkull": true,
+  "capChunk": 3,
+  "capSize": 60,
+  "topSize": 50,
+  "cta": "",
+  "musicVol": 0.22,
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "rizz": [],
+  "src": "fol_shot.mp4",
+  "music": [
+   "m_agress",
+   45
+  ],
+  "top": "Foltyn answered the phone with a gangster in the car",
+  "hl": {
+   "phone": "#2E9BFF",
+   "gangster": "#FF1A1A"
+  },
+  "capHl": {
+   "shot": "#FF1A1A",
+   "jason": "#2E9BFF",
+   "calling": "#2E9BFF",
+   "answered": "#FFB020",
+   "hit": "#FF1A1A",
+   "ignore": "#FF1A1A",
+   "pop": "#FF1A1A",
+   "buddy": "#E81CE8",
+   "money": "#3BE83B",
+   "thousand": "#3BE83B",
+   "bucks": "#3BE83B",
+   "w": "#3BE83B"
+  },
+  "tints": [
+   [
+    [
+     "hook",
+     "shot"
+    ],
+    "R"
+   ],
+   [
+    [
+     "main_b",
+     "money."
+    ],
+    "G"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "shot"
+   ],
+   [
+    "main",
+    "Jason"
+   ],
+   [
+    "main",
+    "answered"
+   ],
+   [
+    "main",
+    "hit"
+   ],
+   [
+    "main",
+    "ignore"
+   ],
+   [
+    "main_b",
+    "Pop!"
+   ],
+   [
+    "main_b",
+    "buddy?"
+   ],
+   [
+    "main_b",
+    "Pop!",
+    1
+   ],
+   [
+    "main_b",
+    "thousand"
+   ],
+   [
+    "main_b",
+    "W,"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "shot"
+   ],
+   [
+    "main_b",
+    "Pop!"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "main",
+    "answered"
+   ]
+  ],
+  "streaks": [
+   [
+    "main_b"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "shot"
+    ],
+    "kind": "sfx",
+    "file": "r_shock.mp3",
+    "v": 0.35
+   },
+   {
+    "at": [
+     "main",
+     "hit"
+    ],
+    "kind": "png",
+    "file": "e_skull.png",
+    "dur": 26,
+    "x": 830,
+    "y": 640,
+    "size": 160
+   },
+   {
+    "at": [
+     "main_b",
+     "money."
+    ],
+    "kind": "ov",
+    "file": "r_cash.mp4",
+    "dur": 45,
+    "op": 0.85
+   },
+   {
+    "at": [
+     "main_b",
+     "thousand"
+    ],
+    "kind": "sfx",
+    "file": "r_money.mp3",
+    "v": 0.35
+   }
+  ],
+  "ask": [
+   {
+    "at": [
+     "main_b",
+     "Take"
+    ],
+    "text": "Would YOU have answered?"
+   }
+  ]
+ },
+ "folrob": {
+  "style": "deadzzz",
+  "noSkull": true,
+  "capChunk": 3,
+  "capSize": 60,
+  "topSize": 50,
+  "cta": "",
+  "musicVol": 0.22,
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "rizz": [],
+  "src": "fol_rob.mp4",
+  "music": [
+   "m_getout",
+   6
+  ],
+  "top": "Foltyn walked onto the wrong block in GTA 6",
+  "hl": {
+   "wrong": "#FF1A1A",
+   "block": "#FF1A1A",
+   "GTA": "#2E9BFF",
+   "6": "#2E9BFF"
+  },
+  "capHl": {
+   "robbed": "#FF1A1A",
+   "chill": "#2E9BFF",
+   "wrong": "#FF1A1A",
+   "block": "#FF1A1A",
+   "hood": "#FFB020",
+   "met": "#E81CE8",
+   "never": "#E81CE8"
+  },
+  "tints": [
+   [
+    [
+     "hook",
+     "robbed"
+    ],
+    "R"
+   ],
+   [
+    [
+     "hook_b",
+     "wrong"
+    ],
+    "R"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "robbed"
+   ],
+   [
+    "hook",
+    "Ow!"
+   ],
+   [
+    "hook",
+    "Chill!"
+   ],
+   [
+    "hook_b",
+    "wrong"
+   ],
+   [
+    "hook_b",
+    "hood."
+   ],
+   [
+    "main",
+    "met"
+   ],
+   [
+    "main",
+    "never"
+   ],
+   [
+    "main",
+    "What?",
+    2
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "Ow!"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "main",
+    "Alright,"
+   ]
+  ],
+  "streaks": [
+   [
+    "hook_b"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "Ow!"
+    ],
+    "kind": "sfx",
+    "file": "r_shock.mp3",
+    "v": 0.35
+   },
+   {
+    "at": [
+     "main",
+     "never"
+    ],
+    "kind": "sfx",
+    "file": "r_huh.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "main",
+     "What?",
+     1
+    ],
+    "kind": "png",
+    "file": "e_think.png",
+    "dur": 26,
+    "x": 830,
+    "y": 640,
+    "size": 160
+   }
+  ],
+  "ask": [
+   {
+    "at": [
+     "main",
+     "Alright,"
+    ],
+    "text": "Would YOU run or fight back?"
+   }
+  ]
+ },
+ "folscared": {
+  "style": "deadzzz",
+  "noSkull": true,
+  "capChunk": 3,
+  "capSize": 60,
+  "topSize": 50,
+  "cta": "",
+  "musicVol": 0.22,
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "rizz": [],
+  "src": "fol_scared.mp4",
+  "music": [
+   "m_monkeys",
+   0
+  ],
+  "top": "This GTA 6 gang member is scared of Foltyn",
+  "hl": {
+   "GTA": "#2E9BFF",
+   "6": "#2E9BFF",
+   "scared": "#FFB020"
+  },
+  "capHl": {
+   "fell": "#FF1A1A",
+   "face": "#FF1A1A",
+   "first": "#FF1A1A",
+   "scared": "#FFB020",
+   "fearless": "#2E9BFF",
+   "shooting": "#FF1A1A",
+   "hurt": "#E81CE8",
+   "again": "#FF1A1A",
+   "good": "#3BE83B"
+  },
+  "tints": [
+   [
+    [
+     "hook",
+     "fell"
+    ],
+    "R"
+   ],
+   [
+    [
+     "main_b",
+     "again."
+    ],
+    "R"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "face"
+   ],
+   [
+    "main",
+    "scared"
+   ],
+   [
+    "main",
+    "fearless"
+   ],
+   [
+    "main",
+    "fell"
+   ],
+   [
+    "main",
+    "fell",
+    1
+   ],
+   [
+    "main_b",
+    "stop"
+   ],
+   [
+    "main_b",
+    "hurt"
+   ],
+   [
+    "main_b",
+    "again."
+   ],
+   [
+    "main_b",
+    "scared"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "face"
    ]
   ],
   "blackFlash": [
@@ -98,65 +587,205 @@
   "streaks": [
    [
     "main",
-    "where"
-   ],
-   [
-    "main_b",
-    "So"
+    "He",
+    1
    ]
   ],
   "extras": [
    {
     "at": [
      "hook",
-     "weird"
-    ],
-    "off": 4,
-    "kind": "sfx",
-    "file": "r_huh.mp3",
-    "v": 0.35
-   },
-   {
-    "at": [
-     "hook",
-     "card",
-     1
+     "face"
     ],
     "kind": "png",
-    "file": "e_skull.png",
-    "dur": 30,
-    "x": 820,
-    "y": 700,
-    "size": 190,
+    "file": "e_laugh.png",
+    "dur": 28,
+    "x": 830,
+    "y": 640,
+    "size": 170,
     "sfx": "r_fah.mp3",
-    "sv": 0.3
+    "sv": 0.25
    },
    {
     "at": [
      "main",
-     "backyardpacks"
+     "fearless"
     ],
     "kind": "sfx",
-    "file": "r_ding.mp3",
-    "v": 0.35
+    "file": "r_huh.mp3",
+    "v": 0.3
    },
    {
     "at": [
      "main_b",
-     "Trevor"
+     "again."
     ],
-    "kind": "sfx",
-    "file": "r_wow.mp3",
-    "v": 0.3
+    "kind": "png",
+    "file": "e_sob.png",
+    "dur": 28,
+    "x": 830,
+    "y": 640,
+    "size": 170,
+    "sfx": "r_awk.mp3",
+    "sv": 0.3
    }
   ],
   "ask": [
    {
     "at": [
      "main_b",
-     "every"
+     "Look",
+     1
     ],
-    "text": "Would YOU rip a T-Law pack? \ud83d\udd25"
+    "text": "How many times did he fall? \ud83d\ude02"
+   }
+  ]
+ },
+ "folboring": {
+  "style": "deadzzz",
+  "noSkull": true,
+  "capChunk": 3,
+  "capSize": 60,
+  "topSize": 50,
+  "cta": "",
+  "musicVol": 0.22,
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "rizz": [],
+  "src": "fol_boring.mp4",
+  "music": [
+   "m_snitch",
+   0
+  ],
+  "top": "Foltyn called this GTA 6 NPC boring and then this happened",
+  "hl": {
+   "GTA": "#2E9BFF",
+   "6": "#2E9BFF",
+   "boring": "#FFB020",
+   "happened": "#FF1A1A"
+  },
+  "capHl": {
+   "boring": "#FFB020",
+   "car": "#FF1A1A",
+   "runs": "#FF1A1A",
+   "u-turn": "#2E9BFF",
+   "okay": "#3BE83B",
+   "gosh": "#E81CE8"
+  },
+  "tints": [
+   [
+    [
+     "hook",
+     "runs"
+    ],
+    "R"
+   ],
+   [
+    [
+     "main_b",
+     "Gosh!"
+    ],
+    "R"
+   ]
+  ],
+  "punch": [
+   [
+    "hook",
+    "boring"
+   ],
+   [
+    "hook",
+    "car."
+   ],
+   [
+    "main",
+    "U-turn."
+   ],
+   [
+    "main",
+    "boring"
+   ],
+   [
+    "main",
+    "boring."
+   ],
+   [
+    "main_b",
+    "Gosh!"
+   ],
+   [
+    "main_b",
+    "okay?",
+    1
+   ]
+  ],
+  "blowouts": [
+   [
+    "main_b",
+    "Gosh!"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "main",
+    "Okay,"
+   ]
+  ],
+  "streaks": [
+   [
+    "main",
+    "Wait,"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "main_b",
+     "Gosh!"
+    ],
+    "kind": "sfx",
+    "file": "r_shock.mp3",
+    "v": 0.35
+   },
+   {
+    "at": [
+     "main",
+     "boring."
+    ],
+    "kind": "png",
+    "file": "e_skull.png",
+    "dur": 26,
+    "x": 830,
+    "y": 640,
+    "size": 160,
+    "sfx": "r_awk.mp3",
+    "sv": 0.3
+   },
+   {
+    "at": [
+     "hook",
+     "car."
+    ],
+    "kind": "png",
+    "file": "e_laugh.png",
+    "dur": 28,
+    "x": 830,
+    "y": 640,
+    "size": 170
+   }
+  ],
+  "ask": [
+   {
+    "at": [
+     "main_b",
+     "okay?",
+     1
+    ],
+    "text": "Did Foltyn jinx him? \ud83d\ude02"
    }
   ]
  }
