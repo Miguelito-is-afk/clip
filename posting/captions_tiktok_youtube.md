@@ -272,6 +272,8 @@ Marlon's reaction to Gentle Monster's intelligent eyewear
 
 **YouTube description**
 ```
+Just Marlon having some fun with Gentle Monster Intelligent Eyewear. Get yours at gentlemonster.com.
+
 First Time With Gentle Monster’s Intelligent Eyewear
 The first few minutes with Gentle Monster’s intelligent eyewear tend to go the same way. You put them on, they feel like any Gentle Monster frames, and then you ask Gemini your first question.
 That’s the moment it clicks: live translation, answers about what you’re looking at and hands-free help, all from eyewear that looks this good.
@@ -295,6 +297,8 @@ Marlon testing Gemini in Gentle Monster's intelligent eyewear
 
 **YouTube description**
 ```
+Marlon testing out some of the features on the new Gentle Monster Intelligent Eyewear. Find them at gentlemonster.com.
+
 Six Streams, One Question
 The Coreboys streamed from Gentle Monster’s new LA store on six channels at once, each testing the brand’s intelligent eyewear their own way.
 Some went straight for live translation. Some asked Gemini about everything in the room. All of them ended up in the same place: impressed by what a pair of Gentle Monster frames can do now.
@@ -318,6 +322,8 @@ Marlon vs the language barrier with Gentle Monster eyewear
 
 **YouTube description**
 ```
+Marlon got his hands on the new Gentle Monster Intelligent Eyewear. Shop now at gentlemonster.com.
+
 Learning a Language? Watch This
 Live translation on Gentle Monster’s intelligent eyewear doesn’t just help you get by. It lets you follow a real conversation in another language as it happens.
 Powered by Gemini, the eyewear translates in real time, so you can listen, respond and keep up. It’s Gentle Monster design with a skill most of us wish we had.
