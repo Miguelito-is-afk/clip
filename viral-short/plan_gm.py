@@ -43,6 +43,27 @@ CLIPS = {
     track={6: 540, 11: 960, 24: 840, 25: 960, 27.5: 880, 28.5: 700},
     fix={}, punch=[('hook', 'insane'), ('main', 'control'), ('main_b', 'pink'), ('main_c', 'know')],
     green=('main_b', 'pink'), blow=('hook', 'Wait'), wow=('main_b', 'pink')),
+  # batch 2 (user: "same prompt, 3 more")
+  'gmron2': dict(src='StableRonaldo/StableRonaldo_02-43-16_1358_gemini', name='Ronaldo',
+    top="Ronaldo asked Gemini through Gentle Monster eyewear",
+    scenes=[('hook', 54.45, 55.65), ('main', 33.5, 38.15), ('main_b', 47.1, 54.45)],
+    track={33: 760, 36: 1000, 37: 880, 46.5: 1380, 47.6: 940, 52.5: 1050},
+    fix={36.35: 'Stable', 36.61: 'Ronaldo?', 36.79: '', 36.87: '', 48.43: 'It', 48.65: '', 48.85: '', 49.23: '', 52.69: '', 52.89: ''},
+    punch=[('hook', 'best'), ('main', 'Gemini'), ('main', 'Ronaldo'), ('main_b', 'entertainer'), ('main_b', 'energy')],
+    green=('hook', 'best'), blow=('hook', 'also'), wow=('main_b', 'online')),
+  'gmswede': dict(src='StableRonaldo/StableRonaldo_02-51-14_1406_translation', name='Ronaldo',
+    top="Gentle Monster's intelligent eyewear translated that instantly",
+    scenes=[('hook', 18.95, 24.0), ('main', 4.45, 8.1), ('main_b', 9.2, 10.8), ('main_c', 13.2, 18.95)],
+    track={4: 870, 5: 990, 6: 700, 9.5: 850, 11: 1030, 14: 935, 15.5: 1030, 19.5: 1060, 20.5: 850, 22: 1050, 23.5: 1130},
+    fix={**{t: '' for t in (9.96, 10.08, 10.16, 10.3, 10.46, 13.34, 13.52, 13.86, 14.5, 14.68, 15.0, 15.94, 16.26, 16.46, 16.74, 16.94, 17.24, 17.4, 17.58, 18.0, 18.2, 18.28, 18.54, 18.62)}, 23.0: 'Malmö,'},
+    punch=[('hook', 'Marlon'), ('hook', 'LA'), ('hook', 'Sweden'), ('main', 'longer'), ('main', 'Sweden')],
+    green=('hook', 'Sweden'), blow=('hook', 'Hey'), wow=('hook', 'Marlon')),
+  'gmjason': dict(src='JasonTheWeen/JasonTheWeen_01-45-52_1439_translation', name='Jason',
+    top="Gentle Monster's intelligent eyewear is next level",
+    scenes=[('hook', 41.95, 44.4), ('main', 2.0, 6.85), ('main_b', 35.8, 41.95)],
+    track={2: 1160, 2.9: 600, 3.9: 915, 4.9: 1300, 36: 1250, 39: 1000, 40: 1230, 42: 1100, 43: 800},
+    fix={}, punch=[('hook', 'insane'), ('hook', 'pair'), ('main', 'works'), ('main', 'works', 1), ('main_b', 'tech')],
+    green=('hook', 'pair'), blow=('hook', 'Yeah'), wow=('main_b', 'good')),
 }
 
 def words_in(tx, a, b, fix):
