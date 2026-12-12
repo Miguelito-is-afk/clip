@@ -764,5 +764,313 @@
     "off": 3
    }
   ]
+ },
+ "dzmarlon": {
+  "top": "Gentle Monster's intelligent eyewear knew exactly what he was looking at",
+  "hl": {},
+  "cta": "",
+  "music": [
+   "goodbye",
+   35
+  ],
+  "musicVol": 0.32,
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "src": "gm_dzmarlon.mp4",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "noSkull": true,
+  "topSize": 50,
+  "tints": [
+   [
+    [
+     "main_b",
+     "corrected"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "attitude"
+   ],
+   [
+    "hook",
+    "going"
+   ],
+   [
+    "main",
+    "Korean"
+   ],
+   [
+    "main_b",
+    "Japanese"
+   ],
+   [
+    "main_b",
+    "corrected"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "She"
+   ]
+  ],
+  "blackFlash": [],
+  "streaks": [
+   [
+    "main_b"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "main_b",
+     "Japanese"
+    ],
+    "kind": "sfx",
+    "file": "r_wow.mp3",
+    "v": 0.3,
+    "off": 3
+   },
+   {
+    "at": [
+     "hook",
+     "attitude"
+    ],
+    "kind": "png",
+    "file": "e_laugh.png",
+    "dur": 26,
+    "x": 830,
+    "y": 640,
+    "size": 160,
+    "sfx": "r_huh.mp3",
+    "sv": 0.3
+   }
+  ],
+  "style": "deadzzz",
+  "capChunk": 3,
+  "capSize": 60,
+  "topStroke": 6,
+  "capHl": {
+   "gemini": "#2E9BFF",
+   "attitude": "#FF1A1A",
+   "korean": "#FFB020",
+   "japanese": "#3BE83B",
+   "corrected": "#E81CE8",
+   "right": "#3BE83B"
+  }
+ },
+ "dzsilky": {
+  "top": "Gentle Monster's intelligent eyewear can tell you what you're looking at",
+  "hl": {},
+  "cta": "",
+  "music": [
+   "goodbye",
+   35
+  ],
+  "musicVol": 0.32,
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "src": "gm_dzsilky.mp4",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "noSkull": true,
+  "topSize": 50,
+  "tints": [
+   [
+    [
+     "main_c",
+     "Chinese"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "smart"
+   ],
+   [
+    "hook",
+    "insane"
+   ],
+   [
+    "main_c",
+    "Bengali"
+   ],
+   [
+    "main_c",
+    "Chinese"
+   ],
+   [
+    "main_c",
+    "goodness"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "This"
+   ]
+  ],
+  "blackFlash": [],
+  "streaks": [
+   [
+    "main_b"
+   ],
+   [
+    "main_c"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "main_c",
+     "goodness"
+    ],
+    "kind": "sfx",
+    "file": "r_wow.mp3",
+    "v": 0.3,
+    "off": 3
+   },
+   {
+    "at": [
+     "main_c",
+     "goodness"
+    ],
+    "kind": "png",
+    "file": "e_think.png",
+    "dur": 26,
+    "x": 830,
+    "y": 640,
+    "size": 160
+   }
+  ],
+  "style": "deadzzz",
+  "capChunk": 3,
+  "capSize": 60,
+  "topStroke": 6,
+  "capHl": {
+   "smart": "#2E9BFF",
+   "insane": "#FF1A1A",
+   "bengali": "#FFB020",
+   "chinese": "#3BE83B",
+   "goodness": "#E81CE8",
+   "language": "#2E9BFF"
+  }
+ },
+ "dzadapt": {
+  "top": "POV: you can ask Gentle Monster eyewear anything",
+  "hl": {},
+  "cta": "",
+  "music": [
+   "goodbye",
+   35
+  ],
+  "musicVol": 0.32,
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "src": "gm_dzadapt.mp4",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "noSkull": true,
+  "topSize": 50,
+  "tints": [
+   [
+    [
+     "main_b",
+     "Bermuda"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "dangerous"
+   ],
+   [
+    "main",
+    "alien"
+   ],
+   [
+    "main_b",
+    "Bermuda"
+   ],
+   [
+    "main_c",
+    "witchcraft"
+   ],
+   [
+    "main_c",
+    "UFO"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "Is"
+   ]
+  ],
+  "blackFlash": [],
+  "streaks": [
+   [
+    "main_b"
+   ],
+   [
+    "main_c"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "main_c",
+     "UFO"
+    ],
+    "kind": "sfx",
+    "file": "r_wow.mp3",
+    "v": 0.3,
+    "off": 3
+   },
+   {
+    "at": [
+     "main_c",
+     "UFO"
+    ],
+    "kind": "png",
+    "file": "e_skull.png",
+    "dur": 26,
+    "x": 830,
+    "y": 640,
+    "size": 160,
+    "sfx": "r_suspense.mp3",
+    "sv": 0.3
+   }
+  ],
+  "style": "deadzzz",
+  "capChunk": 3,
+  "capSize": 60,
+  "topStroke": 6,
+  "capHl": {
+   "gemini": "#2E9BFF",
+   "bermuda": "#3BE83B",
+   "triangle": "#3BE83B",
+   "dangerous": "#FF1A1A",
+   "alien": "#E81CE8",
+   "witchcraft": "#E81CE8",
+   "ufo": "#FFB020"
+  }
  }
 }

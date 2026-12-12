@@ -64,6 +64,34 @@ CLIPS = {
     track={2: 1160, 2.9: 600, 3.9: 915, 4.9: 1300, 36: 1250, 39: 1000, 40: 1230, 42: 1100, 43: 800},
     fix={}, punch=[('hook', 'insane'), ('hook', 'pair'), ('main', 'works'), ('main', 'works', 1), ('main_b', 'tech')],
     green=('hook', 'pair'), blow=('hook', 'Yeah'), wow=('main_b', 'good')),
+  # batch 3 (user: "new clips, use the presets_used for the vids") -> Deadzzz style
+  'dzmarlon': dict(style='deadzzz', src='Marlon/Marlon_00-33-23_1419_gemini', name='Marlon',
+    top="Gentle Monster's intelligent eyewear knew exactly what he was looking at",
+    scenes=[('hook', 26.2, 29.8), ('main', 5.6, 9.25), ('main_b', 16.9, 22.6)],
+    track={5: 700, 6: 900, 7: 990, 16: 900, 17.5: 1000, 19: 1100, 26: 960, 27: 540, 28: 600},
+    fix={16.19: '', 17.21: '', 19.07: ''},
+    capHl={'gemini': '#2E9BFF', 'attitude': '#FF1A1A', 'korean': '#FFB020', 'japanese': '#3BE83B', 'corrected': '#E81CE8', 'right': '#3BE83B'},
+    punch=[('hook', 'attitude'), ('hook', 'going'), ('main', 'Korean'), ('main_b', 'Japanese'), ('main_b', 'corrected')],
+    green=('main_b', 'corrected'), blow=('hook', 'She'), wow=('main_b', 'Japanese'),
+    extras=[dict(at=['hook', 'attitude'], kind='png', file='e_laugh.png', dur=26, x=830, y=640, size=160, sfx='r_huh.mp3', sv=0.3)]),
+  'dzsilky': dict(style='deadzzz', src='Silky/Silky_00-59-55_1433_translation_edited', name='Silky',
+    top="Gentle Monster's intelligent eyewear can tell you what you're looking at",
+    scenes=[('hook', 43.0, 45.25), ('main', 13.0, 14.9), ('main_b', 29.1, 30.25), ('main_c', 36.3, 42.15)],
+    track={13: 1150, 14: 1050, 29: 700, 36: 540, 40: 960, 43: 1000, 44: 1250, 45: 1380},
+    fix={},
+    capHl={'smart': '#2E9BFF', 'insane': '#FF1A1A', 'bengali': '#FFB020', 'chinese': '#3BE83B', 'goodness': '#E81CE8', 'language': '#2E9BFF'},
+    punch=[('hook', 'smart'), ('hook', 'insane'), ('main_c', 'Bengali'), ('main_c', 'Chinese'), ('main_c', 'goodness')],
+    green=('main_c', 'Chinese'), blow=('hook', 'This'), wow=('main_c', 'goodness'),
+    extras=[dict(at=['main_c', 'goodness'], kind='png', file='e_think.png', dur=26, x=830, y=640, size=160)]),
+  'dzadapt': dict(style='deadzzz', src='Adapt/Adapt_00-29-04_1415_gemini', name='Adapt',
+    top="POV: you can ask Gentle Monster eyewear anything",
+    scenes=[('hook', 20.45, 22.45), ('main', 5.25, 7.4), ('main_b', 17.15, 19.0), ('main_c', 23.9, 28.1)],
+    track={5: 1210, 6: 900, 17: 960, 20.4: 700, 21.5: 750, 23.8: 960, 27.8: 700},
+    fix={},
+    capHl={'gemini': '#2E9BFF', 'bermuda': '#3BE83B', 'triangle': '#3BE83B', 'dangerous': '#FF1A1A', 'alien': '#E81CE8', 'witchcraft': '#E81CE8', 'ufo': '#FFB020'},
+    punch=[('hook', 'dangerous'), ('main', 'alien'), ('main_b', 'Bermuda'), ('main_c', 'witchcraft'), ('main_c', 'UFO')],
+    green=('main_b', 'Bermuda'), blow=('hook', 'Is'), wow=('main_c', 'UFO'),
+    extras=[dict(at=['main_c', 'UFO'], kind='png', file='e_skull.png', dur=26, x=830, y=640, size=160, sfx='r_suspense.mp3', sv=0.3)]),
 }
 
 def words_in(tx, a, b, fix):
@@ -120,7 +148,10 @@ def main():
     for k in ids:
         c = CLIPS[k]; path = f"{FOOT}/{c['src']}.mp4"; tx = json.load(open(f"{FOOT}/tx/{os.path.basename(c['src'])}.json"))
         out = f'{ROOT}/public/gm_{k}.mp4'
-        if '--no-grade' not in sys.argv or not os.path.exists(out):
+        dz = c.get('style') == 'deadzzz'
+        if dz and ('--no-grade' not in sys.argv or not os.path.exists(out)):
+            subprocess.run([f'{ROOT}/../tools/grade_se.sh', path, out, '14'], check=True)   # SE Speed Edits CC (deadzzz presets)
+        elif '--no-grade' not in sys.argv or not os.path.exists(out):
             subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', path, '-filter_complex', G67, '-map', '[v]', '-map', '0:a', '-r', '30',
                             '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '14', '-c:a', 'aac', '-b:a', '192k', out], check=True)
         scenes = []
@@ -133,6 +164,11 @@ def main():
                      tints=[[list(c['green']), 'G']], rizz=[], punch=[list(p) for p in c['punch']], blowouts=[list(c['blow'])], blackFlash=[],
                      streaks=[[s] for s in later[1:]],
                      extras=[dict(at=list(c['wow']), kind='sfx', file='r_wow.mp3', v=0.3, off=3)])
+        if dz:   # Deadzzz look (presets_used packs): Lemon Milk caps + neon glow, 3-word captions with coloured key words.
+            # Top line stays white (brief: big white text, black outline) -> topStroke instead of coloured hook words.
+            VP[k].update(style='deadzzz', capChunk=3, capSize=60, topSize=50, topStroke=6, capHl=c.get('capHl', {}), hl={})
+            VP[k].pop('topY')
+            VP[k]['extras'] += c.get('extras', [])
         print(k, sum(s['durationInFrames'] for s in scenes) / FPS, 's', [(s['id'], len(s['words']), s['crops']) for s in scenes])
     json.dump(VP, open(f'{ROOT}/src/vp.cfg.json', 'w'), indent=1); json.dump(GEN, open(f'{ROOT}/src/edits.gen.json', 'w'))
 
