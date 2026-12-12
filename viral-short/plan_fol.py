@@ -37,7 +37,7 @@ gen = {
                scene('folboring', 'main', 937.65, 948.25, [(937.65, G), (941.20, G), (945.70, F), (947.40, G)]),
                scene('folboring', 'main_b', 949.80, 956.25, [(949.80, G), (953.40, F), (954.50, G)])],
 }
-base = {'style': 'deadzzz', 'noSkull': True, 'capChunk': 3, 'capSize': 60, 'topSize': 50, 'cta': '', 'musicVol': 0.22,
+base = {'style': 'deadzzz', 'noSkull': True, 'capChunk': 3, 'capSize': 60, 'topSize': 50, 'cta': '', 'musicVol': 0.32,
         'intro': True, 'hardcut': True, 'cutSfx': 'flash.mp3', 'ctaAt': None, 'track': '', 'calls': [], 'rizz': []}
 cfg = {
  'folgun': {**base, 'src': 'fol_gun.mp4', 'music': ['m_aura', 23],
