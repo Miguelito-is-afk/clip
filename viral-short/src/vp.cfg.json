@@ -123,5 +123,361 @@
     "text": "Rate the shirtless Post skin 1-10 \ud83e\udd14"
    }
   ]
+ },
+ "jxcowboy": {
+  "cta": "",
+  "music": [
+   "goodbye",
+   45
+  ],
+  "musicVol": 0.4,
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "rizz": [],
+  "top": "Jynxzi found out Post Malone's Fortnite skin is a Cowboys fan",
+  "hl": {
+   "Cowboys": "#FF2A2A"
+  },
+  "src": "jx_cust.mp4",
+  "tints": [
+   [
+    [
+     "hook_a",
+     "Cowboys"
+    ],
+    "#FF3030"
+   ]
+  ],
+  "punch": [
+   [
+    "hook_a",
+    "Cowboys"
+   ],
+   [
+    "hook_a",
+    "sorry",
+    1
+   ],
+   [
+    "hook_b",
+    "Bucs"
+   ],
+   [
+    "hook_c",
+    "customizable"
+   ],
+   [
+    "st_a",
+    "what"
+   ],
+   [
+    "st_b",
+    "lot",
+    1
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook_a",
+    "Cowboys"
+   ]
+  ],
+  "blackFlash": [],
+  "streaks": [
+   [
+    "st_b"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook_a",
+     "Cowboys"
+    ],
+    "kind": "sfx",
+    "file": "r_fah.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "hook_c",
+     "customizable"
+    ],
+    "kind": "sfx",
+    "file": "r_wow.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "hook_a",
+     "sorry",
+     1
+    ],
+    "kind": "png",
+    "file": "e_sob.png",
+    "dur": 30,
+    "x": 820,
+    "y": 700,
+    "size": 170
+   }
+  ],
+  "ask": [
+   {
+    "at": [
+     "st_b",
+     "There"
+    ],
+    "text": "Cowboys or Bucs? \ud83c\udfc8"
+   }
+  ]
+ },
+ "jxsiege": {
+  "cta": "",
+  "music": [
+   "goodbye",
+   45
+  ],
+  "musicVol": 0.4,
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "rizz": [],
+  "top": "13 year old flexed his Siege rank on Jynxzi in First Person Fortnite",
+  "hl": {
+   "Siege": "#FF2A2A"
+  },
+  "src": "jx_fps.mp4",
+  "tints": [
+   [
+    [
+     "hook_a",
+     "1.9"
+    ],
+    "#FF3030"
+   ]
+  ],
+  "punch": [
+   [
+    "hook_a",
+    "1.9"
+   ],
+   [
+    "hook_a",
+    "play"
+   ],
+   [
+    "hook_b",
+    "like"
+   ],
+   [
+    "hook_c",
+    "KD"
+   ],
+   [
+    "hook_c",
+    "Siege"
+   ],
+   [
+    "st_a",
+    "Rainbow"
+   ],
+   [
+    "st_b",
+    "really"
+   ],
+   [
+    "st_d",
+    "raised"
+   ],
+   [
+    "st_e",
+    "raised"
+   ],
+   [
+    "st_g",
+    "Who"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook_a",
+    "1.9"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "st_c"
+   ]
+  ],
+  "streaks": [
+   [
+    "st_e"
+   ],
+   [
+    "st_g"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook_a",
+     "1.9"
+    ],
+    "kind": "sfx",
+    "file": "r_shock.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "st_d",
+     "raised"
+    ],
+    "kind": "sfx",
+    "file": "r_huh.mp3",
+    "v": 0.35
+   },
+   {
+    "at": [
+     "hook_c",
+     "Siege"
+    ],
+    "kind": "png",
+    "file": "e_skull.png",
+    "dur": 30,
+    "x": 820,
+    "y": 700,
+    "size": 170
+   }
+  ],
+  "ask": [
+   {
+    "at": [
+     "st_b",
+     "really"
+    ],
+    "text": "Did the kid really raise Stompn? \ud83e\udd14"
+   }
+  ]
+ },
+ "jxswag": {
+  "cta": "",
+  "music": [
+   "goodbye",
+   45
+  ],
+  "musicVol": 0.4,
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "rizz": [],
+  "top": "Jynxzi built the cleanest Post Malone fit in Fortnite",
+  "hl": {
+   "cleanest": "#58EE28"
+  },
+  "src": "jx_swag.mp4",
+  "tints": [
+   [
+    [
+     "hook_a",
+     "swagged"
+    ],
+    "#58EE28"
+   ]
+  ],
+  "punch": [
+   [
+    "hook_a",
+    "swagged"
+   ],
+   [
+    "hook_b",
+    "swagged"
+   ],
+   [
+    "st_b",
+    "shirtless"
+   ],
+   [
+    "st_c",
+    "shirtless"
+   ],
+   [
+    "st_f",
+    "best"
+   ],
+   [
+    "st_g",
+    "swaggy"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook_a",
+    "swagged"
+   ]
+  ],
+  "blackFlash": [],
+  "streaks": [
+   [
+    "st_c"
+   ],
+   [
+    "st_e"
+   ],
+   [
+    "st_f"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook_a",
+     "swagged"
+    ],
+    "kind": "sfx",
+    "file": "r_rizz.mp3",
+    "v": 0.35
+   },
+   {
+    "at": [
+     "st_f",
+     "best"
+    ],
+    "kind": "sfx",
+    "file": "r_correct.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "hook_b",
+     "swagged"
+    ],
+    "kind": "png",
+    "file": "e_heart.png",
+    "dur": 30,
+    "x": 820,
+    "y": 700,
+    "size": 170
+   }
+  ],
+  "ask": [
+   {
+    "at": [
+     "st_c",
+     "shirtless"
+    ],
+    "text": "Shirtless or denim? \ud83e\udd14"
+   }
+  ]
  }
 }
