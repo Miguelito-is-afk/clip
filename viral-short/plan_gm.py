@@ -26,7 +26,7 @@ CLIPS = {
     fix={}, punch=[('hook', 'insane'), ('hook_b', 'conversation'), ('hook_b', 'crazy'), ('main', 'insane'), ('main_b', 'Clip', 1)],
     green=('hook_b', 'conversation'), blow=('hook', 'That'), wow=('main', 'Yo')),
   'gmlacy': dict(src='Lacy/Lacy_02-40-45_1420_translation', name='Lacy',
-    top="Gentle Monster's intelligent eyewear just translated a whole conversation",
+    top="Gentle Monster's intelligent eyewear just translated a whole conversation", topY=112,
     track={0: 1400, 2: 880, 4.2: 1500, 6: 540, 8: 600, 9: 700, 10: 1000, 12: 880},
     scenes=[('hook', 12.25, 15.6), ('main', 0.2, 1.35), ('main_b', 2.95, 11.85)],
     fix={}, punch=[('hook', 'conversation'), ('main', 'nuts'), ('main_b', 'English'), ('main_b', 'revolutionary')],
@@ -108,7 +108,7 @@ def main():
         GEN[k] = scenes
         later = [s for s, _, _ in c['scenes'] if not s.startswith('hook')]
         VP[k] = dict(top=c['top'], hl={}, cta='', music=['goodbye', 35], musicVol=0.32, intro=True, hardcut=True, cutSfx='flash.mp3', src=f'gm_{k}.mp4',
-                     ctaAt=None, track='', calls=[], noSkull=True, topY=max(40, 405 - 72 * -(-len(c['top']) // 26)), topSize=64,
+                     ctaAt=None, track='', calls=[], noSkull=True, topY=c.get('topY', max(40, 405 - 72 * -(-len(c['top']) // 26))), topSize=64,
                      tints=[[list(c['green']), 'G']], rizz=[], punch=[list(p) for p in c['punch']], blowouts=[list(c['blow'])], blackFlash=[],
                      streaks=[[s] for s in later[1:]],
                      extras=[dict(at=list(c['wow']), kind='sfx', file='r_wow.mp3', v=0.3, off=3)])
