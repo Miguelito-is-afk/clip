@@ -1,19 +1,20 @@
 {
- "tlleft": {
-  "top": "Why Trevor Lawrence throws better rolling LEFT",
+ "tlntrip": {
+  "top": "Grant teaches Trevor how to rip National Treasures",
   "hl": {
-   "LEFT": "#3BE83B"
+   "National": "#FFD400",
+   "Treasures": "#FFD400"
   },
   "cta": "",
   "music": [
    "goodbye",
-   25
+   15
   ],
   "musicVol": 0.4,
   "intro": true,
   "hardcut": true,
   "cutSfx": "flash.mp3",
-  "src": "tl_travel.mp4",
+  "src": "tl_nt.mp4",
   "ctaAt": null,
   "track": "",
   "calls": [],
@@ -21,127 +22,131 @@
    [
     [
      "hook",
-     "best"
+     "electric"
     ],
     "G"
    ],
    [
     [
-     "main_c",
-     "hated"
+     "main_d",
+     "National"
     ],
-    "R"
+    "G"
    ]
   ],
   "rizz": [],
   "punch": [
    [
     "hook",
-    "better"
+    "hit"
    ],
    [
     "hook",
-    "left"
+    "Trevor"
    ],
    [
     "hook",
-    "right"
-   ],
-   [
-    "hook",
-    "best"
-   ],
-   [
-    "hook",
-    "life"
+    "electric"
    ],
    [
     "main",
-    "God"
+    "napkin"
    ],
    [
     "main",
-    "drills"
+    "nicer"
    ],
    [
     "main",
-    "rollouts"
+    "swoosh"
    ],
    [
     "main_b",
-    "kid"
+    "show"
+   ],
+   [
+    "main_b",
+    "risk"
+   ],
+   [
+    "main_b",
+    "hands"
    ],
    [
     "main_c",
-    "only"
-   ],
-   [
-    "main_c",
-    "right"
-   ],
-   [
-    "main_c",
-    "hated"
+    "sweat"
    ],
    [
     "main_d",
-    "left"
+    "boxes"
    ],
    [
     "main_d",
-    "only"
+    "nice"
    ],
    [
-    "main_e",
-    "left"
+    "main_d",
+    "National"
    ]
   ],
   "blowouts": [
    [
     "hook",
-    "best"
+    "electric"
    ]
   ],
   "blackFlash": [
    [
-    "main_c"
+    "main_b"
    ]
   ],
   "streaks": [
    [
-    "main_d"
+    "main_c"
    ],
    [
-    "main_e"
+    "main_d"
    ]
   ],
   "extras": [
    {
     "at": [
      "hook",
-     "best"
+     "electric"
     ],
-    "kind": "sfx",
-    "file": "r_wow.mp3",
-    "v": 0.35
+    "kind": "ov",
+    "file": "r_gflash.mp4",
+    "dur": 30,
+    "op": 0.9
    },
    {
     "at": [
      "hook",
-     "life"
+     "electric"
     ],
-    "off": 4,
-    "kind": "png",
-    "file": "e_laugh.png",
-    "dur": 34,
-    "x": 820,
-    "y": 700,
-    "size": 200
+    "off": 2,
+    "kind": "sfx",
+    "file": "r_shock.mp3",
+    "v": 0.35
    },
    {
     "at": [
      "main",
-     "God"
+     "napkin"
+    ],
+    "kind": "png",
+    "file": "e_laugh.png",
+    "dur": 30,
+    "x": 820,
+    "y": 700,
+    "size": 180,
+    "sfx": "r_huh.mp3",
+    "sv": 0.3
+   },
+   {
+    "at": [
+     "main_b",
+     "risk"
     ],
     "kind": "sfx",
     "file": "r_suspense.mp3",
@@ -149,17 +154,8 @@
    },
    {
     "at": [
-     "main_c",
-     "hated"
-    ],
-    "kind": "sfx",
-    "file": "r_huh.mp3",
-    "v": 0.35
-   },
-   {
-    "at": [
      "main_d",
-     "left"
+     "National"
     ],
     "kind": "sfx",
     "file": "r_ding.mp3",
@@ -170,9 +166,9 @@
    {
     "at": [
      "main_d",
-     "So"
+     "nice"
     ],
-    "text": "Can YOU throw rolling left? \ud83c\udfc8"
+    "text": "Would YOU rip NT? \ud83d\udc8e"
    }
   ]
  }
