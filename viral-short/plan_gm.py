@@ -73,7 +73,7 @@ CLIPS = {
     capHl={'gemini': '#2E9BFF', 'attitude': '#FF1A1A', 'korean': '#FFB020', 'japanese': '#3BE83B', 'corrected': '#E81CE8', 'right': '#3BE83B'},
     punch=[('hook', 'attitude'), ('hook', 'going'), ('main', 'Korean'), ('main_b', 'Japanese'), ('main_b', 'corrected')],
     green=('main_b', 'corrected'), blow=('hook', 'She'), wow=('main_b', 'Japanese'),
-    extras=[dict(at=['hook', 'attitude'], kind='png', file='e_laugh.png', dur=26, x=830, y=640, size=160, sfx='r_huh.mp3', sv=0.3)]),
+    extras=[dict(at=['hook', 'attitude'], kind='png', file='e_laugh.png', dur=26, x=880, y=1330, size=160, sfx='r_huh.mp3', sv=0.3)]),
   'dzsilky': dict(style='deadzzz', src='Silky/Silky_00-59-55_1433_translation_edited', name='Silky',
     top="Gentle Monster's intelligent eyewear can tell you what you're looking at",
     scenes=[('hook', 43.0, 45.25), ('main', 13.0, 14.9), ('main_b', 29.1, 30.25), ('main_c', 36.3, 42.15)],
