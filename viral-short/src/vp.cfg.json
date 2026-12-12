@@ -532,5 +532,237 @@
     "off": 3
    }
   ]
+ },
+ "gmron2": {
+  "top": "Ronaldo asked Gemini through Gentle Monster eyewear",
+  "hl": {},
+  "cta": "",
+  "music": [
+   "goodbye",
+   35
+  ],
+  "musicVol": 0.32,
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "src": "gm_gmron2.mp4",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "noSkull": true,
+  "topY": 180,
+  "topSize": 64,
+  "tints": [
+   [
+    [
+     "hook",
+     "best"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "best"
+   ],
+   [
+    "main",
+    "Gemini"
+   ],
+   [
+    "main",
+    "Ronaldo"
+   ],
+   [
+    "main_b",
+    "entertainer"
+   ],
+   [
+    "main_b",
+    "energy"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "also"
+   ]
+  ],
+  "blackFlash": [],
+  "streaks": [
+   [
+    "main_b"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "main_b",
+     "online"
+    ],
+    "kind": "sfx",
+    "file": "r_wow.mp3",
+    "v": 0.3,
+    "off": 3
+   }
+  ]
+ },
+ "gmswede": {
+  "top": "Gentle Monster's intelligent eyewear translated that instantly",
+  "hl": {},
+  "cta": "",
+  "music": [
+   "goodbye",
+   35
+  ],
+  "musicVol": 0.32,
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "src": "gm_gmswede.mp4",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "noSkull": true,
+  "topY": 180,
+  "topSize": 64,
+  "tints": [
+   [
+    [
+     "hook",
+     "Sweden"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "Marlon"
+   ],
+   [
+    "hook",
+    "LA"
+   ],
+   [
+    "hook",
+    "Sweden"
+   ],
+   [
+    "main",
+    "longer"
+   ],
+   [
+    "main",
+    "Sweden"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "Hey"
+   ]
+  ],
+  "blackFlash": [],
+  "streaks": [
+   [
+    "main_b"
+   ],
+   [
+    "main_c"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "Marlon"
+    ],
+    "kind": "sfx",
+    "file": "r_wow.mp3",
+    "v": 0.3,
+    "off": 3
+   }
+  ]
+ },
+ "gmjason": {
+  "top": "Gentle Monster's intelligent eyewear is next level",
+  "hl": {},
+  "cta": "",
+  "music": [
+   "goodbye",
+   35
+  ],
+  "musicVol": 0.32,
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "src": "gm_gmjason.mp4",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "noSkull": true,
+  "topY": 180,
+  "topSize": 64,
+  "tints": [
+   [
+    [
+     "hook",
+     "pair"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "insane"
+   ],
+   [
+    "hook",
+    "pair"
+   ],
+   [
+    "main",
+    "works"
+   ],
+   [
+    "main",
+    "works",
+    1
+   ],
+   [
+    "main_b",
+    "tech"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "Yeah"
+   ]
+  ],
+  "blackFlash": [],
+  "streaks": [
+   [
+    "main_b"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "main_b",
+     "good"
+    ],
+    "kind": "sfx",
+    "file": "r_wow.mp3",
+    "v": 0.3,
+    "off": 3
+   }
+  ]
  }
 }
