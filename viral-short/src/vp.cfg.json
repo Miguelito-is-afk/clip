@@ -159,5 +159,378 @@
     "text": "Would YOU rip a T-Law pack? \ud83d\udd25"
    }
   ]
+ },
+ "gmron": {
+  "top": "Gentle Monster eyewear, powered by Gemini, answered instantly",
+  "hl": {},
+  "cta": "",
+  "music": [
+   "goodbye",
+   35
+  ],
+  "musicVol": 0.32,
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "src": "gm_gmron.mp4",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "noSkull": true,
+  "topY": 189,
+  "topSize": 64,
+  "tints": [
+   [
+    [
+     "main_b",
+     "sick"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "works"
+   ],
+   [
+    "hook",
+    "works",
+    1
+   ],
+   [
+    "main",
+    "Gemini"
+   ],
+   [
+    "main_b",
+    "74"
+   ],
+   [
+    "main_b",
+    "sick"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "No"
+   ]
+  ],
+  "blackFlash": [],
+  "streaks": [
+   [
+    "main_b"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "main_b",
+     "Sunny"
+    ],
+    "kind": "sfx",
+    "file": "r_wow.mp3",
+    "v": 0.3,
+    "off": 3
+   }
+  ]
+ },
+ "gmadapt": {
+  "top": "two languages, one conversation, zero translators",
+  "hl": {},
+  "cta": "",
+  "music": [
+   "goodbye",
+   35
+  ],
+  "musicVol": 0.32,
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "src": "gm_gmadapt.mp4",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "noSkull": true,
+  "topY": 261,
+  "topSize": 64,
+  "tints": [
+   [
+    [
+     "hook_b",
+     "conversation"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "insane"
+   ],
+   [
+    "hook_b",
+    "conversation"
+   ],
+   [
+    "hook_b",
+    "crazy"
+   ],
+   [
+    "main",
+    "insane"
+   ],
+   [
+    "main_b",
+    "Clip",
+    1
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "That"
+   ]
+  ],
+  "blackFlash": [],
+  "streaks": [
+   [
+    "main_b"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "main",
+     "Yo"
+    ],
+    "kind": "sfx",
+    "file": "r_wow.mp3",
+    "v": 0.3,
+    "off": 3
+   }
+  ]
+ },
+ "gmlacy": {
+  "top": "Gentle Monster's intelligent eyewear just translated a whole conversation",
+  "hl": {},
+  "cta": "",
+  "music": [
+   "goodbye",
+   35
+  ],
+  "musicVol": 0.32,
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "src": "gm_gmlacy.mp4",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "noSkull": true,
+  "topY": 189,
+  "topSize": 64,
+  "tints": [
+   [
+    [
+     "main_b",
+     "revolutionary"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "conversation"
+   ],
+   [
+    "main",
+    "nuts"
+   ],
+   [
+    "main_b",
+    "English"
+   ],
+   [
+    "main_b",
+    "revolutionary"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "He"
+   ]
+  ],
+  "blackFlash": [],
+  "streaks": [
+   [
+    "main_b"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "main_b",
+     "revolutionary"
+    ],
+    "kind": "sfx",
+    "file": "r_wow.mp3",
+    "v": 0.3,
+    "off": 3
+   }
+  ]
+ },
+ "gmmarlon": {
+  "top": "Marlon's face when Gemini answered through Gentle Monster eyewear",
+  "hl": {},
+  "cta": "",
+  "music": [
+   "goodbye",
+   35
+  ],
+  "musicVol": 0.32,
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "src": "gm_gmmarlon.mp4",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "noSkull": true,
+  "topY": 189,
+  "topSize": 64,
+  "tints": [
+   [
+    [
+     "hook",
+     "crazy"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "what"
+   ],
+   [
+    "hook",
+    "surprised"
+   ],
+   [
+    "hook",
+    "crazy"
+   ],
+   [
+    "main",
+    "Swedish"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "Yo"
+   ]
+  ],
+  "blackFlash": [],
+  "streaks": [
+   [
+    "main_b"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "surprised"
+    ],
+    "kind": "sfx",
+    "file": "r_wow.mp3",
+    "v": 0.3,
+    "off": 3
+   }
+  ]
+ },
+ "gmsilky": {
+  "top": "he asked Gemini about the painting and lost it",
+  "hl": {},
+  "cta": "",
+  "music": [
+   "goodbye",
+   35
+  ],
+  "musicVol": 0.32,
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "src": "gm_gmsilky.mp4",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "noSkull": true,
+  "topY": 261,
+  "topSize": 64,
+  "tints": [
+   [
+    [
+     "main_b",
+     "pink"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "insane"
+   ],
+   [
+    "main",
+    "control"
+   ],
+   [
+    "main_b",
+    "pink"
+   ],
+   [
+    "main_c",
+    "know"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "Wait"
+   ]
+  ],
+  "blackFlash": [],
+  "streaks": [
+   [
+    "main_b"
+   ],
+   [
+    "main_c"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "main_b",
+     "pink"
+    ],
+    "kind": "sfx",
+    "file": "r_wow.mp3",
+    "v": 0.3,
+    "off": 3
+   }
+  ]
  }
 }
