@@ -864,7 +864,8 @@
    "japanese": "#3BE83B",
    "corrected": "#E81CE8",
    "right": "#3BE83B"
-  }
+  },
+  "raw": true
  },
  "dzsilky": {
   "top": "Gentle Monster's intelligent eyewear can tell you what you're looking at",
@@ -966,7 +967,8 @@
    "chinese": "#3BE83B",
    "goodness": "#E81CE8",
    "language": "#2E9BFF"
-  }
+  },
+  "raw": true
  },
  "dzadapt": {
   "top": "POV: you can ask Gentle Monster eyewear anything",
@@ -1071,6 +1073,7 @@
    "alien": "#E81CE8",
    "witchcraft": "#E81CE8",
    "ufo": "#FFB020"
-  }
+  },
+  "raw": true
  }
 }
