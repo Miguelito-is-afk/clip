@@ -1,19 +1,20 @@
 {
- "tlqb": {
-  "top": "How often Trevor knows who's open pre-snap",
+ "tlplaybook2": {
+  "top": "How many NEW plays Trevor learns every week",
   "hl": {
-   "pre-snap": "#3BE83B"
+   "NEW": "#3BE83B",
+   "plays": "#3BE83B"
   },
   "cta": "",
   "music": [
    "goodbye",
-   45
+   0
   ],
   "musicVol": 0.4,
   "intro": true,
   "hardcut": true,
   "cutSfx": "flash.mp3",
-  "src": "tl_qbmind.mp4",
+  "src": "tl_playbook2.mp4",
   "ctaAt": null,
   "track": "",
   "calls": [],
@@ -21,14 +22,14 @@
    [
     [
      "hook",
-     "55%"
+     "eight"
     ],
     "G"
    ],
    [
     [
-     "main_c",
-     "50"
+     "main_b",
+     "inventory"
     ],
     "G"
    ]
@@ -37,54 +38,57 @@
   "punch": [
    [
     "hook",
-    "55%"
+    "couple"
    ],
    [
     "hook",
-    "here"
+    "new"
    ],
    [
     "hook",
-    "there"
+    "eight"
+   ],
+   [
+    "hook",
+    "10"
    ],
    [
     "main",
-    "percentage"
+    "playbook"
    ],
    [
     "main",
-    "pre-snaps"
-   ],
-   [
-    "main",
-    "open"
-   ],
-   [
-    "main",
-    "tough"
-   ],
-   [
-    "main",
-    "think",
-    1
+    "week"
    ],
    [
     "main_b",
-    "probably"
+    "whole"
    ],
    [
-    "main_c",
-    "50"
+    "main_b",
+    "inventory"
    ],
    [
-    "main_c",
-    "60"
+    "main_b",
+    "week"
+   ],
+   [
+    "main_b",
+    "formation"
+   ],
+   [
+    "main_b",
+    "motion"
+   ],
+   [
+    "main_b",
+    "progression"
    ]
   ],
   "blowouts": [
    [
     "hook",
-    "55%"
+    "10"
    ]
   ],
   "blackFlash": [
@@ -94,33 +98,37 @@
   ],
   "streaks": [
    [
-    "main",
-    "It"
+    "main_b",
+    "And"
    ]
   ],
   "extras": [
    {
     "at": [
      "hook",
-     "55%"
+     "10"
     ],
     "kind": "sfx",
-    "file": "r_correct.mp3",
-    "v": 0.4
-   },
-   {
-    "at": [
-     "hook",
-     "there"
-    ],
-    "kind": "sfx",
-    "file": "r_swoosh.mp3",
+    "file": "r_shock.mp3",
     "v": 0.35
    },
    {
     "at": [
+     "hook",
+     "week"
+    ],
+    "off": 4,
+    "kind": "png",
+    "file": "e_think.png",
+    "dur": 28,
+    "x": 820,
+    "y": 700,
+    "size": 180
+   },
+   {
+    "at": [
      "main",
-     "open"
+     "week"
     ],
     "kind": "sfx",
     "file": "r_suspense.mp3",
@@ -129,23 +137,20 @@
    {
     "at": [
      "main_b",
-     "I"
+     "progression"
     ],
-    "kind": "png",
-    "file": "e_think.png",
-    "dur": 30,
-    "x": 820,
-    "y": 700,
-    "size": 170
+    "kind": "sfx",
+    "file": "r_ding.mp3",
+    "v": 0.35
    }
   ],
   "ask": [
    {
     "at": [
-     "main",
-     "but"
+     "main_b",
+     "and"
     ],
-    "text": "Could YOU read it pre-snap? \ud83e\udde0"
+    "text": "Could YOU learn 10 plays a week? \ud83e\udde0"
    }
   ]
  }
