@@ -1,8 +1,8 @@
 {
- "tlqb": {
-  "top": "How often Trevor knows who's open pre-snap",
+ "jxpost": {
+  "top": "Jynxzi wasn't ready for shirtless Post Malone in Fortnite",
   "hl": {
-   "pre-snap": "#3BE83B"
+   "shirtless": "#FF2A2A"
   },
   "cta": "",
   "music": [
@@ -13,126 +13,101 @@
   "intro": true,
   "hardcut": true,
   "cutSfx": "flash.mp3",
-  "src": "tl_qbmind.mp4",
+  "src": "jx_post.mp4",
   "ctaAt": null,
   "track": "",
   "calls": [],
   "tints": [
    [
     [
-     "hook",
-     "55%"
+     "hook_c",
+     "tattoo"
     ],
-    "G"
+    "#FF3030"
    ],
    [
     [
-     "main_c",
-     "50"
+     "st_d"
     ],
-    "G"
+    "#58EE28"
    ]
   ],
   "rizz": [],
   "punch": [
    [
-    "hook",
-    "55%"
+    "hook_a",
+    "Shirtless"
    ],
    [
-    "hook",
-    "here"
+    "hook_b",
+    "nipples"
    ],
    [
-    "hook",
-    "there"
+    "hook_b",
+    "look"
    ],
    [
-    "main",
-    "percentage"
+    "hook_c",
+    "tattoo"
    ],
    [
-    "main",
-    "pre-snaps"
+    "st_c",
+    "where"
    ],
    [
-    "main",
-    "open"
-   ],
-   [
-    "main",
-    "tough"
-   ],
-   [
-    "main",
-    "think",
-    1
-   ],
-   [
-    "main_b",
-    "probably"
-   ],
-   [
-    "main_c",
-    "50"
-   ],
-   [
-    "main_c",
-    "60"
+    "st_e",
+    "god"
    ]
   ],
   "blowouts": [
    [
-    "hook",
-    "55%"
+    "hook_a",
+    "Shirtless"
    ]
   ],
-  "blackFlash": [
-   [
-    "main_b"
-   ]
-  ],
+  "blackFlash": [],
   "streaks": [
    [
-    "main",
-    "It"
+    "st_c"
+   ],
+   [
+    "st_e"
    ]
   ],
   "extras": [
    {
     "at": [
-     "hook",
-     "55%"
+     "hook_b",
+     "nipples"
     ],
     "kind": "sfx",
-    "file": "r_correct.mp3",
+    "file": "r_huh.mp3",
     "v": 0.4
    },
    {
     "at": [
-     "hook",
-     "there"
+     "hook_c",
+     "tattoo"
     ],
     "kind": "sfx",
-    "file": "r_swoosh.mp3",
+    "file": "r_ayo.mp3",
     "v": 0.35
    },
    {
     "at": [
-     "main",
-     "open"
+     "st_d"
     ],
     "kind": "sfx",
-    "file": "r_suspense.mp3",
+    "file": "r_ding.mp3",
     "v": 0.3
    },
    {
     "at": [
-     "main_b",
-     "I"
+     "hook_b",
+     "look"
     ],
     "kind": "png",
-    "file": "e_think.png",
+    "file": "e_laugh.png",
     "dur": 30,
     "x": 820,
     "y": 700,
@@ -142,10 +117,10 @@
   "ask": [
    {
     "at": [
-     "main",
-     "but"
+     "st_c",
+     "where"
     ],
-    "text": "Could YOU read it pre-snap? \ud83e\udde0"
+    "text": "Rate the shirtless Post skin 1-10 \ud83e\udd14"
    }
   ]
  }
