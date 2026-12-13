@@ -330,3 +330,78 @@ Powered by Gemini, the eyewear translates in real time, so you can listen, respo
 
 #GentleMonster #IntelligentEyewear #Gemini #Coreboys #fyp #viral
 ```
+
+## 15. Ronaldo: "am I in the ocean?" (`viral-short/out/dzocean_final.mp4`)
+
+**TikTok caption**
+```
+Ronaldo seeing what he can do with Gentle Monster Intelligent Eyewear. Grab a pair at gentlemonster.com.
+
+#GentleMonster #IntelligentEyewear #Gemini #Coreboys #fyp
+```
+
+**YouTube Shorts title**
+```
+Ronaldo didn't expect Gentle Monster eyewear to know that
+```
+
+**YouTube description**
+```
+Ronaldo seeing what he can do with Gentle Monster Intelligent Eyewear. Grab a pair at gentlemonster.com.
+
+Eyewear That Talks Back
+Gentle Monster and Google made intelligent eyewear powered by Gemini. It translates conversations live and answers questions about what you’re looking at.
+Same Gentle Monster look. A lot more going on behind the lenses.
+
+#GentleMonster #IntelligentEyewear #Gemini #Coreboys #fyp #viral
+```
+
+## 16. Ronaldo/Lacy: "who is Marlon Garcia?" (`viral-short/out/dzwhois_final.mp4`)
+
+**TikTok caption**
+```
+Just the boys having some fun with Gentle Monster Intelligent Eyewear. Get yours at gentlemonster.com.
+
+#GentleMonster #IntelligentEyewear #Gemini #Coreboys #fyp
+```
+
+**YouTube Shorts title**
+```
+he did not expect Gemini to know that
+```
+
+**YouTube description**
+```
+Just the boys having some fun with Gentle Monster Intelligent Eyewear. Get yours at gentlemonster.com.
+
+The Coreboys Try Gentle Monster’s Intelligent Eyewear
+All six Coreboys went live from Gentle Monster’s new store in LA, testing live translation and asking Gemini about everything in the room.
+Six creators, six streams and two questions: can intelligent eyewear actually keep up with them, and does it still look like Gentle Monster? Judging by the reactions, yes on both.
+
+#GentleMonster #IntelligentEyewear #Gemini #Coreboys #fyp #viral
+```
+
+## 17. Lacy: Mozart sheet music (`viral-short/out/dzmozart_final.mp4`)
+
+**TikTok caption**
+```
+Lacy testing out some of the features on the new Gentle Monster Intelligent Eyewear. Find them at gentlemonster.com.
+
+#GentleMonster #IntelligentEyewear #Gemini #Coreboys #fyp
+```
+
+**YouTube Shorts title**
+```
+Lacy asked Gemini a question and Gentle Monster eyewear answered
+```
+
+**YouTube description**
+```
+Lacy testing out some of the features on the new Gentle Monster Intelligent Eyewear. Find them at gentlemonster.com.
+
+The Future of Eyewear Looks Like This
+The next big shift in eyewear isn’t just about how frames look. It’s about what they can do. Gentle Monster’s intelligent eyewear, powered by Gemini, is a glimpse of where that’s headed.
+Live translation, answers about the world around you, and hands-free help, in designs that still look like the Gentle Monster pieces people line up for.
+
+#GentleMonster #IntelligentEyewear #Gemini #Coreboys #fyp #viral
+```

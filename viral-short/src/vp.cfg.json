@@ -1540,5 +1540,459 @@
   },
   "raw": true,
   "popMid": true
+ },
+ "dzocean": {
+  "top": "Ronaldo didn't expect Gentle Monster eyewear to know that",
+  "hl": {},
+  "cta": "",
+  "music": [
+   "goodbye",
+   35
+  ],
+  "musicVol": 0.32,
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "src": "gm_dzocean.mp4",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "noSkull": true,
+  "topSize": 50,
+  "tints": [
+   [
+    [
+     "main_b",
+     "exhibit"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "ocean"
+   ],
+   [
+    "hook",
+    "trick"
+   ],
+   [
+    "main",
+    "ocean"
+   ],
+   [
+    "main",
+    "wall"
+   ],
+   [
+    "main_b",
+    "still"
+   ],
+   [
+    "main_b",
+    "wall"
+   ],
+   [
+    "main_c",
+    "intelligent"
+   ],
+   [
+    "main_c",
+    "Wow"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "what"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "main_b"
+   ]
+  ],
+  "streaks": [
+   [
+    "main_b"
+   ],
+   [
+    "main_c"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "main_c",
+     "intelligent"
+    ],
+    "kind": "sfx",
+    "file": "r_wow.mp3",
+    "v": 0.3,
+    "off": 3
+   },
+   {
+    "at": [
+     "hook",
+     "trick"
+    ],
+    "kind": "png",
+    "file": "e_think.png",
+    "dur": 28,
+    "y": 1250,
+    "size": 260,
+    "sfx": "r_suspense.mp3",
+    "sv": 0.3
+   },
+   {
+    "at": [
+     "main",
+     "wall"
+    ],
+    "kind": "sfx",
+    "file": "r_huh.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "main_b",
+     "wall"
+    ],
+    "kind": "ov",
+    "file": "r_gflash.mp4",
+    "dur": 34,
+    "op": 0.6,
+    "sfx": "r_correct.mp3"
+   },
+   {
+    "at": [
+     "main_c",
+     "Wow"
+    ],
+    "kind": "png",
+    "file": "e_skull.png",
+    "dur": 28,
+    "y": 1250,
+    "size": 260,
+    "sfx": "r_wow.mp3",
+    "sv": 0.3
+   }
+  ],
+  "style": "deadzzz",
+  "capChunk": 3,
+  "capSize": 60,
+  "topStroke": 6,
+  "capHl": {
+   "ocean": "#2E9BFF",
+   "trick": "#FF1A1A",
+   "wall": "#FFB020",
+   "exhibit": "#3BE83B",
+   "still": "#E81CE8",
+   "intelligent": "#3BE83B",
+   "wow": "#FF1A1A"
+  },
+  "raw": true,
+  "popMid": true
+ },
+ "dzwhois": {
+  "top": "he did not expect Gemini to know that",
+  "hl": {},
+  "cta": "",
+  "music": [
+   "goodbye",
+   35
+  ],
+  "musicVol": 0.32,
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "src": "gm_dzwhois.mp4",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "noSkull": true,
+  "topSize": 50,
+  "tints": [
+   [
+    [
+     "main_c",
+     "Swedish"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "Swedish"
+   ],
+   [
+    "hook",
+    "model"
+   ],
+   [
+    "main",
+    "Marlon"
+   ],
+   [
+    "main_b",
+    "god"
+   ],
+   [
+    "main_b",
+    "cut"
+   ],
+   [
+    "main_c",
+    "What"
+   ],
+   [
+    "main_c",
+    "Swedish"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "Oh"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "main_c",
+    "Oh",
+    1
+   ]
+  ],
+  "streaks": [
+   [
+    "main_b"
+   ],
+   [
+    "main_c"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "main_c",
+     "model"
+    ],
+    "kind": "sfx",
+    "file": "r_wow.mp3",
+    "v": 0.3,
+    "off": 3
+   },
+   {
+    "at": [
+     "main",
+     "who"
+    ],
+    "kind": "sfx",
+    "file": "r_suspense.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "main_b",
+     "god"
+    ],
+    "kind": "png",
+    "file": "e_laugh.png",
+    "dur": 28,
+    "y": 1250,
+    "size": 260,
+    "sfx": "r_huh.mp3",
+    "sv": 0.3
+   },
+   {
+    "at": [
+     "main_c",
+     "Swedish"
+    ],
+    "kind": "ov",
+    "file": "r_gflash.mp4",
+    "dur": 34,
+    "op": 0.6,
+    "sfx": "r_correct.mp3"
+   },
+   {
+    "at": [
+     "main_c",
+     "model"
+    ],
+    "kind": "png",
+    "file": "e_skull.png",
+    "dur": 28,
+    "y": 1250,
+    "size": 260,
+    "sfx": "r_fah.mp3",
+    "sv": 0.3
+   }
+  ],
+  "style": "deadzzz",
+  "capChunk": 3,
+  "capSize": 60,
+  "topStroke": 6,
+  "capHl": {
+   "swedish": "#3BE83B",
+   "model": "#E81CE8",
+   "marlon": "#2E9BFF",
+   "garcia": "#2E9BFF",
+   "god": "#FF1A1A",
+   "cut": "#FFB020"
+  },
+  "raw": true,
+  "popMid": true
+ },
+ "dzmozart": {
+  "top": "Lacy asked Gemini a question and Gentle Monster eyewear answered",
+  "hl": {},
+  "cta": "",
+  "music": [
+   "goodbye",
+   35
+  ],
+  "musicVol": 0.32,
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "src": "gm_dzmozart.mp4",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "noSkull": true,
+  "topSize": 50,
+  "tints": [
+   [
+    [
+     "main_c",
+     "Eine"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "Mozart"
+   ],
+   [
+    "main",
+    "scan"
+   ],
+   [
+    "main",
+    "English"
+   ],
+   [
+    "main_b",
+    "artist"
+   ],
+   [
+    "main_c",
+    "Nachtmusik"
+   ],
+   [
+    "main_d",
+    "Mozart"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "from"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "main_c"
+   ]
+  ],
+  "streaks": [
+   [
+    "main_b"
+   ],
+   [
+    "main_c"
+   ],
+   [
+    "main_d"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "main_d",
+     "Mozart"
+    ],
+    "kind": "sfx",
+    "file": "r_wow.mp3",
+    "v": 0.3,
+    "off": 3
+   },
+   {
+    "at": [
+     "main",
+     "scan"
+    ],
+    "kind": "sfx",
+    "file": "r_huh.mp3",
+    "v": 0.3
+   },
+   {
+    "at": [
+     "main_b",
+     "artist"
+    ],
+    "kind": "png",
+    "file": "e_think.png",
+    "dur": 28,
+    "y": 1250,
+    "size": 260,
+    "sfx": "r_suspense.mp3",
+    "sv": 0.3
+   },
+   {
+    "at": [
+     "main_c",
+     "Eine"
+    ],
+    "kind": "ov",
+    "file": "r_gflash.mp4",
+    "dur": 34,
+    "op": 0.6,
+    "sfx": "r_correct.mp3"
+   },
+   {
+    "at": [
+     "main_d",
+     "Mozart"
+    ],
+    "kind": "sfx",
+    "file": "r_wow.mp3",
+    "v": 0.3
+   }
+  ],
+  "style": "deadzzz",
+  "capChunk": 3,
+  "capSize": 60,
+  "topStroke": 6,
+  "capHl": {
+   "mozart": "#FFB020",
+   "wolfgang": "#FFB020",
+   "amadeus": "#FFB020",
+   "translate": "#3BE83B",
+   "english": "#2E9BFF",
+   "scan": "#E81CE8",
+   "nachtmusik": "#3BE83B",
+   "artist": "#2E9BFF"
+  },
+  "raw": true,
+  "popMid": true
  }
 }
