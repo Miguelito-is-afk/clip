@@ -10,3 +10,4 @@ viral-short/public/res/
 viral-short/public/*.mp4
 viral-short/out/
 *.mp4
+viral-short/public/ls_*.jpg

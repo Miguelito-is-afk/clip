@@ -1,0 +1,1234 @@
+{
+ "lsconvo": {
+  "top": "talking across languages with Gentle Monster's intelligent eyewear",
+  "scenes": [
+   {
+    "a": {
+     "src": "ls_Lacy_03-04-08_1444_translation.mp4",
+     "t": 35.9,
+     "x": 960,
+     "z": 1.0
+    },
+    "b": {
+     "src": "ls_Marlon_00-58-05_1444_translation.mp4",
+     "t": 38.879999999999995,
+     "x": 820,
+     "z": 1.0
+    },
+    "dur": 71,
+    "audio": "a",
+    "words": [
+     {
+      "w": "Hey",
+      "s": 3,
+      "e": 12
+     },
+     {
+      "w": "sexy,",
+      "s": 12,
+      "e": 21,
+      "c": "#FF2A2A"
+     },
+     {
+      "w": "hey",
+      "s": 38,
+      "e": 44
+     },
+     {
+      "w": "gorgeous.",
+      "s": 40,
+      "e": 52,
+      "c": "#FF3BD4"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "tint",
+      "at": 0,
+      "color": "#FF3030"
+     },
+     {
+      "kind": "punch",
+      "at": 8
+     },
+     {
+      "kind": "sfx",
+      "at": 2,
+      "file": "r_ayo.mp3",
+      "v": 0.35
+     }
+    ]
+   },
+   {
+    "a": {
+     "src": "ls_Lacy_03-04-08_1444_translation.mp4",
+     "t": 2.9,
+     "x": 600,
+     "z": 1.0
+    },
+    "b": {
+     "src": "ls_Marlon_00-58-05_1444_translation.mp4",
+     "t": 5.88,
+     "x": 700,
+     "z": 1.0
+    },
+    "dur": 92,
+    "audio": "a",
+    "words": [
+     {
+      "w": "Let's",
+      "s": 2,
+      "e": 14
+     },
+     {
+      "w": "have",
+      "s": 14,
+      "e": 20
+     },
+     {
+      "w": "a",
+      "s": 16,
+      "e": 22
+     },
+     {
+      "w": "conversation.",
+      "s": 19,
+      "e": 30
+     },
+     {
+      "w": "You",
+      "s": 39,
+      "e": 45
+     },
+     {
+      "w": "speak",
+      "s": 40,
+      "e": 46
+     },
+     {
+      "w": "Swedish,",
+      "s": 43,
+      "e": 50,
+      "c": "#3BE83B"
+     },
+     {
+      "w": "I",
+      "s": 57,
+      "e": 63
+     },
+     {
+      "w": "speak",
+      "s": 61,
+      "e": 67
+     },
+     {
+      "w": "to",
+      "s": 66,
+      "e": 72
+     },
+     {
+      "w": "you",
+      "s": 70,
+      "e": 77
+     },
+     {
+      "w": "Vietnamese.",
+      "s": 72,
+      "e": 78,
+      "c": "#FFE14A"
+     }
+    ],
+    "fx": []
+   },
+   {
+    "a": {
+     "src": "ls_Lacy_03-04-08_1444_translation.mp4",
+     "t": 30.2,
+     "x": 960,
+     "z": 1.0
+    },
+    "b": {
+     "src": "ls_Marlon_00-58-05_1444_translation.mp4",
+     "t": 33.18,
+     "x": 820,
+     "z": 1.0
+    },
+    "dur": 132,
+    "audio": "a",
+    "words": [
+     {
+      "w": "Hey,",
+      "s": 3,
+      "e": 20
+     },
+     {
+      "w": "who",
+      "s": 37,
+      "e": 43
+     },
+     {
+      "w": "are",
+      "s": 41,
+      "e": 47
+     },
+     {
+      "w": "you?",
+      "s": 47,
+      "e": 53
+     },
+     {
+      "w": "Hey",
+      "s": 100,
+      "e": 116
+     },
+     {
+      "w": "handsome.",
+      "s": 116,
+      "e": 128,
+      "c": "#FF3BD4"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "punch",
+      "at": 116
+     },
+     {
+      "kind": "emoji",
+      "at": 116,
+      "file": "e_heart.png",
+      "x": 820,
+      "y": 1380,
+      "size": 200
+     },
+     {
+      "kind": "sfx",
+      "at": 116,
+      "file": "r_aww.mp3",
+      "v": 0.3
+     }
+    ]
+   },
+   {
+    "a": {
+     "src": "ls_Lacy_03-04-08_1444_translation.mp4",
+     "t": 35.9,
+     "x": 960,
+     "z": 1.15
+    },
+    "b": {
+     "src": "ls_Marlon_00-58-05_1444_translation.mp4",
+     "t": 38.879999999999995,
+     "x": 820,
+     "z": 1.2
+    },
+    "dur": 71,
+    "audio": "a",
+    "words": [
+     {
+      "w": "Hey",
+      "s": 3,
+      "e": 12
+     },
+     {
+      "w": "sexy,",
+      "s": 12,
+      "e": 21,
+      "c": "#FF2A2A"
+     },
+     {
+      "w": "hey",
+      "s": 38,
+      "e": 44
+     },
+     {
+      "w": "gorgeous.",
+      "s": 40,
+      "e": 52,
+      "c": "#FF3BD4"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "tint",
+      "at": 12,
+      "color": "#FF3BD4"
+     },
+     {
+      "kind": "punch",
+      "at": 40
+     },
+     {
+      "kind": "emoji",
+      "at": 40,
+      "file": "e_skull.png",
+      "x": 820,
+      "y": 1380,
+      "size": 200
+     },
+     {
+      "kind": "sfx",
+      "at": 40,
+      "file": "r_fah.mp3",
+      "v": 0.3
+     }
+    ]
+   },
+   {
+    "a": {
+     "src": "ls_Lacy_03-04-08_1444_translation.mp4",
+     "t": 45.3,
+     "x": 1000,
+     "z": 1.0
+    },
+    "b": {
+     "src": "ls_Marlon_00-58-05_1444_translation.mp4",
+     "t": 48.279999999999994,
+     "x": 760,
+     "z": 1.0
+    },
+    "dur": 114,
+    "audio": "a",
+    "words": [
+     {
+      "w": "Hello",
+      "s": 4,
+      "e": 17
+     },
+     {
+      "w": "everyone,",
+      "s": 17,
+      "e": 33
+     },
+     {
+      "w": "my",
+      "s": 39,
+      "e": 45
+     },
+     {
+      "w": "name",
+      "s": 44,
+      "e": 50
+     },
+     {
+      "w": "is",
+      "s": 47,
+      "e": 53
+     },
+     {
+      "w": "Jason.",
+      "s": 52,
+      "e": 59,
+      "c": "#2EE8F2"
+     },
+     {
+      "w": "Wow,",
+      "s": 72,
+      "e": 78
+     },
+     {
+      "w": "my",
+      "s": 74,
+      "e": 80
+     },
+     {
+      "w": "name",
+      "s": 77,
+      "e": 83
+     },
+     {
+      "w": "is",
+      "s": 82,
+      "e": 90
+     },
+     {
+      "w": "Lacy.",
+      "s": 90,
+      "e": 101,
+      "c": "#3BE83B"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "tint",
+      "at": 72,
+      "color": "#3BE83B"
+     },
+     {
+      "kind": "punch",
+      "at": 90
+     }
+    ]
+   },
+   {
+    "a": {
+     "src": "ls_Lacy_03-04-08_1444_translation.mp4",
+     "t": 51.6,
+     "x": 960,
+     "z": 1.0
+    },
+    "b": {
+     "src": "ls_Marlon_00-58-05_1444_translation.mp4",
+     "t": 54.58,
+     "x": 600,
+     "z": 1.0
+    },
+    "dur": 88,
+    "audio": "a",
+    "words": [
+     {
+      "w": "You're",
+      "s": 4,
+      "e": 21
+     },
+     {
+      "w": "saying",
+      "s": 21,
+      "e": 31
+     },
+     {
+      "w": "English.",
+      "s": 31,
+      "e": 45,
+      "c": "#FFE14A"
+     },
+     {
+      "w": "You",
+      "s": 56,
+      "e": 62
+     },
+     {
+      "w": "don't",
+      "s": 56,
+      "e": 62
+     },
+     {
+      "w": "need",
+      "s": 61,
+      "e": 67
+     },
+     {
+      "w": "a",
+      "s": 66,
+      "e": 72
+     },
+     {
+      "w": "translation",
+      "s": 72,
+      "e": 80,
+      "c": "#3BE83B"
+     },
+     {
+      "w": "feature.",
+      "s": 80,
+      "e": 93
+     }
+    ],
+    "fx": [
+     {
+      "kind": "punch",
+      "at": 72
+     },
+     {
+      "kind": "emoji",
+      "at": 72,
+      "file": "e_laugh.png",
+      "x": 820,
+      "y": 1380,
+      "size": 200
+     },
+     {
+      "kind": "sfx",
+      "at": 31,
+      "file": "r_huh.mp3",
+      "v": 0.3
+     }
+    ]
+   }
+  ],
+  "music": [
+   "goodbye.mp3",
+   0.12
+  ],
+  "end": {
+   "img": "ls_lsconvo_end.jpg",
+   "x": 1035,
+   "ax": 335,
+   "ay": 700,
+   "ex": 880,
+   "ey": 470,
+   "rot": 0
+  }
+ },
+ "lsspanish": {
+  "top": "Lacy asked Gemini through Gentle Monster eyewear",
+  "scenes": [
+   {
+    "a": {
+     "src": "ls_Lacy_03-06-37_1446_gemini_edited.mp4",
+     "t": 19.1,
+     "x": 720,
+     "z": 1.7,
+     "y": 380
+    },
+    "b": {
+     "src": "ls_Lacy_03-06-37_1446_gemini_edited.mp4",
+     "t": 19.1,
+     "x": 720,
+     "z": 1.0
+    },
+    "dur": 45,
+    "audio": "a",
+    "words": [
+     {
+      "w": "Eres",
+      "s": 2,
+      "e": 8
+     },
+     {
+      "w": "mi",
+      "s": 7,
+      "e": 13
+     },
+     {
+      "w": "papi.",
+      "s": 12,
+      "e": 27,
+      "c": "#FF2A2A"
+     },
+     {
+      "w": "No.",
+      "s": 43,
+      "e": 53
+     }
+    ],
+    "fx": [
+     {
+      "kind": "tint",
+      "at": 0,
+      "color": "#FF3030"
+     },
+     {
+      "kind": "punch",
+      "at": 12
+     },
+     {
+      "kind": "sfx",
+      "at": 0,
+      "file": "r_ayo.mp3",
+      "v": 0.35
+     }
+    ],
+    "aTrack": [
+     [
+      27,
+      640
+     ]
+    ],
+    "bTrack": [
+     [
+      27,
+      640
+     ]
+    ]
+   },
+   {
+    "a": {
+     "src": "ls_Lacy_03-06-37_1446_gemini_edited.mp4",
+     "t": 10.7,
+     "x": 900,
+     "z": 1.7,
+     "y": 400
+    },
+    "b": {
+     "src": "ls_Lacy_03-06-37_1446_gemini_edited.mp4",
+     "t": 10.7,
+     "x": 900,
+     "z": 1.0
+    },
+    "dur": 177,
+    "audio": "a",
+    "words": [
+     {
+      "w": "How",
+      "s": 3,
+      "e": 19
+     },
+     {
+      "w": "do",
+      "s": 19,
+      "e": 25
+     },
+     {
+      "w": "I",
+      "s": 22,
+      "e": 28
+     },
+     {
+      "w": "say,",
+      "s": 28,
+      "e": 37
+     },
+     {
+      "w": "you're",
+      "s": 65,
+      "e": 80
+     },
+     {
+      "w": "daddy",
+      "s": 80,
+      "e": 88,
+      "c": "#FF2A2A"
+     },
+     {
+      "w": "and",
+      "s": 88,
+      "e": 98
+     },
+     {
+      "w": "you",
+      "s": 98,
+      "e": 104
+     },
+     {
+      "w": "look",
+      "s": 101,
+      "e": 107
+     },
+     {
+      "w": "good",
+      "s": 106,
+      "e": 112
+     },
+     {
+      "w": "in",
+      "s": 111,
+      "e": 117
+     },
+     {
+      "w": "those",
+      "s": 115,
+      "e": 121
+     },
+     {
+      "w": "glasses?",
+      "s": 119,
+      "e": 130,
+      "c": "#3BE83B"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "punch",
+      "at": 80
+     },
+     {
+      "kind": "sfx",
+      "at": 80,
+      "file": "r_huh.mp3",
+      "v": 0.3
+     }
+    ],
+    "aTrack": [
+     [
+      129,
+      560
+     ]
+    ],
+    "bTrack": [
+     [
+      129,
+      560
+     ]
+    ]
+   },
+   {
+    "a": {
+     "src": "ls_Lacy_03-06-37_1446_gemini_edited.mp4",
+     "t": 16.7,
+     "x": 560,
+     "z": 1.6,
+     "y": 380
+    },
+    "b": {
+     "src": "ls_Lacy_03-06-37_1446_gemini_edited.mp4",
+     "t": 16.7,
+     "x": 560,
+     "z": 1.0
+    },
+    "dur": 68,
+    "audio": "a",
+    "words": [
+     {
+      "w": "I'm",
+      "s": 2,
+      "e": 8
+     },
+     {
+      "w": "dipping",
+      "s": 7,
+      "e": 13,
+      "c": "#FFE14A"
+     },
+     {
+      "w": "from",
+      "s": 12,
+      "e": 23
+     },
+     {
+      "w": "this",
+      "s": 23,
+      "e": 29
+     },
+     {
+      "w": "cutscene.",
+      "s": 28,
+      "e": 41,
+      "c": "#2EE8F2"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "tint",
+      "at": 7,
+      "color": "#FFE14A"
+     }
+    ]
+   },
+   {
+    "a": {
+     "src": "ls_Lacy_03-06-37_1446_gemini_edited.mp4",
+     "t": 19.1,
+     "x": 720,
+     "z": 1.7,
+     "y": 380
+    },
+    "b": {
+     "src": "ls_Lacy_03-06-37_1446_gemini_edited.mp4",
+     "t": 19.1,
+     "x": 720,
+     "z": 1.0
+    },
+    "dur": 85,
+    "audio": "a",
+    "words": [
+     {
+      "w": "Eres",
+      "s": 2,
+      "e": 8
+     },
+     {
+      "w": "mi",
+      "s": 7,
+      "e": 13
+     },
+     {
+      "w": "papi.",
+      "s": 12,
+      "e": 27,
+      "c": "#FF2A2A"
+     },
+     {
+      "w": "No.",
+      "s": 43,
+      "e": 53
+     },
+     {
+      "w": "Jesus.",
+      "s": 75,
+      "e": 81,
+      "c": "#FF3BD4"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "punch",
+      "at": 12
+     },
+     {
+      "kind": "tint",
+      "at": 43,
+      "color": "#3BE83B"
+     },
+     {
+      "kind": "emoji",
+      "at": 75,
+      "file": "e_skull.png",
+      "x": 820,
+      "y": 1380,
+      "size": 200
+     },
+     {
+      "kind": "sfx",
+      "at": 75,
+      "file": "r_fah.mp3",
+      "v": 0.3
+     }
+    ],
+    "aTrack": [
+     [
+      27,
+      640
+     ],
+     [
+      57,
+      900
+     ]
+    ],
+    "bTrack": [
+     [
+      27,
+      640
+     ],
+     [
+      57,
+      900
+     ]
+    ]
+   },
+   {
+    "a": {
+     "src": "ls_Lacy_03-06-37_1446_gemini_edited.mp4",
+     "t": 23.1,
+     "x": 840,
+     "z": 1.6,
+     "y": 380
+    },
+    "b": {
+     "src": "ls_Lacy_03-06-37_1446_gemini_edited.mp4",
+     "t": 23.1,
+     "x": 840,
+     "z": 1.0
+    },
+    "dur": 45,
+    "audio": "a",
+    "words": [
+     {
+      "w": "Eres",
+      "s": 4,
+      "e": 14
+     },
+     {
+      "w": "mi",
+      "s": 14,
+      "e": 20
+     },
+     {
+      "w": "papi.",
+      "s": 20,
+      "e": 35,
+      "c": "#FF2A2A"
+     },
+     {
+      "w": "Yeah.",
+      "s": 37,
+      "e": 47,
+      "c": "#3BE83B"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "punch",
+      "at": 37
+     },
+     {
+      "kind": "emoji",
+      "at": 37,
+      "file": "e_laugh.png",
+      "x": 820,
+      "y": 1380,
+      "size": 200
+     }
+    ]
+   }
+  ],
+  "music": [
+   "goodbye.mp3",
+   0.12
+  ],
+  "end": {
+   "img": "ls_lsspanish_end.jpg",
+   "x": 945,
+   "ax": 300,
+   "ay": 800,
+   "ex": 880,
+   "ey": 520,
+   "rot": 0
+  }
+ },
+ "lsnuts": {
+  "top": "Gentle Monster's intelligent eyewear did the translating for him",
+  "scenes": [
+   {
+    "a": {
+     "src": "ls_Lacy_02-51-26_1431_translation.mp4",
+     "t": 5.75,
+     "x": 760,
+     "z": 2.2,
+     "y": 300
+    },
+    "b": {
+     "src": "ls_Lacy_02-51-26_1431_translation.mp4",
+     "t": 5.75,
+     "x": 760,
+     "z": 1.0
+    },
+    "dur": 60,
+    "audio": "a",
+    "words": [
+     {
+      "w": "This",
+      "s": 3,
+      "e": 9
+     },
+     {
+      "w": "is",
+      "s": 9,
+      "e": 15
+     },
+     {
+      "w": "nuts.",
+      "s": 14,
+      "e": 25,
+      "c": "#FF2A2A"
+     },
+     {
+      "w": "This",
+      "s": 38,
+      "e": 44
+     },
+     {
+      "w": "is",
+      "s": 40,
+      "e": 46
+     },
+     {
+      "w": "nuts.",
+      "s": 45,
+      "e": 52,
+      "c": "#FF2A2A"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "tint",
+      "at": 0,
+      "color": "#FF3030"
+     },
+     {
+      "kind": "punch",
+      "at": 45
+     },
+     {
+      "kind": "sfx",
+      "at": 0,
+      "file": "r_wow.mp3",
+      "v": 0.3
+     }
+    ],
+    "aTrack": [
+     [
+      38,
+      720
+     ]
+    ],
+    "bTrack": [
+     [
+      38,
+      720
+     ]
+    ]
+   },
+   {
+    "a": {
+     "src": "ls_Lacy_02-51-26_1431_translation.mp4",
+     "t": 7.85,
+     "x": 640,
+     "z": 1.6,
+     "y": 330
+    },
+    "b": {
+     "src": "ls_Lacy_02-51-26_1431_translation.mp4",
+     "t": 7.85,
+     "x": 640,
+     "z": 1.0
+    },
+    "dur": 160,
+    "audio": "a",
+    "words": [
+     {
+      "w": "I",
+      "s": 2,
+      "e": 8
+     },
+     {
+      "w": "just",
+      "s": 2,
+      "e": 8
+     },
+     {
+      "w": "had",
+      "s": 8,
+      "e": 24
+     },
+     {
+      "w": "a",
+      "s": 24,
+      "e": 30
+     },
+     {
+      "w": "full",
+      "s": 29,
+      "e": 42
+     },
+     {
+      "w": "fluent",
+      "s": 42,
+      "e": 55,
+      "c": "#3BE83B"
+     },
+     {
+      "w": "conversation",
+      "s": 55,
+      "e": 76,
+      "c": "#3BE83B"
+     },
+     {
+      "w": "with",
+      "s": 76,
+      "e": 112
+     },
+     {
+      "w": "two",
+      "s": 112,
+      "e": 123,
+      "c": "#FFE14A"
+     },
+     {
+      "w": "people",
+      "s": 123,
+      "e": 132
+     },
+     {
+      "w": "speaking",
+      "s": 132,
+      "e": 138
+     },
+     {
+      "w": "two",
+      "s": 138,
+      "e": 147,
+      "c": "#FFE14A"
+     },
+     {
+      "w": "different",
+      "s": 147,
+      "e": 153
+     },
+     {
+      "w": "languages.",
+      "s": 153,
+      "e": 165,
+      "c": "#2EE8F2"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "punch",
+      "at": 42
+     },
+     {
+      "kind": "punch",
+      "at": 153
+     },
+     {
+      "kind": "sfx",
+      "at": 42,
+      "file": "r_correct.mp3",
+      "v": 0.3
+     }
+    ],
+    "aTrack": [
+     [
+      35,
+      780
+     ],
+     [
+      65,
+      720
+     ],
+     [
+      125,
+      820
+     ]
+    ],
+    "bTrack": [
+     [
+      35,
+      780
+     ],
+     [
+      65,
+      720
+     ],
+     [
+      125,
+      820
+     ]
+    ]
+   },
+   {
+    "a": {
+     "src": "ls_Lacy_02-51-26_1431_translation.mp4",
+     "t": 17.25,
+     "x": 1000,
+     "z": 1.5,
+     "y": 380
+    },
+    "b": {
+     "src": "ls_Lacy_02-51-26_1431_translation.mp4",
+     "t": 17.25,
+     "x": 1000,
+     "z": 1.0
+    },
+    "dur": 32,
+    "audio": "a",
+    "words": [
+     {
+      "w": "What?",
+      "s": 7,
+      "e": 22,
+      "c": "#FF2A2A"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "tint",
+      "at": 0,
+      "color": "#FFE14A"
+     },
+     {
+      "kind": "punch",
+      "at": 7
+     },
+     {
+      "kind": "sfx",
+      "at": 0,
+      "file": "r_huh.mp3",
+      "v": 0.3
+     }
+    ]
+   },
+   {
+    "a": {
+     "src": "ls_Lacy_02-51-26_1431_translation.mp4",
+     "t": 21.55,
+     "x": 700,
+     "z": 1.5,
+     "y": 380
+    },
+    "b": {
+     "src": "ls_Lacy_02-51-26_1431_translation.mp4",
+     "t": 21.55,
+     "x": 700,
+     "z": 1.0
+    },
+    "dur": 34,
+    "audio": "a",
+    "words": [
+     {
+      "w": "Oh",
+      "s": 3,
+      "e": 9
+     },
+     {
+      "w": "my",
+      "s": 7,
+      "e": 16
+     },
+     {
+      "w": "gosh.",
+      "s": 16,
+      "e": 34,
+      "c": "#FF3BD4"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "punch",
+      "at": 16
+     },
+     {
+      "kind": "emoji",
+      "at": 16,
+      "file": "e_laugh.png",
+      "x": 820,
+      "y": 1380,
+      "size": 200
+     }
+    ]
+   },
+   {
+    "a": {
+     "src": "ls_Lacy_02-51-26_1431_translation.mp4",
+     "t": 28.05,
+     "x": 600,
+     "z": 1.5,
+     "y": 330
+    },
+    "b": {
+     "src": "ls_Lacy_02-51-26_1431_translation.mp4",
+     "t": 28.05,
+     "x": 600,
+     "z": 1.0
+    },
+    "dur": 40,
+    "audio": "a",
+    "words": [
+     {
+      "w": "Mind",
+      "s": 4,
+      "e": 10,
+      "c": "#3BE83B"
+     },
+     {
+      "w": "blowing.",
+      "s": 4,
+      "e": 10,
+      "c": "#3BE83B"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "tint",
+      "at": 0,
+      "color": "#3BE83B"
+     },
+     {
+      "kind": "punch",
+      "at": 4
+     },
+     {
+      "kind": "sfx",
+      "at": 0,
+      "file": "r_shock.mp3",
+      "v": 0.3
+     }
+    ]
+   }
+  ],
+  "music": [
+   "goodbye.mp3",
+   0.12
+  ],
+  "end": {
+   "img": "ls_lsnuts_end.jpg",
+   "x": 765,
+   "ax": 335,
+   "ay": 650,
+   "ex": 880,
+   "ey": 430,
+   "rot": 0
+  }
+ }
+}

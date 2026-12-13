@@ -405,3 +405,78 @@ Live translation, answers about the world around you, and hands-free help, in de
 
 #GentleMonster #IntelligentEyewear #Gemini #Coreboys #fyp #viral
 ```
+
+## 18. Lacy: group translation, split-screen 2 cams (`viral-short/out/lsconvo_final.mp4`)
+
+**TikTok caption**
+```
+The Core Boys got to experience Gentle Monster Intelligent Eyewear firsthand. Discover the collection at gentlemonster.com.
+
+#GentleMonster #IntelligentEyewear #Gemini #Coreboys #fyp
+```
+
+**YouTube Shorts title**
+```
+talking across languages with Gentle Monster's intelligent eyewear
+```
+
+**YouTube description**
+```
+The Core Boys got to experience Gentle Monster Intelligent Eyewear firsthand. Discover the collection at gentlemonster.com.
+
+The Travel Companion You Wear
+Picture landing somewhere new and understanding the conversation around you. Gentle Monster’s intelligent eyewear, powered by Gemini, translates speech in real time, right as people are talking.
+Ask about a building, a sign, or a dish you’ve never seen, and Gemini answers through your frames. It’s Gentle Monster eyewear that does the work of a guide, a translator and a phrasebook.
+
+#GentleMonster #IntelligentEyewear #Gemini #Coreboys #fyp #viral
+```
+
+## 19. Lacy: "Eres mi papi", split-screen (`viral-short/out/lsspanish_final.mp4`)
+
+**TikTok caption**
+```
+Lacy having a little fun with the new Gentle Monster Intelligent Eyewear. Now available on gentlemonster.com.
+
+#GentleMonster #IntelligentEyewear #Gemini #Coreboys #fyp
+```
+
+**YouTube Shorts title**
+```
+Lacy asked Gemini through Gentle Monster eyewear
+```
+
+**YouTube description**
+```
+Lacy having a little fun with the new Gentle Monster Intelligent Eyewear. Now available on gentlemonster.com.
+
+Intelligent Eyewear You’d Wear Anyway
+The best thing about Gentle Monster’s intelligent eyewear might be that it doesn’t look like intelligent eyewear. It looks like Gentle Monster.
+Bold shapes, clean lines and 16 designs to choose from, with Gemini built in for live translation and hands-free help.
+
+#GentleMonster #IntelligentEyewear #Gemini #Coreboys #fyp #viral
+```
+
+## 20. Lacy: "this is nuts", split-screen (`viral-short/out/lsnuts_final.mp4`)
+
+**TikTok caption**
+```
+Lacy spent the day testing out Gentle Monster Intelligent Eyewear. Check them out at gentlemonster.com.
+
+#GentleMonster #IntelligentEyewear #Gemini #Coreboys #fyp
+```
+
+**YouTube Shorts title**
+```
+Gentle Monster's intelligent eyewear did the translating for him
+```
+
+**YouTube description**
+```
+Lacy spent the day testing out Gentle Monster Intelligent Eyewear. Check them out at gentlemonster.com.
+
+From New York to Los Angeles
+Gentle Monster first showed its full intelligent eyewear collection at a public preview in New York, where people booked out every slot to try it.
+Now the experience is in Los Angeles, and the Coreboys got to test it live: Gemini answering questions, live translation in action and the frames up close.
+
+#GentleMonster #IntelligentEyewear #Gemini #Coreboys #fyp #viral
+```
