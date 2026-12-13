@@ -151,11 +151,18 @@ def words(src, a, b, fix):
     return out
 
 
-def pub(src):
-    name = 'ls_' + os.path.basename(src) + '.mp4'
+# HQ (user 2026-12-13 "make the vids high quality"): the single view crops a 608 px strip of the 1080p source and
+# blows it up 1.78x. Pre-scale the source to 3414x1920 with lanczos + a light luma-only sharpen (chroma untouched,
+# so colours / saturation stay original) so the browser never upscales.
+HQV = 'scale=3414:1920:flags=lanczos,unsharp=5:5:0.55:5:5:0.0,fps=30,format=yuv420p'
+
+
+def pub(src, hq=False):
+    name = ('lshq_' if hq else 'ls_') + os.path.basename(src) + '.mp4'
     dst = os.path.join(PUB, name)
     if not os.path.exists(dst):
-        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', os.path.join(FOOT, src + '.mp4'), '-c', 'copy', dst], check=True)
+        vid = ['-vf', HQV, '-c:v', 'libx264', '-preset', 'medium', '-crf', '12', '-c:a', 'copy'] if hq else ['-c', 'copy']
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', os.path.join(FOOT, src + '.mp4'), *vid, dst], check=True)
     return name
 
 
@@ -192,7 +199,7 @@ def main(ids):
                 if kind == 'circle': d.update(x=f[2], y=f[3], r=f[4], dur=f[5])
                 fx.append(d)
             tr = lambda m, t0: [[round((t - t0) * FPS), x] for t, x in sorted(m.items())] if m else None
-            sc = dict(a=dict(src=pub(asrc), t=at, x=ax, z=az, **({'y': ay} if ay else {})),
+            sc = dict(a=dict(src=pub(asrc, c.get('single', True)), t=at, x=ax, z=az, **({'y': ay} if ay else {})),
                       b=dict(src=pub(bsrc), t=bt, x=bx, z=bz, **({'y': by} if by else {})),
                       dur=dur, audio='a', words=ws, fx=fx)
             if tr(s.get('atrack'), at): sc['aTrack'] = tr(s['atrack'], at)
@@ -200,7 +207,7 @@ def main(ids):
             scenes.append(sc)
         e = c['end']
         img = f"ls_{k}_end.jpg"
-        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', str(e['img'][1]), '-i', os.path.join(FOOT, e['img'][0] + '.mp4'), '-frames:v', '1', '-q:v', '2', os.path.join(PUB, img)], check=True)
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', str(e['img'][1]), '-i', os.path.join(FOOT, e['img'][0] + '.mp4'), '-frames:v', '1', '-vf', 'scale=3414:1920:flags=lanczos,unsharp=5:5:0.55:5:5:0.0', '-q:v', '1', os.path.join(PUB, img)], check=True)
         trk = json.load(open(os.path.join(ROOT, 'split_track.json'))).get(k) if os.path.exists(os.path.join(ROOT, 'split_track.json')) else None
         if trk and c.get('single', True):  # single screen: face-tracked aim (haar every 0.5 s, smoothed)
             for sc, t in zip(scenes, trk):
