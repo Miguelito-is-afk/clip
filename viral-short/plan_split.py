@@ -15,6 +15,12 @@ CONVO_OFF = 2.98  # Marlon time = Lacy time + 2.98 (audio xcorr, checked on "con
 SPANISH = 'Lacy/Lacy_03-06-37_1446_gemini_edited'
 NUTS = 'Lacy/Lacy_02-51-26_1431_translation'
 
+RFAST = 'StableRonaldo/StableRonaldo_03-13-00_1428_translation'
+RACC = 'StableRonaldo/StableRonaldo_03-05-15_1420_gemini'
+LFR = 'Lacy/Lacy_02-42-03_1422_translation'
+LCHAT = 'Lacy/Lacy_02-25-26_1405_gemini'
+RNUTS = 'StableRonaldo/StableRonaldo_02-53-13_1408_translation'
+
 G, W, R, Y, P, C = '#3BE83B', '#FFFFFF', '#FF2A2A', '#FFE14A', '#FF3BD4', '#2EE8F2'
 
 CLIPS = {
@@ -64,6 +70,72 @@ CLIPS = {
            hl={'mind': G, 'blowing.': G}, fx=[('tint', 0, '#3BE83B'), ('punch', 'blowing'), ('sfx', 0, 'r_shock.mp3', 0.3)]),
     ],
     end=dict(img=(NUTS, 0.8), x=765, ax=335, ay=650, ex=880, ey=430, rot=0)),
+  'rsfast': dict(top="the translation on Gentle Monster's intelligent eyewear is crazy", music=('goodbye.mp3', 0.12),
+    scenes=[
+      dict(a=(RFAST, 16.45, 1260, 360, 1.8), b=(RFAST, 16.45, 1260, None, 1.0), end=18.5, atrack={17.0: 1200}, btrack={17.0: 1200},
+           hl={'fast,': R, 'everything.': G}, fx=[('tint', 0, '#FF3030'), ('punch', 'everything'), ('sfx', 'everything', 'r_wow.mp3', 0.3)]),
+      dict(a=(RFAST, 2.05, 1080, 360, 1.8), b=(RFAST, 2.05, 1080, None, 1.0), end=6.5,
+           hl={'translates': G, 'cool': C, 'wait': Y}, fx=[('punch', 'wait'), ('sfx', 'wait', 'r_huh.mp3', 0.3), ('punch', 'cool')]),
+      dict(a=(RFAST, 9.6, 1200, 330, 1.8), b=(RFAST, 9.6, 1200, None, 1.0), end=10.75,
+           fix={9.74: 'Deadass,', 10.06: ''}, hl={'insane.': R}, fx=[('tint', 0, '#FFE14A'), ('punch', 'insane'), ('emoji', 'insane', 'e_skull.png', 820, 1380, 200), ('sfx', 'insane', 'r_fah.mp3', 0.3)]),
+      dict(a=(RFAST, 10.9, 1260, 330, 1.8), b=(RFAST, 10.9, 1260, None, 1.0), end=14.5, atrack={13.0: 1320}, btrack={13.0: 1320},
+           hl={'learn': G, 'new': G, 'languages': C}, fx=[('punch', 'learn'), ('sfx', 'learn', 'r_correct.mp3', 0.3)]),
+      dict(a=(RFAST, 19.1, 1080, 360, 1.8), b=(RFAST, 19.1, 1080, None, 1.0), end=20.4, atrack={20.0: 1140}, btrack={20.0: 1140},
+           hl={'god': P}, fx=[('tint', 0, '#3BE83B'), ('punch', 'god'), ('emoji', 'god', 'e_laugh.png', 820, 1380, 200)]),
+    ],
+    end=dict(img=(RFAST, 10.3), x=1230, ax=335, ay=720, ex=880, ey=490, rot=0)),
+  'rsacc': dict(top="Gentle Monster's intelligent eyewear reads the room. literally.", music=('goodbye.mp3', 0.12),
+    scenes=[
+      dict(a=(RACC, 16.85, 1100, 330, 1.7), b=(RACC, 16.85, 1100, None, 1.0), end=19.45, atrack={18.0: 1020}, btrack={18.0: 1020},
+           hl={'smart.': Y, 'intelligent.': G}, fx=[('tint', 0, '#FF3030'), ('punch', 'smart'), ('punch', 'intelligent'), ('sfx', 'intelligent', 'r_wow.mp3', 0.3)]),
+      dict(a=(RACC, 2.1, 960, 330, 1.7), b=(RACC, 2.1, 960, None, 1.0), end=4.25,
+           hl={'accurate': R}, fx=[('punch', 'accurate'), ('sfx', 'accurate', 'r_huh.mp3', 0.3)]),
+      dict(a=(RACC, 9.0, 1500, 400, 1.3), b=(RACC, 9.0, 1300, None, 1.0), end=12.85, atrack={11.0: 1080}, btrack={11.0: 1080},
+           hl={'strings': C, 'attached': C, 'caught': R}, fx=[('tint', 'caught', '#FFE14A'), ('punch', 'caught'), ('emoji', 'caught', 'e_skull.png', 820, 1380, 200), ('sfx', 'caught', 'r_fah.mp3', 0.3)]),
+      dict(a=(RACC, 19.5, 1080, 330, 1.4), b=(RACC, 19.5, 1080, None, 1.0), end=21.2,
+           hl={'crazy.': P, 'wow.': G}, fx=[('tint', 0, '#3BE83B'), ('punch', 'Wow')]),
+    ],
+    end=dict(img=(RACC, 28.0), x=690, ax=335, ay=400, ex=870, ey=640, rot=0)),
+  'lsfrench': dict(top="Gentle Monster's intelligent eyewear heard French and translated it live", music=('goodbye.mp3', 0.12),
+    scenes=[
+      dict(a=(LFR, 11.85, 600, 360, 1.6), b=(LFR, 11.85, 600, None, 1.0), end=12.75, atrack={12.0: 520}, btrack={12.0: 520},
+           hl={'also': Y, 'english.': R}, fx=[('tint', 0, '#FF3030'), ('punch', 'English'), ('sfx', 0, 'r_wow.mp3', 0.3)]),
+      dict(a=(LFR, 6.5, 960, 360, 1.5), b=(LFR, 6.5, 960, None, 1.0), end=9.1, atrack={8.0: 600, 9.0: 900}, btrack={8.0: 600, 9.0: 900},
+           hl={'english!': R, 'english.': Y}, fx=[('punch', 'English'), ('sfx', 'English', 'r_huh.mp3', 0.3)]),
+      dict(a=(LFR, 9.8, 780, 360, 1.5), b=(LFR, 9.8, 780, None, 1.0), end=12.7, atrack={12.0: 520}, btrack={12.0: 520},
+           hl={'french!': C, 'also': Y, 'english.': R}, fx=[('punch', 'French'), ('tint', 'also', '#FFE14A'), ('emoji', 'English', 'e_laugh.png', 820, 1380, 200), ('sfx', 'English', 'r_ayo.mp3', 0.3)]),
+      dict(a=(LFR, 14.0, 520, 360, 1.5), b=(LFR, 14.0, 520, None, 1.0), end=16.9, atrack={15.0: 1080, 16.0: 960}, btrack={15.0: 1080, 16.0: 960},
+           hl={'crazy?': P, 'crazy': P}, fx=[('punch', 'Crazy'), ('tint', 'really', '#3BE83B'), ('sfx', 'really', 'r_wow.mp3', 0.3)]),
+    ],
+    end=dict(img=(LFR, 15.3), x=960, ax=335, ay=693, ex=880, ey=463, rot=0)),
+  'lschat': dict(top="Gemini answering through Gentle Monster eyewear", music=('goodbye.mp3', 0.12),
+    scenes=[
+      dict(a=(LCHAT, 24.05, 960, 360, 1.5), b=(LCHAT, 24.05, 960, None, 1.0), end=25.4,
+           hl={'heard': G, 'chat?': R}, fx=[('tint', 0, '#FF3030'), ('punch', 'chat'), ('sfx', 0, 'r_wow.mp3', 0.3)]),
+      dict(a=(LCHAT, 2.05, 840, 300, 1.5), b=(LCHAT, 2.05, 840, None, 1.0), end=6.95, atrack={4.0: 1020, 5.0: 1150, 6.0: 1080}, btrack={4.0: 1020, 5.0: 1150, 6.0: 1080},
+           hl={'gemini,': G, 'twitch': P, 'hi': Y, 'chat?': R}, fx=[('punch', 'Twitch'), ('punch', 'hi'), ('sfx', 'hi', 'r_suspense.mp3', 0.3)]),
+      dict(a=(LCHAT, 18.95, 840, 330, 1.5), b=(LCHAT, 18.95, 840, None, 1.0), end=21.9,
+           hl={'heard': G, 'hi.': Y}, fx=[('tint', 'heard', '#3BE83B'), ('punch', 'hi'), ('emoji', 'hi', 'e_heart.png', 820, 1380, 200), ('sfx', 'hi', 'r_correct.mp3', 0.3)]),
+      dict(a=(LCHAT, 26.3, 800, 360, 1.5), b=(LCHAT, 26.3, 800, None, 1.0), end=27.2,
+           hl={'cool.': C}, fx=[('punch', 'cool'), ('emoji', 'cool', 'e_laugh.png', 820, 1380, 200)]),
+    ],
+    end=dict(img=(LCHAT, 20.0), x=840, ax=335, ay=827, ex=880, ey=597, rot=0)),
+  'rsnuts': dict(top="no translator app needed with Gentle Monster's intelligent eyewear", music=('goodbye.mp3', 0.12),
+    scenes=[
+      dict(a=(RNUTS, 14.6, 960, 360, 1.7), b=(RNUTS, 14.6, 960, None, 1.0), end=15.75,
+           hl={'nuts.': R}, fx=[('tint', 0, '#FF3030'), ('punch', 'nuts'), ('sfx', 0, 'r_wow.mp3', 0.3)]),
+      dict(a=(RNUTS, 1.2, 1020, 360, 1.7), b=(RNUTS, 1.2, 1020, None, 1.0), end=2.05,
+           hl={'god.': P}, fx=[('punch', 'god')]),
+      dict(a=(RNUTS, 4.1, 960, 360, 1.7), b=(RNUTS, 4.1, 960, None, 1.0), end=7.2,
+           fix={6.51: "It's", 6.57: ''}, hl={'language.': G, 'every': Y}, fx=[('punch', 'language'), ('sfx', 'language', 'r_huh.mp3', 0.3)]),
+      dict(a=(RNUTS, 7.6, 960, 360, 1.7), b=(RNUTS, 7.6, 960, None, 1.0), end=8.8,
+           hl={'chat': C, 'hear': C}, fx=[('tint', 'chat', '#FFE14A')]),
+      dict(a=(RNUTS, 10.1, 1080, 360, 1.7), b=(RNUTS, 10.1, 1080, None, 1.0), end=14.25, atrack={12.0: 960, 13.0: 1080, 14.0: 960}, btrack={12.0: 960, 13.0: 1080, 14.0: 960},
+           hl={'doing': G, 'says': R}, fx=[('punch', 'doing'), ('punch', 'says'), ('tint', 'says', '#3BE83B'), ('emoji', 'says', 'e_skull.png', 820, 1380, 200), ('sfx', 'says', 'r_correct.mp3', 0.3)]),
+      dict(a=(RNUTS, 14.6, 960, 360, 1.9), b=(RNUTS, 14.6, 960, None, 1.1), end=15.75,
+           hl={'nuts.': R}, fx=[('punch', 'nuts'), ('emoji', 'nuts', 'e_laugh.png', 820, 1380, 200)]),
+    ],
+    end=dict(img=(RNUTS, 30.5), x=930, ax=335, ay=853, ex=880, ey=620, rot=0)),
 }
 
 

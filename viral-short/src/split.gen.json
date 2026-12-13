@@ -1230,5 +1230,1988 @@
    "ey": 430,
    "rot": 0
   }
+ },
+ "rsfast": {
+  "top": "the translation on Gentle Monster's intelligent eyewear is crazy",
+  "scenes": [
+   {
+    "a": {
+     "src": "ls_StableRonaldo_03-13-00_1428_translation.mp4",
+     "t": 16.45,
+     "x": 1260,
+     "z": 1.8,
+     "y": 360
+    },
+    "b": {
+     "src": "ls_StableRonaldo_03-13-00_1428_translation.mp4",
+     "t": 16.45,
+     "x": 1260,
+     "z": 1.0
+    },
+    "dur": 62,
+    "audio": "a",
+    "words": [
+     {
+      "w": "That",
+      "s": 4,
+      "e": 22
+     },
+     {
+      "w": "was",
+      "s": 22,
+      "e": 28
+     },
+     {
+      "w": "so",
+      "s": 25,
+      "e": 32
+     },
+     {
+      "w": "fast,",
+      "s": 32,
+      "e": 41,
+      "c": "#FF2A2A"
+     },
+     {
+      "w": "but",
+      "s": 41,
+      "e": 47
+     },
+     {
+      "w": "it",
+      "s": 47,
+      "e": 52
+     },
+     {
+      "w": "caught",
+      "s": 49,
+      "e": 55
+     },
+     {
+      "w": "everything.",
+      "s": 54,
+      "e": 66,
+      "c": "#3BE83B"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "tint",
+      "at": 0,
+      "color": "#FF3030"
+     },
+     {
+      "kind": "punch",
+      "at": 54
+     },
+     {
+      "kind": "sfx",
+      "at": 54,
+      "file": "r_wow.mp3",
+      "v": 0.3
+     }
+    ],
+    "aTrack": [
+     [
+      17,
+      1200
+     ]
+    ],
+    "bTrack": [
+     [
+      17,
+      1200
+     ]
+    ]
+   },
+   {
+    "a": {
+     "src": "ls_StableRonaldo_03-13-00_1428_translation.mp4",
+     "t": 2.05,
+     "x": 1080,
+     "z": 1.8,
+     "y": 360
+    },
+    "b": {
+     "src": "ls_StableRonaldo_03-13-00_1428_translation.mp4",
+     "t": 2.05,
+     "x": 1080,
+     "z": 1.0
+    },
+    "dur": 134,
+    "audio": "a",
+    "words": [
+     {
+      "w": "fast",
+      "s": 1,
+      "e": 12
+     },
+     {
+      "w": "that",
+      "s": 12,
+      "e": 19
+     },
+     {
+      "w": "translates",
+      "s": 19,
+      "e": 33,
+      "c": "#3BE83B"
+     },
+     {
+      "w": "like",
+      "s": 33,
+      "e": 52
+     },
+     {
+      "w": "wait",
+      "s": 52,
+      "e": 95,
+      "c": "#FFE14A"
+     },
+     {
+      "w": "that",
+      "s": 95,
+      "e": 101
+     },
+     {
+      "w": "is",
+      "s": 101,
+      "e": 107
+     },
+     {
+      "w": "actually",
+      "s": 104,
+      "e": 116
+     },
+     {
+      "w": "so",
+      "s": 116,
+      "e": 123
+     },
+     {
+      "w": "cool",
+      "s": 123,
+      "e": 132,
+      "c": "#2EE8F2"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "punch",
+      "at": 52
+     },
+     {
+      "kind": "sfx",
+      "at": 52,
+      "file": "r_huh.mp3",
+      "v": 0.3
+     },
+     {
+      "kind": "punch",
+      "at": 123
+     }
+    ]
+   },
+   {
+    "a": {
+     "src": "ls_StableRonaldo_03-13-00_1428_translation.mp4",
+     "t": 9.6,
+     "x": 1200,
+     "z": 1.8,
+     "y": 330
+    },
+    "b": {
+     "src": "ls_StableRonaldo_03-13-00_1428_translation.mp4",
+     "t": 9.6,
+     "x": 1200,
+     "z": 1.0
+    },
+    "dur": 35,
+    "audio": "a",
+    "words": [
+     {
+      "w": "Deadass,",
+      "s": 4,
+      "e": 14
+     },
+     {
+      "w": "that",
+      "s": 18,
+      "e": 24
+     },
+     {
+      "w": "is",
+      "s": 22,
+      "e": 28
+     },
+     {
+      "w": "insane.",
+      "s": 25,
+      "e": 36,
+      "c": "#FF2A2A"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "tint",
+      "at": 0,
+      "color": "#FFE14A"
+     },
+     {
+      "kind": "punch",
+      "at": 25
+     },
+     {
+      "kind": "emoji",
+      "at": 25,
+      "file": "e_skull.png",
+      "x": 820,
+      "y": 1380,
+      "size": 200
+     },
+     {
+      "kind": "sfx",
+      "at": 25,
+      "file": "r_fah.mp3",
+      "v": 0.3
+     }
+    ]
+   },
+   {
+    "a": {
+     "src": "ls_StableRonaldo_03-13-00_1428_translation.mp4",
+     "t": 10.9,
+     "x": 1260,
+     "z": 1.8,
+     "y": 330
+    },
+    "b": {
+     "src": "ls_StableRonaldo_03-13-00_1428_translation.mp4",
+     "t": 10.9,
+     "x": 1260,
+     "z": 1.0
+    },
+    "dur": 108,
+    "audio": "a",
+    "words": [
+     {
+      "w": "Yo,",
+      "s": 2,
+      "e": 14
+     },
+     {
+      "w": "this",
+      "s": 16,
+      "e": 22
+     },
+     {
+      "w": "could",
+      "s": 19,
+      "e": 25
+     },
+     {
+      "w": "be",
+      "s": 23,
+      "e": 29
+     },
+     {
+      "w": "so",
+      "s": 26,
+      "e": 37
+     },
+     {
+      "w": "good",
+      "s": 37,
+      "e": 44
+     },
+     {
+      "w": "for",
+      "s": 44,
+      "e": 50
+     },
+     {
+      "w": "someone",
+      "s": 50,
+      "e": 59
+     },
+     {
+      "w": "like",
+      "s": 59,
+      "e": 65
+     },
+     {
+      "w": "trying",
+      "s": 65,
+      "e": 75
+     },
+     {
+      "w": "to",
+      "s": 75,
+      "e": 81
+     },
+     {
+      "w": "learn",
+      "s": 81,
+      "e": 88,
+      "c": "#3BE83B"
+     },
+     {
+      "w": "new",
+      "s": 88,
+      "e": 95,
+      "c": "#3BE83B"
+     },
+     {
+      "w": "languages",
+      "s": 95,
+      "e": 110,
+      "c": "#2EE8F2"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "punch",
+      "at": 81
+     },
+     {
+      "kind": "sfx",
+      "at": 81,
+      "file": "r_correct.mp3",
+      "v": 0.3
+     }
+    ],
+    "aTrack": [
+     [
+      63,
+      1320
+     ]
+    ],
+    "bTrack": [
+     [
+      63,
+      1320
+     ]
+    ]
+   },
+   {
+    "a": {
+     "src": "ls_StableRonaldo_03-13-00_1428_translation.mp4",
+     "t": 19.1,
+     "x": 1080,
+     "z": 1.8,
+     "y": 360
+    },
+    "b": {
+     "src": "ls_StableRonaldo_03-13-00_1428_translation.mp4",
+     "t": 19.1,
+     "x": 1080,
+     "z": 1.0
+    },
+    "dur": 39,
+    "audio": "a",
+    "words": [
+     {
+      "w": "Oh",
+      "s": 4,
+      "e": 22
+     },
+     {
+      "w": "my",
+      "s": 22,
+      "e": 28
+     },
+     {
+      "w": "god",
+      "s": 26,
+      "e": 44,
+      "c": "#FF3BD4"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "tint",
+      "at": 0,
+      "color": "#3BE83B"
+     },
+     {
+      "kind": "punch",
+      "at": 26
+     },
+     {
+      "kind": "emoji",
+      "at": 26,
+      "file": "e_laugh.png",
+      "x": 820,
+      "y": 1380,
+      "size": 200
+     }
+    ],
+    "aTrack": [
+     [
+      27,
+      1140
+     ]
+    ],
+    "bTrack": [
+     [
+      27,
+      1140
+     ]
+    ]
+   }
+  ],
+  "music": [
+   "goodbye.mp3",
+   0.12
+  ],
+  "end": {
+   "img": "ls_rsfast_end.jpg",
+   "x": 1230,
+   "ax": 335,
+   "ay": 720,
+   "ex": 880,
+   "ey": 490,
+   "rot": 0
+  }
+ },
+ "rsacc": {
+  "top": "Gentle Monster's intelligent eyewear reads the room. literally.",
+  "scenes": [
+   {
+    "a": {
+     "src": "ls_StableRonaldo_03-05-15_1420_gemini.mp4",
+     "t": 16.85,
+     "x": 1100,
+     "z": 1.7,
+     "y": 330
+    },
+    "b": {
+     "src": "ls_StableRonaldo_03-05-15_1420_gemini.mp4",
+     "t": 16.85,
+     "x": 1100,
+     "z": 1.0
+    },
+    "dur": 78,
+    "audio": "a",
+    "words": [
+     {
+      "w": "This",
+      "s": 0,
+      "e": 24
+     },
+     {
+      "w": "is",
+      "s": 24,
+      "e": 30
+     },
+     {
+      "w": "too",
+      "s": 28,
+      "e": 34
+     },
+     {
+      "w": "smart.",
+      "s": 33,
+      "e": 42,
+      "c": "#FFE14A"
+     },
+     {
+      "w": "This",
+      "s": 43,
+      "e": 49
+     },
+     {
+      "w": "is",
+      "s": 48,
+      "e": 54
+     },
+     {
+      "w": "too",
+      "s": 52,
+      "e": 58
+     },
+     {
+      "w": "intelligent.",
+      "s": 57,
+      "e": 72,
+      "c": "#3BE83B"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "tint",
+      "at": 0,
+      "color": "#FF3030"
+     },
+     {
+      "kind": "punch",
+      "at": 33
+     },
+     {
+      "kind": "punch",
+      "at": 57
+     },
+     {
+      "kind": "sfx",
+      "at": 57,
+      "file": "r_wow.mp3",
+      "v": 0.3
+     }
+    ],
+    "aTrack": [
+     [
+      34,
+      1020
+     ]
+    ],
+    "bTrack": [
+     [
+      34,
+      1020
+     ]
+    ]
+   },
+   {
+    "a": {
+     "src": "ls_StableRonaldo_03-05-15_1420_gemini.mp4",
+     "t": 2.1,
+     "x": 960,
+     "z": 1.7,
+     "y": 330
+    },
+    "b": {
+     "src": "ls_StableRonaldo_03-05-15_1420_gemini.mp4",
+     "t": 2.1,
+     "x": 960,
+     "z": 1.0
+    },
+    "dur": 64,
+    "audio": "a",
+    "words": [
+     {
+      "w": "This",
+      "s": 4,
+      "e": 19
+     },
+     {
+      "w": "is",
+      "s": 19,
+      "e": 31
+     },
+     {
+      "w": "like",
+      "s": 31,
+      "e": 37
+     },
+     {
+      "w": "way",
+      "s": 34,
+      "e": 43
+     },
+     {
+      "w": "too",
+      "s": 43,
+      "e": 50
+     },
+     {
+      "w": "accurate",
+      "s": 50,
+      "e": 67,
+      "c": "#FF2A2A"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "punch",
+      "at": 50
+     },
+     {
+      "kind": "sfx",
+      "at": 50,
+      "file": "r_huh.mp3",
+      "v": 0.3
+     }
+    ]
+   },
+   {
+    "a": {
+     "src": "ls_StableRonaldo_03-05-15_1420_gemini.mp4",
+     "t": 9.0,
+     "x": 1500,
+     "z": 1.3,
+     "y": 400
+    },
+    "b": {
+     "src": "ls_StableRonaldo_03-05-15_1420_gemini.mp4",
+     "t": 9.0,
+     "x": 1300,
+     "z": 1.0
+    },
+    "dur": 115,
+    "audio": "a",
+    "words": [
+     {
+      "w": "it",
+      "s": 2,
+      "e": 8
+     },
+     {
+      "w": "told",
+      "s": 5,
+      "e": 11
+     },
+     {
+      "w": "me",
+      "s": 10,
+      "e": 16
+     },
+     {
+      "w": "the",
+      "s": 13,
+      "e": 19
+     },
+     {
+      "w": "strings",
+      "s": 17,
+      "e": 28,
+      "c": "#2EE8F2"
+     },
+     {
+      "w": "were",
+      "s": 28,
+      "e": 34
+     },
+     {
+      "w": "attached",
+      "s": 33,
+      "e": 40,
+      "c": "#2EE8F2"
+     },
+     {
+      "w": "and",
+      "s": 40,
+      "e": 48
+     },
+     {
+      "w": "then",
+      "s": 48,
+      "e": 54
+     },
+     {
+      "w": "it",
+      "s": 52,
+      "e": 58
+     },
+     {
+      "w": "noticed",
+      "s": 56,
+      "e": 66
+     },
+     {
+      "w": "you",
+      "s": 66,
+      "e": 80
+     },
+     {
+      "w": "it",
+      "s": 80,
+      "e": 97
+     },
+     {
+      "w": "caught",
+      "s": 97,
+      "e": 105,
+      "c": "#FF2A2A"
+     },
+     {
+      "w": "you",
+      "s": 105,
+      "e": 116
+     }
+    ],
+    "fx": [
+     {
+      "kind": "tint",
+      "at": 97,
+      "color": "#FFE14A"
+     },
+     {
+      "kind": "punch",
+      "at": 97
+     },
+     {
+      "kind": "emoji",
+      "at": 97,
+      "file": "e_skull.png",
+      "x": 820,
+      "y": 1380,
+      "size": 200
+     },
+     {
+      "kind": "sfx",
+      "at": 97,
+      "file": "r_fah.mp3",
+      "v": 0.3
+     }
+    ],
+    "aTrack": [
+     [
+      60,
+      1080
+     ]
+    ],
+    "bTrack": [
+     [
+      60,
+      1080
+     ]
+    ]
+   },
+   {
+    "a": {
+     "src": "ls_StableRonaldo_03-05-15_1420_gemini.mp4",
+     "t": 19.5,
+     "x": 1080,
+     "z": 1.4,
+     "y": 330
+    },
+    "b": {
+     "src": "ls_StableRonaldo_03-05-15_1420_gemini.mp4",
+     "t": 19.5,
+     "x": 1080,
+     "z": 1.0
+    },
+    "dur": 51,
+    "audio": "a",
+    "words": [
+     {
+      "w": "This",
+      "s": 2,
+      "e": 17
+     },
+     {
+      "w": "is",
+      "s": 17,
+      "e": 23
+     },
+     {
+      "w": "crazy.",
+      "s": 22,
+      "e": 31,
+      "c": "#FF3BD4"
+     },
+     {
+      "w": "Wow.",
+      "s": 41,
+      "e": 56,
+      "c": "#3BE83B"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "tint",
+      "at": 0,
+      "color": "#3BE83B"
+     },
+     {
+      "kind": "punch",
+      "at": 41
+     }
+    ]
+   }
+  ],
+  "music": [
+   "goodbye.mp3",
+   0.12
+  ],
+  "end": {
+   "img": "ls_rsacc_end.jpg",
+   "x": 690,
+   "ax": 335,
+   "ay": 400,
+   "ex": 870,
+   "ey": 640,
+   "rot": 0
+  }
+ },
+ "lsfrench": {
+  "top": "Gentle Monster's intelligent eyewear heard French and translated it live",
+  "scenes": [
+   {
+    "a": {
+     "src": "ls_Lacy_02-42-03_1422_translation.mp4",
+     "t": 11.85,
+     "x": 600,
+     "z": 1.6,
+     "y": 360
+    },
+    "b": {
+     "src": "ls_Lacy_02-42-03_1422_translation.mp4",
+     "t": 11.85,
+     "x": 600,
+     "z": 1.0
+    },
+    "dur": 27,
+    "audio": "a",
+    "words": [
+     {
+      "w": "I",
+      "s": 2,
+      "e": 8
+     },
+     {
+      "w": "also",
+      "s": 2,
+      "e": 8,
+      "c": "#FFE14A"
+     },
+     {
+      "w": "speak",
+      "s": 8,
+      "e": 17
+     },
+     {
+      "w": "English.",
+      "s": 17,
+      "e": 27,
+      "c": "#FF2A2A"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "tint",
+      "at": 0,
+      "color": "#FF3030"
+     },
+     {
+      "kind": "punch",
+      "at": 17
+     },
+     {
+      "kind": "sfx",
+      "at": 0,
+      "file": "r_wow.mp3",
+      "v": 0.3
+     }
+    ],
+    "aTrack": [
+     [
+      5,
+      520
+     ]
+    ],
+    "bTrack": [
+     [
+      5,
+      520
+     ]
+    ]
+   },
+   {
+    "a": {
+     "src": "ls_Lacy_02-42-03_1422_translation.mp4",
+     "t": 6.5,
+     "x": 960,
+     "z": 1.5,
+     "y": 360
+    },
+    "b": {
+     "src": "ls_Lacy_02-42-03_1422_translation.mp4",
+     "t": 6.5,
+     "x": 960,
+     "z": 1.0
+    },
+    "dur": 78,
+    "audio": "a",
+    "words": [
+     {
+      "w": "You",
+      "s": 4,
+      "e": 10
+     },
+     {
+      "w": "speak",
+      "s": 8,
+      "e": 16
+     },
+     {
+      "w": "English!",
+      "s": 16,
+      "e": 49,
+      "c": "#FF2A2A"
+     },
+     {
+      "w": "I",
+      "s": 62,
+      "e": 68
+     },
+     {
+      "w": "speak",
+      "s": 66,
+      "e": 72
+     },
+     {
+      "w": "English.",
+      "s": 72,
+      "e": 83,
+      "c": "#FFE14A"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "punch",
+      "at": 16
+     },
+     {
+      "kind": "sfx",
+      "at": 16,
+      "file": "r_huh.mp3",
+      "v": 0.3
+     }
+    ],
+    "aTrack": [
+     [
+      45,
+      600
+     ],
+     [
+      75,
+      900
+     ]
+    ],
+    "bTrack": [
+     [
+      45,
+      600
+     ],
+     [
+      75,
+      900
+     ]
+    ]
+   },
+   {
+    "a": {
+     "src": "ls_Lacy_02-42-03_1422_translation.mp4",
+     "t": 9.8,
+     "x": 780,
+     "z": 1.5,
+     "y": 360
+    },
+    "b": {
+     "src": "ls_Lacy_02-42-03_1422_translation.mp4",
+     "t": 9.8,
+     "x": 780,
+     "z": 1.0
+    },
+    "dur": 87,
+    "audio": "a",
+    "words": [
+     {
+      "w": "You're",
+      "s": 2,
+      "e": 8
+     },
+     {
+      "w": "talking",
+      "s": 6,
+      "e": 13
+     },
+     {
+      "w": "to",
+      "s": 13,
+      "e": 19
+     },
+     {
+      "w": "me",
+      "s": 19,
+      "e": 25
+     },
+     {
+      "w": "in",
+      "s": 19,
+      "e": 32
+     },
+     {
+      "w": "French!",
+      "s": 32,
+      "e": 40,
+      "c": "#2EE8F2"
+     },
+     {
+      "w": "I",
+      "s": 64,
+      "e": 70
+     },
+     {
+      "w": "also",
+      "s": 64,
+      "e": 70,
+      "c": "#FFE14A"
+     },
+     {
+      "w": "speak",
+      "s": 70,
+      "e": 78
+     },
+     {
+      "w": "English.",
+      "s": 78,
+      "e": 89,
+      "c": "#FF2A2A"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "punch",
+      "at": 32
+     },
+     {
+      "kind": "tint",
+      "at": 64,
+      "color": "#FFE14A"
+     },
+     {
+      "kind": "emoji",
+      "at": 78,
+      "file": "e_laugh.png",
+      "x": 820,
+      "y": 1380,
+      "size": 200
+     },
+     {
+      "kind": "sfx",
+      "at": 78,
+      "file": "r_ayo.mp3",
+      "v": 0.3
+     }
+    ],
+    "aTrack": [
+     [
+      66,
+      520
+     ]
+    ],
+    "bTrack": [
+     [
+      66,
+      520
+     ]
+    ]
+   },
+   {
+    "a": {
+     "src": "ls_Lacy_02-42-03_1422_translation.mp4",
+     "t": 14.0,
+     "x": 520,
+     "z": 1.5,
+     "y": 360
+    },
+    "b": {
+     "src": "ls_Lacy_02-42-03_1422_translation.mp4",
+     "t": 14.0,
+     "x": 520,
+     "z": 1.0
+    },
+    "dur": 87,
+    "audio": "a",
+    "words": [
+     {
+      "w": "Crazy?",
+      "s": 4,
+      "e": 17,
+      "c": "#FF3BD4"
+     },
+     {
+      "w": "That's",
+      "s": 41,
+      "e": 48
+     },
+     {
+      "w": "really",
+      "s": 48,
+      "e": 56
+     },
+     {
+      "w": "crazy",
+      "s": 56,
+      "e": 68,
+      "c": "#FF3BD4"
+     },
+     {
+      "w": "to",
+      "s": 68,
+      "e": 74
+     },
+     {
+      "w": "think",
+      "s": 74,
+      "e": 80
+     },
+     {
+      "w": "about.",
+      "s": 77,
+      "e": 88
+     }
+    ],
+    "fx": [
+     {
+      "kind": "punch",
+      "at": 4
+     },
+     {
+      "kind": "tint",
+      "at": 48,
+      "color": "#3BE83B"
+     },
+     {
+      "kind": "sfx",
+      "at": 48,
+      "file": "r_wow.mp3",
+      "v": 0.3
+     }
+    ],
+    "aTrack": [
+     [
+      30,
+      1080
+     ],
+     [
+      60,
+      960
+     ]
+    ],
+    "bTrack": [
+     [
+      30,
+      1080
+     ],
+     [
+      60,
+      960
+     ]
+    ]
+   }
+  ],
+  "music": [
+   "goodbye.mp3",
+   0.12
+  ],
+  "end": {
+   "img": "ls_lsfrench_end.jpg",
+   "x": 960,
+   "ax": 335,
+   "ay": 693,
+   "ex": 880,
+   "ey": 463,
+   "rot": 0
+  }
+ },
+ "lschat": {
+  "top": "Gemini answering through Gentle Monster eyewear",
+  "scenes": [
+   {
+    "a": {
+     "src": "ls_Lacy_02-25-26_1405_gemini.mp4",
+     "t": 24.05,
+     "x": 960,
+     "z": 1.5,
+     "y": 360
+    },
+    "b": {
+     "src": "ls_Lacy_02-25-26_1405_gemini.mp4",
+     "t": 24.05,
+     "x": 960,
+     "z": 1.0
+    },
+    "dur": 40,
+    "audio": "a",
+    "words": [
+     {
+      "w": "You",
+      "s": 2,
+      "e": 13
+     },
+     {
+      "w": "guys",
+      "s": 13,
+      "e": 19
+     },
+     {
+      "w": "heard",
+      "s": 18,
+      "e": 24,
+      "c": "#3BE83B"
+     },
+     {
+      "w": "it,",
+      "s": 23,
+      "e": 29
+     },
+     {
+      "w": "chat?",
+      "s": 34,
+      "e": 40,
+      "c": "#FF2A2A"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "tint",
+      "at": 0,
+      "color": "#FF3030"
+     },
+     {
+      "kind": "punch",
+      "at": 34
+     },
+     {
+      "kind": "sfx",
+      "at": 0,
+      "file": "r_wow.mp3",
+      "v": 0.3
+     }
+    ]
+   },
+   {
+    "a": {
+     "src": "ls_Lacy_02-25-26_1405_gemini.mp4",
+     "t": 2.05,
+     "x": 840,
+     "z": 1.5,
+     "y": 300
+    },
+    "b": {
+     "src": "ls_Lacy_02-25-26_1405_gemini.mp4",
+     "t": 2.05,
+     "x": 840,
+     "z": 1.0
+    },
+    "dur": 147,
+    "audio": "a",
+    "words": [
+     {
+      "w": "Hey",
+      "s": 3,
+      "e": 44
+     },
+     {
+      "w": "Gemini,",
+      "s": 44,
+      "e": 52,
+      "c": "#3BE83B"
+     },
+     {
+      "w": "I'm",
+      "s": 71,
+      "e": 80
+     },
+     {
+      "w": "live",
+      "s": 80,
+      "e": 86
+     },
+     {
+      "w": "streaming",
+      "s": 85,
+      "e": 95
+     },
+     {
+      "w": "on",
+      "s": 95,
+      "e": 101
+     },
+     {
+      "w": "Twitch",
+      "s": 101,
+      "e": 107,
+      "c": "#FF3BD4"
+     },
+     {
+      "w": "right",
+      "s": 106,
+      "e": 112
+     },
+     {
+      "w": "now.",
+      "s": 112,
+      "e": 118
+     },
+     {
+      "w": "Can",
+      "s": 121,
+      "e": 127
+     },
+     {
+      "w": "you",
+      "s": 123,
+      "e": 129
+     },
+     {
+      "w": "say",
+      "s": 128,
+      "e": 134
+     },
+     {
+      "w": "hi",
+      "s": 132,
+      "e": 138,
+      "c": "#FFE14A"
+     },
+     {
+      "w": "to",
+      "s": 137,
+      "e": 143
+     },
+     {
+      "w": "my",
+      "s": 141,
+      "e": 147
+     },
+     {
+      "w": "chat?",
+      "s": 145,
+      "e": 152,
+      "c": "#FF2A2A"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "punch",
+      "at": 101
+     },
+     {
+      "kind": "punch",
+      "at": 132
+     },
+     {
+      "kind": "sfx",
+      "at": 132,
+      "file": "r_suspense.mp3",
+      "v": 0.3
+     }
+    ],
+    "aTrack": [
+     [
+      59,
+      1020
+     ],
+     [
+      88,
+      1150
+     ],
+     [
+      118,
+      1080
+     ]
+    ],
+    "bTrack": [
+     [
+      59,
+      1020
+     ],
+     [
+      88,
+      1150
+     ],
+     [
+      118,
+      1080
+     ]
+    ]
+   },
+   {
+    "a": {
+     "src": "ls_Lacy_02-25-26_1405_gemini.mp4",
+     "t": 18.95,
+     "x": 840,
+     "z": 1.5,
+     "y": 330
+    },
+    "b": {
+     "src": "ls_Lacy_02-25-26_1405_gemini.mp4",
+     "t": 18.95,
+     "x": 840,
+     "z": 1.0
+    },
+    "dur": 88,
+    "audio": "a",
+    "words": [
+     {
+      "w": "They're",
+      "s": 3,
+      "e": 14
+     },
+     {
+      "w": "saying",
+      "s": 14,
+      "e": 20
+     },
+     {
+      "w": "we",
+      "s": 19,
+      "e": 26
+     },
+     {
+      "w": "heard",
+      "s": 26,
+      "e": 33,
+      "c": "#3BE83B"
+     },
+     {
+      "w": "them.",
+      "s": 33,
+      "e": 41
+     },
+     {
+      "w": "They're",
+      "s": 74,
+      "e": 80
+     },
+     {
+      "w": "saying",
+      "s": 79,
+      "e": 85
+     },
+     {
+      "w": "hi.",
+      "s": 84,
+      "e": 97,
+      "c": "#FFE14A"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "tint",
+      "at": 26,
+      "color": "#3BE83B"
+     },
+     {
+      "kind": "punch",
+      "at": 84
+     },
+     {
+      "kind": "emoji",
+      "at": 84,
+      "file": "e_heart.png",
+      "x": 820,
+      "y": 1380,
+      "size": 200
+     },
+     {
+      "kind": "sfx",
+      "at": 84,
+      "file": "r_correct.mp3",
+      "v": 0.3
+     }
+    ]
+   },
+   {
+    "a": {
+     "src": "ls_Lacy_02-25-26_1405_gemini.mp4",
+     "t": 26.3,
+     "x": 800,
+     "z": 1.5,
+     "y": 360
+    },
+    "b": {
+     "src": "ls_Lacy_02-25-26_1405_gemini.mp4",
+     "t": 26.3,
+     "x": 800,
+     "z": 1.0
+    },
+    "dur": 27,
+    "audio": "a",
+    "words": [
+     {
+      "w": "That's",
+      "s": 2,
+      "e": 13
+     },
+     {
+      "w": "so",
+      "s": 13,
+      "e": 19
+     },
+     {
+      "w": "cool.",
+      "s": 17,
+      "e": 28,
+      "c": "#2EE8F2"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "punch",
+      "at": 17
+     },
+     {
+      "kind": "emoji",
+      "at": 17,
+      "file": "e_laugh.png",
+      "x": 820,
+      "y": 1380,
+      "size": 200
+     }
+    ]
+   }
+  ],
+  "music": [
+   "goodbye.mp3",
+   0.12
+  ],
+  "end": {
+   "img": "ls_lschat_end.jpg",
+   "x": 840,
+   "ax": 335,
+   "ay": 827,
+   "ex": 880,
+   "ey": 597,
+   "rot": 0
+  }
+ },
+ "rsnuts": {
+  "top": "no translator app needed with Gentle Monster's intelligent eyewear",
+  "scenes": [
+   {
+    "a": {
+     "src": "ls_StableRonaldo_02-53-13_1408_translation.mp4",
+     "t": 14.6,
+     "x": 960,
+     "z": 1.7,
+     "y": 360
+    },
+    "b": {
+     "src": "ls_StableRonaldo_02-53-13_1408_translation.mp4",
+     "t": 14.6,
+     "x": 960,
+     "z": 1.0
+    },
+    "dur": 35,
+    "audio": "a",
+    "words": [
+     {
+      "w": "That's",
+      "s": 3,
+      "e": 13
+     },
+     {
+      "w": "kind",
+      "s": 13,
+      "e": 19
+     },
+     {
+      "w": "of",
+      "s": 16,
+      "e": 22
+     },
+     {
+      "w": "nuts.",
+      "s": 21,
+      "e": 30,
+      "c": "#FF2A2A"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "tint",
+      "at": 0,
+      "color": "#FF3030"
+     },
+     {
+      "kind": "punch",
+      "at": 21
+     },
+     {
+      "kind": "sfx",
+      "at": 0,
+      "file": "r_wow.mp3",
+      "v": 0.3
+     }
+    ]
+   },
+   {
+    "a": {
+     "src": "ls_StableRonaldo_02-53-13_1408_translation.mp4",
+     "t": 1.2,
+     "x": 1020,
+     "z": 1.7,
+     "y": 360
+    },
+    "b": {
+     "src": "ls_StableRonaldo_02-53-13_1408_translation.mp4",
+     "t": 1.2,
+     "x": 1020,
+     "z": 1.0
+    },
+    "dur": 25,
+    "audio": "a",
+    "words": [
+     {
+      "w": "Oh",
+      "s": 3,
+      "e": 12
+     },
+     {
+      "w": "my",
+      "s": 12,
+      "e": 18
+     },
+     {
+      "w": "god.",
+      "s": 15,
+      "e": 28,
+      "c": "#FF3BD4"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "punch",
+      "at": 15
+     }
+    ]
+   },
+   {
+    "a": {
+     "src": "ls_StableRonaldo_02-53-13_1408_translation.mp4",
+     "t": 4.1,
+     "x": 960,
+     "z": 1.7,
+     "y": 360
+    },
+    "b": {
+     "src": "ls_StableRonaldo_02-53-13_1408_translation.mp4",
+     "t": 4.1,
+     "x": 960,
+     "z": 1.0
+    },
+    "dur": 93,
+    "audio": "a",
+    "words": [
+     {
+      "w": "Bro,",
+      "s": 3,
+      "e": 11
+     },
+     {
+      "w": "it's",
+      "s": 15,
+      "e": 21
+     },
+     {
+      "w": "like",
+      "s": 20,
+      "e": 26
+     },
+     {
+      "w": "speaking",
+      "s": 24,
+      "e": 32
+     },
+     {
+      "w": "every",
+      "s": 32,
+      "e": 46,
+      "c": "#FFE14A"
+     },
+     {
+      "w": "time",
+      "s": 46,
+      "e": 52
+     },
+     {
+      "w": "there's",
+      "s": 52,
+      "e": 58
+     },
+     {
+      "w": "a",
+      "s": 57,
+      "e": 63
+     },
+     {
+      "w": "language.",
+      "s": 60,
+      "e": 66,
+      "c": "#3BE83B"
+     },
+     {
+      "w": "It's",
+      "s": 72,
+      "e": 78
+     },
+     {
+      "w": "telling",
+      "s": 79,
+      "e": 87
+     },
+     {
+      "w": "me.",
+      "s": 87,
+      "e": 93
+     }
+    ],
+    "fx": [
+     {
+      "kind": "punch",
+      "at": 60
+     },
+     {
+      "kind": "sfx",
+      "at": 60,
+      "file": "r_huh.mp3",
+      "v": 0.3
+     }
+    ]
+   },
+   {
+    "a": {
+     "src": "ls_StableRonaldo_02-53-13_1408_translation.mp4",
+     "t": 7.6,
+     "x": 960,
+     "z": 1.7,
+     "y": 360
+    },
+    "b": {
+     "src": "ls_StableRonaldo_02-53-13_1408_translation.mp4",
+     "t": 7.6,
+     "x": 960,
+     "z": 1.0
+    },
+    "dur": 36,
+    "audio": "a",
+    "words": [
+     {
+      "w": "I",
+      "s": 2,
+      "e": 8
+     },
+     {
+      "w": "wish",
+      "s": 6,
+      "e": 12
+     },
+     {
+      "w": "the",
+      "s": 10,
+      "e": 20
+     },
+     {
+      "w": "chat",
+      "s": 20,
+      "e": 25,
+      "c": "#2EE8F2"
+     },
+     {
+      "w": "could",
+      "s": 20,
+      "e": 26
+     },
+     {
+      "w": "hear",
+      "s": 25,
+      "e": 31,
+      "c": "#2EE8F2"
+     },
+     {
+      "w": "this.",
+      "s": 29,
+      "e": 40
+     }
+    ],
+    "fx": [
+     {
+      "kind": "tint",
+      "at": 20,
+      "color": "#FFE14A"
+     }
+    ]
+   },
+   {
+    "a": {
+     "src": "ls_StableRonaldo_02-53-13_1408_translation.mp4",
+     "t": 10.1,
+     "x": 1080,
+     "z": 1.7,
+     "y": 360
+    },
+    "b": {
+     "src": "ls_StableRonaldo_02-53-13_1408_translation.mp4",
+     "t": 10.1,
+     "x": 1080,
+     "z": 1.0
+    },
+    "dur": 125,
+    "audio": "a",
+    "words": [
+     {
+      "w": "Dude,",
+      "s": 2,
+      "e": 8
+     },
+     {
+      "w": "it's",
+      "s": 12,
+      "e": 20
+     },
+     {
+      "w": "doing",
+      "s": 20,
+      "e": 39,
+      "c": "#3BE83B"
+     },
+     {
+      "w": "it",
+      "s": 39,
+      "e": 51
+     },
+     {
+      "w": "as",
+      "s": 51,
+      "e": 68
+     },
+     {
+      "w": "it",
+      "s": 68,
+      "e": 104
+     },
+     {
+      "w": "says",
+      "s": 104,
+      "e": 113,
+      "c": "#FF2A2A"
+     },
+     {
+      "w": "it.",
+      "s": 113,
+      "e": 122
+     }
+    ],
+    "fx": [
+     {
+      "kind": "punch",
+      "at": 20
+     },
+     {
+      "kind": "punch",
+      "at": 104
+     },
+     {
+      "kind": "tint",
+      "at": 104,
+      "color": "#3BE83B"
+     },
+     {
+      "kind": "emoji",
+      "at": 104,
+      "file": "e_skull.png",
+      "x": 820,
+      "y": 1380,
+      "size": 200
+     },
+     {
+      "kind": "sfx",
+      "at": 104,
+      "file": "r_correct.mp3",
+      "v": 0.3
+     }
+    ],
+    "aTrack": [
+     [
+      57,
+      960
+     ],
+     [
+      87,
+      1080
+     ],
+     [
+      117,
+      960
+     ]
+    ],
+    "bTrack": [
+     [
+      57,
+      960
+     ],
+     [
+      87,
+      1080
+     ],
+     [
+      117,
+      960
+     ]
+    ]
+   },
+   {
+    "a": {
+     "src": "ls_StableRonaldo_02-53-13_1408_translation.mp4",
+     "t": 14.6,
+     "x": 960,
+     "z": 1.9,
+     "y": 360
+    },
+    "b": {
+     "src": "ls_StableRonaldo_02-53-13_1408_translation.mp4",
+     "t": 14.6,
+     "x": 960,
+     "z": 1.1
+    },
+    "dur": 35,
+    "audio": "a",
+    "words": [
+     {
+      "w": "That's",
+      "s": 3,
+      "e": 13
+     },
+     {
+      "w": "kind",
+      "s": 13,
+      "e": 19
+     },
+     {
+      "w": "of",
+      "s": 16,
+      "e": 22
+     },
+     {
+      "w": "nuts.",
+      "s": 21,
+      "e": 30,
+      "c": "#FF2A2A"
+     }
+    ],
+    "fx": [
+     {
+      "kind": "punch",
+      "at": 21
+     },
+     {
+      "kind": "emoji",
+      "at": 21,
+      "file": "e_laugh.png",
+      "x": 820,
+      "y": 1380,
+      "size": 200
+     }
+    ]
+   }
+  ],
+  "music": [
+   "goodbye.mp3",
+   0.12
+  ],
+  "end": {
+   "img": "ls_rsnuts_end.jpg",
+   "x": 930,
+   "ax": 335,
+   "ay": 853,
+   "ex": 880,
+   "ey": 620,
+   "rot": 0
+  }
  }
 }

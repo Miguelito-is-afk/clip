@@ -480,3 +480,120 @@ Now the experience is in Los Angeles, and the Coreboys got to test it live: Gemi
 
 #GentleMonster #IntelligentEyewear #Gemini #Coreboys #fyp #viral
 ```
+
+> From here on: YouTube title box = on-screen line (under 100 characters). YouTube description = ONE long caption + tags (brief: pick one caption).
+
+## 21. Ronaldo: "so fast, it caught everything" (`viral-short/out/rsfast_final.mp4`)
+
+**TikTok caption**
+```
+Ronaldo got to experience Gentle Monster Intelligent Eyewear firsthand. Discover the collection at gentlemonster.com.
+
+#GentleMonster #IntelligentEyewear #Gemini #Coreboys #fyp
+```
+
+**YouTube Shorts title**
+```
+the translation on Gentle Monster's intelligent eyewear is crazy
+```
+
+**YouTube description**
+```
+Gentle Monster x Google
+Gentle Monster brings the design. Google brings Gemini. Together they made intelligent eyewear that feels like neither a gadget nor a compromise.
+The collection pairs Gentle Monster’s sculptural frames with Gemini features like live translation and answers about what you’re looking at, built for people who care how their eyewear looks.
+
+#GentleMonster #IntelligentEyewear #Gemini #Coreboys #fyp #viral
+```
+
+## 22. Ronaldo: "way too accurate" (`viral-short/out/rsacc_final.mp4`)
+
+**TikTok caption**
+```
+Ronaldo testing out some of the features on the new Gentle Monster Intelligent Eyewear. Find them at gentlemonster.com.
+
+#GentleMonster #IntelligentEyewear #Gemini #Coreboys #fyp
+```
+
+**YouTube Shorts title**
+```
+Gentle Monster's intelligent eyewear reads the room. literally.
+```
+
+**YouTube description**
+```
+It’s Not Just a Pair of Frames
+From the outside, Gentle Monster’s intelligent eyewear looks like the brand’s signature frames. On the inside, it’s running Gemini.
+That means live translation, answers about what you’re looking at and spoken notifications, all from eyewear designed by one of the most creative brands in the world.
+
+#GentleMonster #IntelligentEyewear #Gemini #Coreboys #fyp #viral
+```
+
+## 23. Lacy: "you speak English!" (`viral-short/out/lsfrench_final.mp4`)
+
+**TikTok caption**
+```
+Lacy got his hands on the new Gentle Monster Intelligent Eyewear. Shop now at gentlemonster.com.
+
+#GentleMonster #IntelligentEyewear #Gemini #Coreboys #fyp
+```
+
+**YouTube Shorts title**
+```
+Gentle Monster's intelligent eyewear heard French and translated it live
+```
+
+**YouTube description**
+```
+Gentle Monster Design, Powered by Gemini
+Gentle Monster brought its signature design to intelligent eyewear, made with Google and powered by Gemini. Live translation and hands-free help, in frames you’d actually want to wear.
+The collection spans 16 designs, so the tech fits into eyewear people already love instead of the other way around.
+
+#GentleMonster #IntelligentEyewear #Gemini #Coreboys #fyp #viral
+```
+
+## 24. Lacy: Gemini says hi to chat (`viral-short/out/lschat_final.mp4`)
+
+**TikTok caption**
+```
+Just Lacy having some fun with Gentle Monster Intelligent Eyewear. Get yours at gentlemonster.com.
+
+#GentleMonster #IntelligentEyewear #Gemini #Coreboys #fyp
+```
+
+**YouTube Shorts title**
+```
+Gemini answering through Gentle Monster eyewear
+```
+
+**YouTube description**
+```
+Keep Your Phone in Your Pocket
+Gentle Monster’s intelligent eyewear is designed for the moments when pulling out your phone gets in the way.
+Gemini reads out notifications and message summaries, answers questions about what you’re looking at, and translates conversations live, all through a pair of Gentle Monster frames.
+
+#GentleMonster #IntelligentEyewear #Gemini #Coreboys #fyp #viral
+```
+
+## 25. Ronaldo: "it's doing it as it says it" (`viral-short/out/rsnuts_final.mp4`)
+
+**TikTok caption**
+```
+Ronaldo trying out Gentle Monster Intelligent Eyewear for himself. Available now at gentlemonster.com.
+
+#GentleMonster #IntelligentEyewear #Gemini #Coreboys #fyp
+```
+
+**YouTube Shorts title**
+```
+no translator app needed with Gentle Monster's intelligent eyewear
+```
+
+**YouTube description**
+```
+Inside Gentle Monster’s New LA Store
+Gentle Monster’s new store in Los Angeles is built around its intelligent eyewear collection, a place to try the frames and see what Gemini can do in person.
+The Coreboys went live from inside, testing the eyewear, talking to Gemini and trying live translation, and their reactions say more than any product page could.
+
+#GentleMonster #IntelligentEyewear #Gemini #Coreboys #fyp #viral
+```
