@@ -201,7 +201,13 @@ def main(ids):
         e = c['end']
         img = f"ls_{k}_end.jpg"
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', str(e['img'][1]), '-i', os.path.join(FOOT, e['img'][0] + '.mp4'), '-frames:v', '1', '-q:v', '2', os.path.join(PUB, img)], check=True)
-        gen[k] = dict(top=c['top'], scenes=scenes, music=list(c['music']),
+        trk = json.load(open(os.path.join(ROOT, 'split_track.json'))).get(k) if os.path.exists(os.path.join(ROOT, 'split_track.json')) else None
+        if trk and c.get('single', True):  # single screen: face-tracked aim (haar every 0.5 s, smoothed)
+            for sc, t in zip(scenes, trk):
+                sc['a']['x'] = t[0][1]
+                sc['aTrack'] = t[1:] or None
+                if not sc['aTrack']: sc.pop('aTrack')
+        gen[k] = dict(top=c['top'], scenes=scenes, music=list(c['music']), single=c.get('single', True),
                       end=dict(img=img, x=e['x'], ax=e['ax'], ay=e['ay'], ex=e['ex'], ey=e['ey'], rot=e['rot']))
         print(k, round(sum(s['dur'] for s in scenes) / FPS, 1), 's +2.2 end |', ' / '.join(' '.join(w['w'] for w in s['words']) for s in scenes))
     json.dump(gen, open(p, 'w'), indent=1)

@@ -15,7 +15,7 @@ type View = {src: string; t: number; x: number; y?: number; z?: number};
 type Word = {w: string; s: number; e: number; c?: string};
 type Fx = {at: number; kind: 'tint' | 'flash' | 'punch' | 'circle' | 'sfx' | 'emoji'; color?: string; file?: string; v?: number; x?: number; y?: number; r?: number; dur?: number; size?: number};
 type Scene = {a: View; b: View; dur: number; audio: 'a' | 'b'; words: Word[]; fx?: Fx[]; aTrack?: [number, number][]; bTrack?: [number, number][]};
-type Edit = {top: string; scenes: Scene[]; end: {img: string; x: number; y?: number; ax: number; ay: number; ex: number; ey: number; rot?: number}; music?: [string, number]; endSfx?: string};
+type Edit = {top: string; scenes: Scene[]; end: {img: string; x: number; y?: number; ax: number; ay: number; ex: number; ey: number; rot?: number}; music?: [string, number]; endSfx?: string; single?: boolean};
 const EDITS = GEN as unknown as Record<string, Edit>;
 export const SPLIT_IDS = Object.keys(EDITS);
 const WHIP = 9, END = 66;
@@ -23,25 +23,25 @@ export const splitFrames = (id: string) => EDITS[id].scenes.reduce((n, s) => n +
 
 const PAL = ['#3BE83B', '#FFFFFF', '#FF2A2A', '#FFE14A', '#FF3BD4', '#2EE8F2'];
 
-const Half: React.FC<{v: View; top: number; f: number; track?: [number, number][]; muted: boolean}> = ({v, top, f, track, muted}) => {
+const Half: React.FC<{v: View; top: number; f: number; track?: [number, number][]; muted: boolean; h?: number; zz?: number}> = ({v, top, f, track, muted, h = HALF, zz}) => {
   let x = v.x;
   if (track) for (const [t, tx] of track) if (f >= t) x = tx;
-  const z = v.z ?? 1, S = (HALF / 1080) * z * 1.0, W = 1920 * S, H = 1080 * S;
+  const z = zz ?? v.z ?? 1, S = (h / 1080) * z, W = 1920 * S, H = 1080 * S;
   const left = Math.min(0, Math.max(1080 - W, 540 - x * S));
-  const tp = Math.min(0, Math.max(HALF - H, HALF / 2 - (v.y ?? 540) * S));
-  return <div style={{position: 'absolute', top, left: 0, width: 1080, height: HALF, overflow: 'hidden', background: '#000'}}>
+  const tp = Math.min(0, Math.max(h - H, h / 2 - (h === 1920 ? 540 : v.y ?? 540) * S));
+  return <div style={{position: 'absolute', top, left: 0, width: 1080, height: h, overflow: 'hidden', background: '#000'}}>
     <OffthreadVideo src={staticFile(v.src)} muted={muted} startFrom={Math.round(v.t * 30)} style={{position: 'absolute', left, top: tp, width: W, height: H}} />
   </div>;
 };
 
-const Caption: React.FC<{words: Word[]; f: number; ci: number}> = ({words, f, ci}) => {
+const Caption: React.FC<{words: Word[]; f: number; ci: number; y?: number}> = ({words, f, ci, y = MID}) => {
   // chunks of up to 3 words; a chunk shows from its first word until the next chunk starts
   const chunks: Word[][] = [];
   words.forEach((w, i) => { if (i % 3 === 0) chunks.push([]); chunks[chunks.length - 1].push(w); });
   const k = chunks.findIndex((c, i) => f >= c[0].s && (i === chunks.length - 1 ? f < c[c.length - 1].e + 12 : f < chunks[i + 1][0].s));
   if (k < 0) return null;
   const base = PAL[(ci + k) % PAL.length];
-  return <div style={{position: 'absolute', top: MID - 46, left: 30, width: 1020, textAlign: 'center', fontFamily: 'Montserrat', fontWeight: 800, fontStyle: 'italic', fontSize: 66, lineHeight: '78px', textTransform: 'uppercase', letterSpacing: '0.01em'}}>
+  return <div style={{position: 'absolute', top: y - 46, left: 30, width: 1020, textAlign: 'center', fontFamily: 'Montserrat', fontWeight: 800, fontStyle: 'italic', fontSize: 66, lineHeight: '78px', textTransform: 'uppercase', letterSpacing: '0.01em'}}>
     {chunks[k].filter((w) => f >= w.s).map((w, j) => {
       const col = w.c ?? base, p = interpolate(f - w.s, [0, 3, 6], [1.45, 0.94, 1], clamp);
       return <span key={j} style={{display: 'inline-block', margin: '0 9px', color: col, transform: `scale(${p}) skewX(-6deg)`, WebkitTextStroke: '10px #000', paintOrder: 'stroke fill', textShadow: `0 0 16px ${col}, 0 0 4px ${col}, 0 5px 10px rgba(0,0,0,0.9)`}}>{w.w}</span>;
@@ -82,18 +82,20 @@ export const Split: React.FC<{edit: string}> = ({edit}) => {
   return <AbsoluteFill style={{background: '#000'}}>
     {!ending && <AbsoluteFill style={{transform: `scale(${punch * (1 + wk * 0.7)}) rotate(${wk * 28}deg)`, filter: wk > 0 ? `blur(${wk * 16}px)` : undefined}}>
       {e.scenes.map((s, i) => <Sequence key={i} from={starts[i]} durationInFrames={s.dur}>
+        {e.single ? <Half v={s.a} top={0} f={f - starts[i]} track={s.aTrack} muted={false} h={1920} zz={1} /> : <>
         <Half v={s.a} top={0} f={f - starts[i]} track={s.aTrack} muted={s.audio !== 'a'} />
         <Half v={s.b} top={MID + GAP / 2} f={f - starts[i]} track={s.bTrack} muted={s.audio !== 'b'} />
+        </>}
       </Sequence>)}
-      <div style={{position: 'absolute', top: MID - GAP / 2, left: 0, width: 1080, height: GAP, background: '#fff', boxShadow: '0 0 14px 3px rgba(255,255,255,0.9)'}} />
+      {!e.single && <div style={{position: 'absolute', top: MID - GAP / 2, left: 0, width: 1080, height: GAP, background: '#fff', boxShadow: '0 0 14px 3px rgba(255,255,255,0.9)'}} />}
       {fx.filter((x) => x.kind === 'circle' && lf >= x.at && lf < x.at + (x.dur ?? 30)).map((x, j) => <Ring key={j} x={x.x!} y={x.y!} r={x.r ?? 120} f={lf - x.at} />)}
-      {fx.filter((x) => x.kind === 'emoji' && lf >= x.at && lf < x.at + (x.dur ?? 26)).map((x, j) => <Img key={j} src={staticFile(`res/${x.file}`)} style={{position: 'absolute', left: x.x! - (x.size ?? 200) / 2, top: x.y! - (x.size ?? 200) / 2, width: x.size ?? 200, transform: `scale(${interpolate(lf - x.at, [0, 4, 7], [0.3, 1.2, 1], clamp)})`}} />)}
+      {fx.filter((x) => x.kind === 'emoji' && lf >= x.at && lf < x.at + (x.dur ?? 26)).map((x, j) => <Img key={j} src={staticFile(`res/${x.file}`)} style={{position: 'absolute', left: x.x! - (x.size ?? 200) / 2, top: (e.single ? x.y! - 380 : x.y!) - (x.size ?? 200) / 2, width: x.size ?? 200, transform: `scale(${interpolate(lf - x.at, [0, 4, 7], [0.3, 1.2, 1], clamp)})`}} />)}
     </AbsoluteFill>}
     {/* colour tint flashes: hold 4 frames, fade over 8 */}
     {!ending && fx.filter((x) => x.kind === 'tint' && lf >= x.at && lf < x.at + 12).map((x, j) => <AbsoluteFill key={j} style={{background: x.color, mixBlendMode: 'multiply', opacity: interpolate(lf - x.at, [0, 4, 12], [0.85, 0.75, 0], clamp)}} />)}
     {!ending && (lf < 6 && si > 0 ? <AbsoluteFill style={{background: '#fff', opacity: interpolate(lf, [0, 6], [0.85, 0], clamp)}} /> : null)}
     {!ending && fx.filter((x) => x.kind === 'flash' && lf >= x.at && lf < x.at + 7).map((x, j) => <AbsoluteFill key={j} style={{background: '#fff', opacity: interpolate(lf - x.at, [0, 7], [0.9, 0], clamp)}} />)}
-    {!ending && wk === 0 && <Caption words={sc.words} f={lf} ci={si * 2} />}
+    {!ending && wk === 0 && <Caption words={sc.words} f={lf} ci={si * 2} y={e.single ? 1300 : MID} />}
     {/* ending: frozen frame, cooled + slow push-in, red arrow and crying emoji */}
     {ending && <AbsoluteFill>
       <AbsoluteFill style={{transform: `scale(${interpolate(ef, [0, 8, END], [1.6, 1.04, 1.1], clamp)}) rotate(${interpolate(ef, [0, 8], [-18, 0], clamp)}deg)`, filter: `blur(${interpolate(ef, [0, 8], [14, 0], clamp)}px) saturate(0.55) brightness(1.05) contrast(1.05)`}}>
