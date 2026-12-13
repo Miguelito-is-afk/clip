@@ -8,6 +8,10 @@ import {AbsoluteFill, Audio, Img, OffthreadVideo, Sequence, interpolate, staticF
 import GEN from './split.gen.json';
 
 loadFont({family: 'Montserrat', url: staticFile('res/Montserrat-Black.woff2'), weight: '800'});
+loadFont({family: 'LemonMilk', url: staticFile('res/LEMONMILK-Bold.otf'), weight: '700'});
+// Deadzzz (presets_used: vipfx texts / SE text_anim): Lemon Milk caps, 5 % spacing, same-colour neon glow, dark drop shadow, elastic pop 1.39 -> 1.
+const dzGlow = (c: string) => `0 0 3px ${c}, 0 0 10px ${c}, 0 0 22px ${c}, 4px 3px 5px rgba(0,0,0,0.7)`;
+const dzPop = (k: number) => interpolate(k, [0, 3, 6, 9], [1.39, 0.97, 1.03, 1], clamp);
 const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 const MID = 960, GAP = 6, HALF = MID - GAP / 2;  // each half is 1080 x 957
 
@@ -15,7 +19,7 @@ type View = {src: string; t: number; x: number; y?: number; z?: number};
 type Word = {w: string; s: number; e: number; c?: string};
 type Fx = {at: number; kind: 'tint' | 'flash' | 'punch' | 'circle' | 'sfx' | 'emoji'; color?: string; file?: string; v?: number; x?: number; y?: number; r?: number; dur?: number; size?: number};
 type Scene = {a: View; b: View; dur: number; audio: 'a' | 'b'; words: Word[]; fx?: Fx[]; aTrack?: [number, number][]; bTrack?: [number, number][]};
-type Edit = {top: string; scenes: Scene[]; end: {img: string; x: number; y?: number; ax: number; ay: number; ex: number; ey: number; rot?: number}; music?: [string, number]; endSfx?: string; single?: boolean};
+type Edit = {top: string; scenes: Scene[]; end: {img: string; x: number; y?: number; ax: number; ay: number; ex: number; ey: number; rot?: number}; music?: [string, number]; endSfx?: string; single?: boolean; style?: 'deadzzz'};
 const EDITS = GEN as unknown as Record<string, Edit>;
 export const SPLIT_IDS = Object.keys(EDITS);
 const WHIP = 9, END = 66;
@@ -34,13 +38,17 @@ const Half: React.FC<{v: View; top: number; f: number; track?: [number, number][
   </div>;
 };
 
-const Caption: React.FC<{words: Word[]; f: number; ci: number; y?: number}> = ({words, f, ci, y = MID}) => {
+const Caption: React.FC<{words: Word[]; f: number; ci: number; y?: number; dz?: boolean}> = ({words, f, ci, y = MID, dz}) => {
   // chunks of up to 3 words; a chunk shows from its first word until the next chunk starts
   const chunks: Word[][] = [];
   words.forEach((w, i) => { if (i % 3 === 0) chunks.push([]); chunks[chunks.length - 1].push(w); });
   const k = chunks.findIndex((c, i) => f >= c[0].s && (i === chunks.length - 1 ? f < c[c.length - 1].e + 12 : f < chunks[i + 1][0].s));
   if (k < 0) return null;
   const base = PAL[(ci + k) % PAL.length];
+  if (dz) return <div style={{position: 'absolute', top: y - 40, left: 40, width: 1000, textAlign: 'center', fontFamily: 'LemonMilk', fontWeight: 700, fontSize: 60, lineHeight: 1.2, letterSpacing: '0.05em', textTransform: 'uppercase'}}>
+    {chunks[k].filter((w) => f >= w.s).map((w, j) => { const kk = f - w.s, c = w.c ?? '#FFFFFF';
+      return <span key={j} style={{display: 'inline-block', margin: '0 0.22em', color: c, textShadow: dzGlow(c === '#FFFFFF' ? 'rgba(255,255,255,0.75)' : c), transform: `scale(${dzPop(kk)})`, opacity: Math.min(1, (kk + 1) / 2), filter: kk < 2 ? 'blur(2px)' : undefined}}>{w.w}</span>; })}
+  </div>;
   return <div style={{position: 'absolute', top: y - 46, left: 30, width: 1020, textAlign: 'center', fontFamily: 'Montserrat', fontWeight: 800, fontStyle: 'italic', fontSize: 66, lineHeight: '78px', textTransform: 'uppercase', letterSpacing: '0.01em'}}>
     {chunks[k].filter((w) => f >= w.s).map((w, j) => {
       const col = w.c ?? base, p = interpolate(f - w.s, [0, 3, 6], [1.45, 0.94, 1], clamp);
@@ -79,6 +87,7 @@ export const Split: React.FC<{edit: string}> = ({edit}) => {
   const wk = interpolate(f, [total - WHIP, total], [0, 1], clamp);
   const ending = f >= total;
   const ef = f - total;
+  const dz = e.style === 'deadzzz';
   return <AbsoluteFill style={{background: '#000'}}>
     {!ending && <AbsoluteFill style={{transform: `scale(${punch * (1 + wk * 0.7)}) rotate(${wk * 28}deg)`, filter: wk > 0 ? `blur(${wk * 16}px)` : undefined}}>
       {e.scenes.map((s, i) => <Sequence key={i} from={starts[i]} durationInFrames={s.dur}>
@@ -92,15 +101,15 @@ export const Split: React.FC<{edit: string}> = ({edit}) => {
       {fx.filter((x) => x.kind === 'emoji' && lf >= x.at && lf < x.at + (x.dur ?? 26)).map((x, j) => <Img key={j} src={staticFile(`res/${x.file}`)} style={{position: 'absolute', left: x.x! - (x.size ?? 200) / 2, top: (e.single ? x.y! - 380 : x.y!) - (x.size ?? 200) / 2, width: x.size ?? 200, transform: `scale(${interpolate(lf - x.at, [0, 4, 7], [0.3, 1.2, 1], clamp)})`}} />)}
     </AbsoluteFill>}
     {/* colour tint flashes: hold 4 frames, fade over 8 */}
-    {!ending && fx.filter((x) => x.kind === 'tint' && lf >= x.at && lf < x.at + 12).map((x, j) => <AbsoluteFill key={j} style={{background: x.color, mixBlendMode: 'multiply', opacity: interpolate(lf - x.at, [0, 4, 12], [0.85, 0.75, 0], clamp)}} />)}
+    {!ending && fx.filter((x) => x.kind === 'tint' && lf >= x.at && lf < x.at + 12).map((x, j) => dz ? (lf < x.at + 7 ? <AbsoluteFill key={j} style={{background: '#fff', opacity: interpolate(lf - x.at, [0, 7], [0.85, 0], clamp)}} /> : null) : <AbsoluteFill key={j} style={{background: x.color, mixBlendMode: 'multiply', opacity: interpolate(lf - x.at, [0, 4, 12], [0.85, 0.75, 0], clamp)}} />)}
     {!ending && (lf < 6 && si > 0 ? <AbsoluteFill style={{background: '#fff', opacity: interpolate(lf, [0, 6], [0.85, 0], clamp)}} /> : null)}
     {!ending && fx.filter((x) => x.kind === 'flash' && lf >= x.at && lf < x.at + 7).map((x, j) => <AbsoluteFill key={j} style={{background: '#fff', opacity: interpolate(lf - x.at, [0, 7], [0.9, 0], clamp)}} />)}
-    {!ending && wk === 0 && <Caption words={sc.words} f={lf} ci={si * 2} y={e.single ? 1300 : MID} />}
+    {!ending && wk === 0 && <Caption words={sc.words} f={lf} ci={si * 2} y={e.single ? 1300 : MID} dz={dz} />}
     {/* ending: frozen frame, cooled + slow push-in, red arrow and crying emoji */}
     {ending && <AbsoluteFill>
-      <AbsoluteFill style={{transform: `scale(${interpolate(ef, [0, 8, END], [1.6, 1.04, 1.1], clamp)}) rotate(${interpolate(ef, [0, 8], [-18, 0], clamp)}deg)`, filter: `blur(${interpolate(ef, [0, 8], [14, 0], clamp)}px) saturate(0.55) brightness(1.05) contrast(1.05)`}}>
+      <AbsoluteFill style={{transform: `scale(${interpolate(ef, [0, 8, END], [1.6, 1.04, 1.1], clamp)}) rotate(${interpolate(ef, [0, 8], [-18, 0], clamp)}deg)`, filter: dz ? `blur(${interpolate(ef, [0, 8], [14, 0], clamp)}px)` : `blur(${interpolate(ef, [0, 8], [14, 0], clamp)}px) saturate(0.55) brightness(1.05) contrast(1.05)`}}>
         <Img src={staticFile(e.end.img)} style={{position: 'absolute', height: 1920, width: 1920 * 1920 / 1080, top: 0, left: Math.min(0, Math.max(1080 - 1920 * 1920 / 1080, 540 - e.end.x * 1920 / 1080))}} />
-        <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(120,170,255,0.28), rgba(60,90,160,0.35))', mixBlendMode: 'soft-light'}} />
+        {!dz && <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(120,170,255,0.28), rgba(60,90,160,0.35))', mixBlendMode: 'soft-light'}} />}
         <AbsoluteFill style={{boxShadow: 'inset 0 0 220px 40px rgba(0,0,0,0.55)'}} />
       </AbsoluteFill>
       {ef >= 10 && <Arrow x={e.end.ax} y={e.end.ay} rot={e.end.rot ?? 0} f={ef - 10} />}
@@ -108,7 +117,8 @@ export const Split: React.FC<{edit: string}> = ({edit}) => {
       {ef < 6 && <AbsoluteFill style={{background: '#fff', opacity: interpolate(ef, [0, 6], [0.8, 0], clamp)}} />}
     </AbsoluteFill>}
     {/* approved on-screen line, whole video */}
-    <div style={{position: 'absolute', top: 54, left: 40, width: 1000, textAlign: 'center', fontFamily: 'Montserrat', fontWeight: 800, fontStyle: 'italic', fontSize: 50, lineHeight: '60px', textTransform: 'uppercase', color: '#3BE83B', WebkitTextStroke: '9px #000', paintOrder: 'stroke fill', textShadow: '0 0 14px #3BE83B, 0 4px 8px rgba(0,0,0,0.9)'}}>{e.top}</div>
+    {dz ? <div style={{position: 'absolute', top: 60, left: 40, width: 1000, textAlign: 'center', fontFamily: 'LemonMilk', fontWeight: 700, fontSize: 46, lineHeight: 1.25, letterSpacing: '0.05em', textTransform: 'uppercase', color: '#FFFFFF', WebkitTextStroke: '6px #000', paintOrder: 'stroke fill', textShadow: dzGlow('rgba(255,255,255,0.75)'), transform: `scale(${dzPop(f)})`}}>{e.top}</div> :
+    <div style={{position: 'absolute', top: 54, left: 40, width: 1000, textAlign: 'center', fontFamily: 'Montserrat', fontWeight: 800, fontStyle: 'italic', fontSize: 50, lineHeight: '60px', textTransform: 'uppercase', color: '#3BE83B', WebkitTextStroke: '9px #000', paintOrder: 'stroke fill', textShadow: '0 0 14px #3BE83B, 0 4px 8px rgba(0,0,0,0.9)'}}>{e.top}</div>}
     {/* audio */}
     {e.music && <Audio src={staticFile(`res/${e.music[0]}`)} volume={e.music[1]} />}
     {e.scenes.map((s, i) => <React.Fragment key={'a' + i}>

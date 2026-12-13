@@ -207,7 +207,13 @@ def main(ids):
                 sc['a']['x'] = t[0][1]
                 sc['aTrack'] = t[1:] or None
                 if not sc['aTrack']: sc.pop('aTrack')
-        gen[k] = dict(top=c['top'], scenes=scenes, music=list(c['music']), single=c.get('single', True),
+        style = c.get('style', 'deadzzz')   # user 2026-12-13: presets_used (Deadzzz) look, no grade / no saturation change
+        if style == 'deadzzz':   # vipfx key-word colours
+            DZC = {G: '#3BE83B', R: '#FF1A1A', Y: '#FFB020', P: '#E81CE8', C: '#2E9BFF'}
+            for sc in scenes:
+                for w in sc['words']:
+                    if w.get('c'): w['c'] = DZC.get(w['c'], w['c'])
+        gen[k] = dict(top=c['top'], scenes=scenes, music=list(c['music']), single=c.get('single', True), style=style,
                       end=dict(img=img, x=e['x'], ax=e['ax'], ay=e['ay'], ex=e['ex'], ey=e['ey'], rot=e['rot']))
         print(k, round(sum(s['dur'] for s in scenes) / FPS, 1), 's +2.2 end |', ' / '.join(' '.join(w['w'] for w in s['words']) for s in scenes))
     json.dump(gen, open(p, 'w'), indent=1)
