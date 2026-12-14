@@ -591,3 +591,233 @@ The Coreboys went live from inside, testing the eyewear, talking to Gemini and t
 
 #GentleMonster #IntelligentEyewear #Gemini #Coreboys #fyp #viral
 ```
+
+## 26. Silky: directions in the glasses (`viral-short/out/slmaps_final.mp4`)
+
+**TikTok caption**
+```
+Silky testing out some of the features on the new Gentle Monster Intelligent Eyewear. Find them at gentlemonster.com.
+
+#GentleMonster #IntelligentEyewear #Gemini #Coreboys #fyp
+```
+
+**YouTube Shorts title**
+```
+Gentle Monster's intelligent eyewear does way more than look good
+```
+
+**YouTube description**
+```
+What Gentle Monster’s Intelligent Eyewear Can Do
+Gentle Monster’s intelligent eyewear is built around Gemini, Google’s assistant. Wear it like any other pair of Gentle Monster frames, and when you need help, just ask.
+It translates conversations in real time, answers questions about what’s in front of you, and reads your notifications and message summaries out loud so you can keep your phone in your pocket.
+
+#GentleMonster #IntelligentEyewear #Gemini #Coreboys #fyp #viral
+```
+
+## 27. Silky: "I need these immediately" (`viral-short/out/slmag_final.mp4`)
+
+**TikTok caption**
+```
+Silky got to experience Gentle Monster Intelligent Eyewear firsthand. Discover the collection at gentlemonster.com.
+
+#GentleMonster #IntelligentEyewear #Gemini #Coreboys #fyp
+```
+
+**YouTube Shorts title**
+```
+Silky can't get over Gentle Monster's intelligent eyewear
+```
+
+**YouTube description**
+```
+Why Everyone Reacts the Same Way
+Almost everyone who tries Gentle Monster’s intelligent eyewear has the same moment: they ask Gemini something, get an answer, and their face changes.
+It’s one thing to read about live translation and a hands-free assistant. It’s another to hear it happen through a pair of Gentle Monster frames.
+
+#GentleMonster #IntelligentEyewear #Gemini #Coreboys #fyp #viral
+```
+
+## 28. Silky: Gemini adds it to your calendar (`viral-short/out/slcal_final.mp4`)
+
+**TikTok caption**
+```
+Silky trying out Gentle Monster Intelligent Eyewear for himself. Available now at gentlemonster.com.
+
+#GentleMonster #IntelligentEyewear #Gemini #Coreboys #fyp
+```
+
+**YouTube Shorts title**
+```
+Gentle Monster and Google built eyewear that helps you
+```
+
+**YouTube description**
+```
+How Gentle Monster’s Intelligent Eyewear Works
+Gemini is built into Gentle Monster’s intelligent eyewear. You talk, it listens. Ask about what you’re seeing and it answers through the frames. Talk to someone in another language and it translates as they speak.
+No screen to tap and no phone to hold up. Just Gentle Monster eyewear that understands what you need.
+
+#GentleMonster #IntelligentEyewear #Gemini #Coreboys #fyp #viral
+```
+
+## 29. Silky: first look, blue tint (`viral-short/out/slfirst_final.mp4`)
+
+**TikTok caption**
+```
+Silky got his hands on the new Gentle Monster Intelligent Eyewear. Shop now at gentlemonster.com.
+
+#GentleMonster #IntelligentEyewear #Gemini #Coreboys #fyp
+```
+
+**YouTube Shorts title**
+```
+Silky tried Gentle Monster's intelligent eyewear for the first time
+```
+
+**YouTube description**
+```
+First Time With Gentle Monster’s Intelligent Eyewear
+The first few minutes with Gentle Monster’s intelligent eyewear tend to go the same way. You put them on, they feel like any Gentle Monster frames, and then you ask Gemini your first question.
+That’s the moment it clicks: live translation, answers about what you’re looking at and hands-free help, all from eyewear that looks this good.
+
+#GentleMonster #IntelligentEyewear #Gemini #Coreboys #fyp #viral
+```
+
+## 30. Lacy: "what's the weather?" (`viral-short/out/lsweather_final.mp4`)
+
+**TikTok caption**
+```
+Lacy seeing what he can do with Gentle Monster Intelligent Eyewear. Grab a pair at gentlemonster.com.
+
+#GentleMonster #IntelligentEyewear #Gemini #Coreboys #fyp
+```
+
+**YouTube Shorts title**
+```
+Lacy asked Gemini a question and Gentle Monster eyewear answered
+```
+
+**YouTube description**
+```
+Gemini, Built Into Your Frames
+Gentle Monster’s intelligent eyewear puts Gemini right in your frames. Look at something, ask about it, and get an answer hands-free.
+A painting on the wall, a menu in another language, a fridge full of ingredients: Gemini can tell you what you’re looking at and what to do with it, without you ever reaching for your phone.
+
+#GentleMonster #IntelligentEyewear #Gemini #Coreboys #fyp #viral
+```
+
+## 31. Lacy: "sounds like I have headphones in" (`viral-short/out/lsmusic_final.mp4`)
+
+**TikTok caption**
+```
+Lacy and his new Gentle Monster Intelligent Eyewear. Shop the collection at gentlemonster.com.
+
+#GentleMonster #IntelligentEyewear #Gemini #Coreboys #fyp
+```
+
+**YouTube Shorts title**
+```
+Lacy testing Gentle Monster's intelligent eyewear live
+```
+
+**YouTube description**
+```
+The Coreboys Went Live in Gentle Monster’s Intelligent Eyewear
+Watching the Coreboys try Gentle Monster’s intelligent eyewear live is the best demo you’ll see. No script, just real reactions as Gemini translates conversations and answers their questions.
+Gentle Monster and Google built the eyewear. The Coreboys showed what it’s like to use it.
+
+#GentleMonster #IntelligentEyewear #Gemini #Coreboys #fyp #viral
+```
+
+## 32. Lacy: "we just had a full conversation" (`viral-short/out/lsdaddy_final.mp4`)
+
+**TikTok caption**
+```
+Lacy getting creative with Gentle Monster Intelligent Eyewear. Explore the collection at gentlemonster.com.
+
+#GentleMonster #IntelligentEyewear #Gemini #Coreboys #fyp
+```
+
+**YouTube Shorts title**
+```
+Gentle Monster's intelligent eyewear made two languages feel like one
+```
+
+**YouTube description**
+```
+Two Languages, One Conversation
+Watching two people talk in different languages as if they share one is still surreal. That’s what live translation on Gentle Monster’s intelligent eyewear feels like.
+Gemini handles the translation in real time, so both people can keep eye contact, keep talking and actually connect. No passing a phone back and forth.
+
+#GentleMonster #IntelligentEyewear #Gemini #Coreboys #fyp #viral
+```
+
+## 33. Lacy: tarot with Gemini, "it's deep" (`viral-short/out/lstarot_final.mp4`)
+
+**TikTok caption**
+```
+Just Lacy having some fun with Gentle Monster Intelligent Eyewear. Get yours at gentlemonster.com.
+
+#GentleMonster #IntelligentEyewear #Gemini #Coreboys #fyp
+```
+
+**YouTube Shorts title**
+```
+Lacy testing Gemini in Gentle Monster's intelligent eyewear
+```
+
+**YouTube description**
+```
+Eyewear That Talks Back
+Gentle Monster and Google made intelligent eyewear powered by Gemini. It translates conversations live and answers questions about what you’re looking at.
+Same Gentle Monster look. A lot more going on behind the lenses.
+
+#GentleMonster #IntelligentEyewear #Gemini #Coreboys #fyp #viral
+```
+
+## 34. Adapt: "kind of game changing" (`viral-short/out/adlive_final.mp4`)
+
+**TikTok caption**
+```
+Adapt spent the day testing out Gentle Monster Intelligent Eyewear. Check them out at gentlemonster.com.
+
+#GentleMonster #IntelligentEyewear #Gemini #Coreboys #fyp
+```
+
+**YouTube Shorts title**
+```
+Gentle Monster's intelligent eyewear just broke the language barrier
+```
+
+**YouTube description**
+```
+No More Language Barrier
+The live translation on Gentle Monster’s new intelligent eyewear is the real deal. Two people, two languages, one normal conversation, with Gemini translating in real time.
+Instead of holding up a phone or waiting for an app, you just talk. The eyewear listens, Gemini translates, and the conversation keeps moving. It’s the feature people keep coming back to when they try Gentle Monster’s intelligent eyewear for the first time.
+
+#GentleMonster #IntelligentEyewear #Gemini #Coreboys #fyp #viral
+```
+
+## 35. Jason: "I gotta give this to my dad" (`viral-short/out/jwdad_final.mp4`)
+
+**TikTok caption**
+```
+Jason got to experience Gentle Monster Intelligent Eyewear firsthand. Discover the collection at gentlemonster.com.
+
+#GentleMonster #IntelligentEyewear #Gemini #Coreboys #fyp
+```
+
+**YouTube Shorts title**
+```
+Jason hyping up Gentle Monster's intelligent eyewear
+```
+
+**YouTube description**
+```
+An Assistant You Never Have to Take Out
+Gentle Monster’s intelligent eyewear works the way glasses always have: you put them on and forget about them. The difference is Gemini.
+Ask a question, get a translation, hear your messages summarized. The help is there when you need it and invisible when you don’t, in frames designed by Gentle Monster.
+
+#GentleMonster #IntelligentEyewear #Gemini #Coreboys #fyp #viral
+```
