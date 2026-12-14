@@ -4,7 +4,7 @@
   "scenes": [
    {
     "a": {
-     "src": "lshq_Lacy_03-04-08_1444_translation.mp4",
+     "src": "ls_Lacy_03-04-08_1444_translation.mp4",
      "t": 35.9,
      "x": 575,
      "z": 1.0
@@ -61,7 +61,7 @@
    },
    {
     "a": {
-     "src": "lshq_Lacy_03-04-08_1444_translation.mp4",
+     "src": "ls_Lacy_03-04-08_1444_translation.mp4",
      "t": 2.9,
      "x": 304,
      "z": 1.0
@@ -152,7 +152,7 @@
    },
    {
     "a": {
-     "src": "lshq_Lacy_03-04-08_1444_translation.mp4",
+     "src": "ls_Lacy_03-04-08_1444_translation.mp4",
      "t": 30.2,
      "x": 593,
      "z": 1.0
@@ -221,7 +221,7 @@
    },
    {
     "a": {
-     "src": "lshq_Lacy_03-04-08_1444_translation.mp4",
+     "src": "ls_Lacy_03-04-08_1444_translation.mp4",
      "t": 35.9,
      "x": 575,
      "z": 1.15
@@ -286,7 +286,7 @@
    },
    {
     "a": {
-     "src": "lshq_Lacy_03-04-08_1444_translation.mp4",
+     "src": "ls_Lacy_03-04-08_1444_translation.mp4",
      "t": 45.3,
      "x": 1126,
      "z": 1.0
@@ -386,7 +386,7 @@
    },
    {
     "a": {
-     "src": "lshq_Lacy_03-04-08_1444_translation.mp4",
+     "src": "ls_Lacy_03-04-08_1444_translation.mp4",
      "t": 51.6,
      "x": 1179,
      "z": 1.0
@@ -482,6 +482,7 @@
   ],
   "single": true,
   "style": "deadzzz",
+  "box": true,
   "end": {
    "img": "ls_lsconvo_end.jpg",
    "x": 1035,
@@ -497,7 +498,7 @@
   "scenes": [
    {
     "a": {
-     "src": "lshq_Lacy_03-06-37_1446_gemini_edited.mp4",
+     "src": "ls_Lacy_03-06-37_1446_gemini_edited.mp4",
      "t": 19.1,
      "x": 666,
      "z": 1.7,
@@ -560,7 +561,7 @@
    },
    {
     "a": {
-     "src": "lshq_Lacy_03-06-37_1446_gemini_edited.mp4",
+     "src": "ls_Lacy_03-06-37_1446_gemini_edited.mp4",
      "t": 10.7,
      "x": 907,
      "z": 1.7,
@@ -664,7 +665,7 @@
    },
    {
     "a": {
-     "src": "lshq_Lacy_03-06-37_1446_gemini_edited.mp4",
+     "src": "ls_Lacy_03-06-37_1446_gemini_edited.mp4",
      "t": 16.7,
      "x": 711,
      "z": 1.6,
@@ -727,7 +728,7 @@
    },
    {
     "a": {
-     "src": "lshq_Lacy_03-06-37_1446_gemini_edited.mp4",
+     "src": "ls_Lacy_03-06-37_1446_gemini_edited.mp4",
      "t": 19.1,
      "x": 666,
      "z": 1.7,
@@ -814,7 +815,7 @@
    },
    {
     "a": {
-     "src": "lshq_Lacy_03-06-37_1446_gemini_edited.mp4",
+     "src": "ls_Lacy_03-06-37_1446_gemini_edited.mp4",
      "t": 23.1,
      "x": 840,
      "z": 1.6,
@@ -884,6 +885,7 @@
   ],
   "single": true,
   "style": "deadzzz",
+  "box": true,
   "end": {
    "img": "ls_lsspanish_end.jpg",
    "x": 945,
@@ -899,7 +901,7 @@
   "scenes": [
    {
     "a": {
-     "src": "lshq_Lacy_02-51-26_1431_translation.mp4",
+     "src": "ls_Lacy_02-51-26_1431_translation.mp4",
      "t": 5.75,
      "x": 540,
      "z": 2.2,
@@ -983,7 +985,7 @@
    },
    {
     "a": {
-     "src": "lshq_Lacy_02-51-26_1431_translation.mp4",
+     "src": "ls_Lacy_02-51-26_1431_translation.mp4",
      "t": 7.85,
      "x": 842,
      "z": 1.6,
@@ -1107,7 +1109,7 @@
    },
    {
     "a": {
-     "src": "lshq_Lacy_02-51-26_1431_translation.mp4",
+     "src": "ls_Lacy_02-51-26_1431_translation.mp4",
      "t": 17.25,
      "x": 1000,
      "z": 1.5,
@@ -1159,7 +1161,7 @@
    },
    {
     "a": {
-     "src": "lshq_Lacy_02-51-26_1431_translation.mp4",
+     "src": "ls_Lacy_02-51-26_1431_translation.mp4",
      "t": 21.55,
      "x": 700,
      "z": 1.5,
@@ -1208,7 +1210,7 @@
    },
    {
     "a": {
-     "src": "lshq_Lacy_02-51-26_1431_translation.mp4",
+     "src": "ls_Lacy_02-51-26_1431_translation.mp4",
      "t": 28.05,
      "x": 600,
      "z": 1.5,
@@ -1261,6 +1263,7 @@
   ],
   "single": true,
   "style": "deadzzz",
+  "box": true,
   "end": {
    "img": "ls_lsnuts_end.jpg",
    "x": 765,
@@ -1276,7 +1279,7 @@
   "scenes": [
    {
     "a": {
-     "src": "lshq_StableRonaldo_03-13-00_1428_translation.mp4",
+     "src": "ls_StableRonaldo_03-13-00_1428_translation.mp4",
      "t": 16.45,
      "x": 1260,
      "z": 1.8,
@@ -1360,7 +1363,7 @@
    },
    {
     "a": {
-     "src": "lshq_StableRonaldo_03-13-00_1428_translation.mp4",
+     "src": "ls_StableRonaldo_03-13-00_1428_translation.mp4",
      "t": 2.05,
      "x": 980,
      "z": 1.8,
@@ -1448,7 +1451,7 @@
    },
    {
     "a": {
-     "src": "lshq_StableRonaldo_03-13-00_1428_translation.mp4",
+     "src": "ls_StableRonaldo_03-13-00_1428_translation.mp4",
      "t": 9.6,
      "x": 1200,
      "z": 1.8,
@@ -1513,7 +1516,7 @@
    },
    {
     "a": {
-     "src": "lshq_StableRonaldo_03-13-00_1428_translation.mp4",
+     "src": "ls_StableRonaldo_03-13-00_1428_translation.mp4",
      "t": 10.9,
      "x": 1260,
      "z": 1.8,
@@ -1623,7 +1626,7 @@
    },
    {
     "a": {
-     "src": "lshq_StableRonaldo_03-13-00_1428_translation.mp4",
+     "src": "ls_StableRonaldo_03-13-00_1428_translation.mp4",
      "t": 19.1,
      "x": 1080,
      "z": 1.8,
@@ -1688,6 +1691,7 @@
   ],
   "single": true,
   "style": "deadzzz",
+  "box": true,
   "end": {
    "img": "ls_rsfast_end.jpg",
    "x": 1230,
@@ -1703,7 +1707,7 @@
   "scenes": [
    {
     "a": {
-     "src": "lshq_StableRonaldo_03-05-15_1420_gemini.mp4",
+     "src": "ls_StableRonaldo_03-05-15_1420_gemini.mp4",
      "t": 16.85,
      "x": 1100,
      "z": 1.7,
@@ -1809,7 +1813,7 @@
    },
    {
     "a": {
-     "src": "lshq_StableRonaldo_03-05-15_1420_gemini.mp4",
+     "src": "ls_StableRonaldo_03-05-15_1420_gemini.mp4",
      "t": 2.1,
      "x": 1208,
      "z": 1.7,
@@ -1881,7 +1885,7 @@
    },
    {
     "a": {
-     "src": "lshq_StableRonaldo_03-05-15_1420_gemini.mp4",
+     "src": "ls_StableRonaldo_03-05-15_1420_gemini.mp4",
      "t": 9.0,
      "x": 1500,
      "z": 1.3,
@@ -2015,7 +2019,7 @@
    },
    {
     "a": {
-     "src": "lshq_StableRonaldo_03-05-15_1420_gemini.mp4",
+     "src": "ls_StableRonaldo_03-05-15_1420_gemini.mp4",
      "t": 19.5,
      "x": 789,
      "z": 1.4,
@@ -2078,6 +2082,7 @@
   ],
   "single": true,
   "style": "deadzzz",
+  "box": true,
   "end": {
    "img": "ls_rsacc_end.jpg",
    "x": 690,
@@ -2093,7 +2098,7 @@
   "scenes": [
    {
     "a": {
-     "src": "lshq_Lacy_02-42-03_1422_translation.mp4",
+     "src": "ls_Lacy_02-42-03_1422_translation.mp4",
      "t": 11.85,
      "x": 600,
      "z": 1.6,
@@ -2157,7 +2162,7 @@
    },
    {
     "a": {
-     "src": "lshq_Lacy_02-42-03_1422_translation.mp4",
+     "src": "ls_Lacy_02-42-03_1422_translation.mp4",
      "t": 6.5,
      "x": 960,
      "z": 1.5,
@@ -2230,7 +2235,7 @@
    },
    {
     "a": {
-     "src": "lshq_Lacy_02-42-03_1422_translation.mp4",
+     "src": "ls_Lacy_02-42-03_1422_translation.mp4",
      "t": 9.8,
      "x": 887,
      "z": 1.5,
@@ -2333,7 +2338,7 @@
    },
    {
     "a": {
-     "src": "lshq_Lacy_02-42-03_1422_translation.mp4",
+     "src": "ls_Lacy_02-42-03_1422_translation.mp4",
      "t": 14.0,
      "x": 520,
      "z": 1.5,
@@ -2427,6 +2432,7 @@
   ],
   "single": true,
   "style": "deadzzz",
+  "box": true,
   "end": {
    "img": "ls_lsfrench_end.jpg",
    "x": 960,
@@ -2442,7 +2448,7 @@
   "scenes": [
    {
     "a": {
-     "src": "lshq_Lacy_02-25-26_1405_gemini.mp4",
+     "src": "ls_Lacy_02-25-26_1405_gemini.mp4",
      "t": 24.05,
      "x": 806,
      "z": 1.5,
@@ -2511,7 +2517,7 @@
    },
    {
     "a": {
-     "src": "lshq_Lacy_02-25-26_1405_gemini.mp4",
+     "src": "ls_Lacy_02-25-26_1405_gemini.mp4",
      "t": 2.05,
      "x": 1224,
      "z": 1.5,
@@ -2658,7 +2664,7 @@
    },
    {
     "a": {
-     "src": "lshq_Lacy_02-25-26_1405_gemini.mp4",
+     "src": "ls_Lacy_02-25-26_1405_gemini.mp4",
      "t": 18.95,
      "x": 824,
      "z": 1.5,
@@ -2744,7 +2750,7 @@
    },
    {
     "a": {
-     "src": "lshq_Lacy_02-25-26_1405_gemini.mp4",
+     "src": "ls_Lacy_02-25-26_1405_gemini.mp4",
      "t": 26.3,
      "x": 818,
      "z": 1.5,
@@ -2804,6 +2810,7 @@
   ],
   "single": true,
   "style": "deadzzz",
+  "box": true,
   "end": {
    "img": "ls_lschat_end.jpg",
    "x": 840,
@@ -2819,7 +2826,7 @@
   "scenes": [
    {
     "a": {
-     "src": "lshq_StableRonaldo_02-53-13_1408_translation.mp4",
+     "src": "ls_StableRonaldo_02-53-13_1408_translation.mp4",
      "t": 14.6,
      "x": 960,
      "z": 1.7,
@@ -2876,7 +2883,7 @@
    },
    {
     "a": {
-     "src": "lshq_StableRonaldo_02-53-13_1408_translation.mp4",
+     "src": "ls_StableRonaldo_02-53-13_1408_translation.mp4",
      "t": 1.2,
      "x": 954,
      "z": 1.7,
@@ -2917,7 +2924,7 @@
    },
    {
     "a": {
-     "src": "lshq_StableRonaldo_02-53-13_1408_translation.mp4",
+     "src": "ls_StableRonaldo_02-53-13_1408_translation.mp4",
      "t": 4.1,
      "x": 960,
      "z": 1.7,
@@ -3010,7 +3017,7 @@
    },
    {
     "a": {
-     "src": "lshq_StableRonaldo_02-53-13_1408_translation.mp4",
+     "src": "ls_StableRonaldo_02-53-13_1408_translation.mp4",
      "t": 7.6,
      "x": 1015,
      "z": 1.7,
@@ -3073,7 +3080,7 @@
    },
    {
     "a": {
-     "src": "lshq_StableRonaldo_02-53-13_1408_translation.mp4",
+     "src": "ls_StableRonaldo_02-53-13_1408_translation.mp4",
      "t": 10.1,
      "x": 1080,
      "z": 1.7,
@@ -3177,7 +3184,7 @@
    },
    {
     "a": {
-     "src": "lshq_StableRonaldo_02-53-13_1408_translation.mp4",
+     "src": "ls_StableRonaldo_02-53-13_1408_translation.mp4",
      "t": 14.6,
      "x": 960,
      "z": 1.9,
@@ -3236,6 +3243,7 @@
   ],
   "single": true,
   "style": "deadzzz",
+  "box": true,
   "end": {
    "img": "ls_rsnuts_end.jpg",
    "x": 930,

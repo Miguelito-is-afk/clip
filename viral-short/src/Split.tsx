@@ -19,10 +19,14 @@ type View = {src: string; t: number; x: number; y?: number; z?: number};
 type Word = {w: string; s: number; e: number; c?: string};
 type Fx = {at: number; kind: 'tint' | 'flash' | 'punch' | 'circle' | 'sfx' | 'emoji'; color?: string; file?: string; v?: number; x?: number; y?: number; r?: number; dur?: number; size?: number};
 type Scene = {a: View; b: View; dur: number; audio: 'a' | 'b'; words: Word[]; fx?: Fx[]; aTrack?: [number, number][]; bTrack?: [number, number][]};
-type Edit = {top: string; scenes: Scene[]; end: {img: string; x: number; y?: number; ax: number; ay: number; ex: number; ey: number; rot?: number}; music?: [string, number]; endSfx?: string; single?: boolean; style?: 'deadzzz'};
+type Edit = {top: string; scenes: Scene[]; end: {img: string; x: number; y?: number; ax: number; ay: number; ex: number; ey: number; rot?: number}; music?: [string, number]; endSfx?: string; single?: boolean; style?: 'deadzzz'; box?: boolean};
 const EDITS = GEN as unknown as Record<string, Edit>;
 export const SPLIT_IDS = Object.keys(EDITS);
 const WHIP = 9, END = 66;
+// box mode (user ref: black bars top + bottom, video box in the middle): source shown ~1:1 (1077/1080), sharpest possible
+const BT = 417, BB = 1494, BH = BB - BT, BK = BH / 1080;
+// ending coords are authored for the full-height still (scale 1920/1080); map a point into the box
+const bmap = (x: number, y: number): [number, number] => [540 + (x - 540) * BK / (1920 / 1080), BT + y * BK / (1920 / 1080)];
 export const splitFrames = (id: string) => EDITS[id].scenes.reduce((n, s) => n + s.dur, 0) + END;
 
 const PAL = ['#3BE83B', '#FFFFFF', '#FF2A2A', '#FFE14A', '#FF3BD4', '#2EE8F2'];
@@ -87,37 +91,44 @@ export const Split: React.FC<{edit: string}> = ({edit}) => {
   const wk = interpolate(f, [total - WHIP, total], [0, 1], clamp);
   const ending = f >= total;
   const ef = f - total;
-  const dz = e.style === 'deadzzz';
+  const dz = e.style === 'deadzzz', bx = !!e.box;
+  const vTop = bx ? BT : 0, vH = bx ? BH : 1920;  // video area
+  // ending marks: arrow tip sits at (ax+105, ay-48); keep the tip on the glasses after mapping
+  const [tx, ty] = bx ? bmap(e.end.ax + 105, e.end.ay - 48) : [e.end.ax + 105, e.end.ay - 48];
+  const [ax, ay] = [tx - 105, ty + 48];
+  const [ex, ey] = bx ? (([x, y]) => [x, Math.max(BT + 110, y)])(bmap(e.end.ex, e.end.ey)) : [e.end.ex, e.end.ey];
   return <AbsoluteFill style={{background: '#000'}}>
-    {!ending && <AbsoluteFill style={{transform: `scale(${punch * (1 + wk * 0.7)}) rotate(${wk * 28}deg)`, filter: wk > 0 ? `blur(${wk * 16}px)` : undefined}}>
+    {!ending && <div style={{position: 'absolute', top: vTop, left: 0, width: 1080, height: vH, overflow: 'hidden'}}><AbsoluteFill style={{transform: `scale(${punch * (1 + wk * 0.7)}) rotate(${wk * 28}deg)`, filter: wk > 0 ? `blur(${wk * 16}px)` : undefined}}>
       {e.scenes.map((s, i) => <Sequence key={i} from={starts[i]} durationInFrames={s.dur}>
-        {e.single ? <Half v={s.a} top={0} f={f - starts[i]} track={s.aTrack} muted={false} h={1920} zz={1} /> : <>
+        {e.single ? <Half v={s.a} top={0} f={f - starts[i]} track={s.aTrack} muted={false} h={vH} zz={1} /> : <>
         <Half v={s.a} top={0} f={f - starts[i]} track={s.aTrack} muted={s.audio !== 'a'} />
         <Half v={s.b} top={MID + GAP / 2} f={f - starts[i]} track={s.bTrack} muted={s.audio !== 'b'} />
         </>}
       </Sequence>)}
       {!e.single && <div style={{position: 'absolute', top: MID - GAP / 2, left: 0, width: 1080, height: GAP, background: '#fff', boxShadow: '0 0 14px 3px rgba(255,255,255,0.9)'}} />}
       {fx.filter((x) => x.kind === 'circle' && lf >= x.at && lf < x.at + (x.dur ?? 30)).map((x, j) => <Ring key={j} x={x.x!} y={x.y!} r={x.r ?? 120} f={lf - x.at} />)}
-      {fx.filter((x) => x.kind === 'emoji' && lf >= x.at && lf < x.at + (x.dur ?? 26)).map((x, j) => <Img key={j} src={staticFile(`res/${x.file}`)} style={{position: 'absolute', left: x.x! - (x.size ?? 200) / 2, top: (e.single ? x.y! - 380 : x.y!) - (x.size ?? 200) / 2, width: x.size ?? 200, transform: `scale(${interpolate(lf - x.at, [0, 4, 7], [0.3, 1.2, 1], clamp)})`}} />)}
-    </AbsoluteFill>}
-    {/* colour tint flashes: hold 4 frames, fade over 8 */}
+      {fx.filter((x) => x.kind === 'emoji' && lf >= x.at && lf < x.at + (x.dur ?? 26)).map((x, j) => <Img key={j} src={staticFile(`res/${x.file}`)} style={{position: 'absolute', left: x.x! - (x.size ?? 200) / 2, top: (bx ? x.y! - 100 - BT : e.single ? x.y! - 380 : x.y!) - (x.size ?? 200) / 2, width: x.size ?? 200, transform: `scale(${interpolate(lf - x.at, [0, 4, 7], [0.3, 1.2, 1], clamp)})`}} />)}
+    </AbsoluteFill></div>}
+    {/* colour tint flashes: hold 4 frames, fade over 8 (clipped to the video area) */}
+    <div style={{position: 'absolute', top: 0, left: 0, width: 1080, height: 1920, clipPath: bx ? `inset(${BT}px 0 ${1920 - BB}px 0)` : undefined}}>
     {!ending && fx.filter((x) => x.kind === 'tint' && lf >= x.at && lf < x.at + 12).map((x, j) => dz ? (lf < x.at + 7 ? <AbsoluteFill key={j} style={{background: '#fff', opacity: interpolate(lf - x.at, [0, 7], [0.85, 0], clamp)}} /> : null) : <AbsoluteFill key={j} style={{background: x.color, mixBlendMode: 'multiply', opacity: interpolate(lf - x.at, [0, 4, 12], [0.85, 0.75, 0], clamp)}} />)}
     {!ending && (lf < 6 && si > 0 ? <AbsoluteFill style={{background: '#fff', opacity: interpolate(lf, [0, 6], [0.85, 0], clamp)}} /> : null)}
     {!ending && fx.filter((x) => x.kind === 'flash' && lf >= x.at && lf < x.at + 7).map((x, j) => <AbsoluteFill key={j} style={{background: '#fff', opacity: interpolate(lf - x.at, [0, 7], [0.9, 0], clamp)}} />)}
-    {!ending && wk === 0 && <Caption words={sc.words} f={lf} ci={si * 2} y={e.single ? 1300 : MID} dz={dz} />}
+    </div>
+    {!ending && wk === 0 && <Caption words={sc.words} f={lf} ci={si * 2} y={bx ? 1080 : e.single ? 1300 : MID} dz={dz} />}
     {/* ending: frozen frame, cooled + slow push-in, red arrow and crying emoji */}
-    {ending && <AbsoluteFill>
+    {ending && <div style={{position: 'absolute', top: 0, left: 0, width: 1080, height: 1920, overflow: 'hidden', clipPath: bx ? `inset(${BT}px 0 ${1920 - BB}px 0)` : undefined}}>
       <AbsoluteFill style={{transform: `scale(${interpolate(ef, [0, 8, END], [1.6, 1.04, 1.1], clamp)}) rotate(${interpolate(ef, [0, 8], [-18, 0], clamp)}deg)`, filter: dz ? `blur(${interpolate(ef, [0, 8], [14, 0], clamp)}px)` : `blur(${interpolate(ef, [0, 8], [14, 0], clamp)}px) saturate(0.55) brightness(1.05) contrast(1.05)`}}>
-        <Img src={staticFile(e.end.img)} style={{position: 'absolute', height: 1920, width: 1920 * 1920 / 1080, top: 0, left: Math.min(0, Math.max(1080 - 1920 * 1920 / 1080, 540 - e.end.x * 1920 / 1080))}} />
+        <Img src={staticFile(e.end.img)} style={{position: 'absolute', height: vH, width: vH * 1920 / 1080, top: vTop, left: Math.min(0, Math.max(1080 - vH * 1920 / 1080, 540 - e.end.x * vH / 1080))}} />
         {!dz && <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(120,170,255,0.28), rgba(60,90,160,0.35))', mixBlendMode: 'soft-light'}} />}
-        <AbsoluteFill style={{boxShadow: 'inset 0 0 220px 40px rgba(0,0,0,0.55)'}} />
+        <div style={{position: 'absolute', top: vTop, left: 0, width: 1080, height: vH, boxShadow: 'inset 0 0 220px 40px rgba(0,0,0,0.55)'}} />
       </AbsoluteFill>
-      {ef >= 10 && <Arrow x={e.end.ax} y={e.end.ay} rot={e.end.rot ?? 0} f={ef - 10} />}
-      {ef >= 14 && <Img src={staticFile('res/e_sob.png')} style={{position: 'absolute', left: e.end.ex - 120, top: e.end.ey - 120, width: 240, transform: `scale(${interpolate(ef - 14, [0, 5, 8], [0.2, 1.2, 1], clamp)}) rotate(${Math.sin(ef / 4) * 6}deg)`}} />}
+      {ef >= 10 && <Arrow x={ax} y={ay} rot={e.end.rot ?? 0} f={ef - 10} />}
+      {ef >= 14 && <Img src={staticFile('res/e_sob.png')} style={{position: 'absolute', left: ex - 120, top: ey - 120, width: 240, transform: `scale(${interpolate(ef - 14, [0, 5, 8], [0.2, 1.2, 1], clamp)}) rotate(${Math.sin(ef / 4) * 6}deg)`}} />}
       {ef < 6 && <AbsoluteFill style={{background: '#fff', opacity: interpolate(ef, [0, 6], [0.8, 0], clamp)}} />}
-    </AbsoluteFill>}
+    </div>}
     {/* approved on-screen line, whole video */}
-    {dz ? <div style={{position: 'absolute', top: 60, left: 40, width: 1000, textAlign: 'center', fontFamily: 'LemonMilk', fontWeight: 700, fontSize: 46, lineHeight: 1.25, letterSpacing: '0.05em', textTransform: 'uppercase', color: '#FFFFFF', WebkitTextStroke: '6px #000', paintOrder: 'stroke fill', textShadow: dzGlow('rgba(255,255,255,0.75)'), transform: `scale(${dzPop(f)})`}}>{e.top}</div> :
+    {dz ? <div style={{position: 'absolute', ...(bx ? {bottom: 1920 - BT + 16} : {top: 60}), left: 40, width: 1000, textAlign: 'center', fontFamily: 'LemonMilk', fontWeight: 700, fontSize: 46, lineHeight: 1.25, letterSpacing: '0.05em', textTransform: 'uppercase', color: '#FFFFFF', WebkitTextStroke: '6px #000', paintOrder: 'stroke fill', textShadow: dzGlow('rgba(255,255,255,0.75)'), transform: `scale(${dzPop(f)})`}}>{e.top}</div> :
     <div style={{position: 'absolute', top: 54, left: 40, width: 1000, textAlign: 'center', fontFamily: 'Montserrat', fontWeight: 800, fontStyle: 'italic', fontSize: 50, lineHeight: '60px', textTransform: 'uppercase', color: '#3BE83B', WebkitTextStroke: '9px #000', paintOrder: 'stroke fill', textShadow: '0 0 14px #3BE83B, 0 4px 8px rgba(0,0,0,0.9)'}}>{e.top}</div>}
     {/* audio */}
     {e.music && <Audio src={staticFile(`res/${e.music[0]}`)} volume={e.music[1]} />}

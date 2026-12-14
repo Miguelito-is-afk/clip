@@ -199,7 +199,7 @@ def main(ids):
                 if kind == 'circle': d.update(x=f[2], y=f[3], r=f[4], dur=f[5])
                 fx.append(d)
             tr = lambda m, t0: [[round((t - t0) * FPS), x] for t, x in sorted(m.items())] if m else None
-            sc = dict(a=dict(src=pub(asrc, c.get('single', True)), t=at, x=ax, z=az, **({'y': ay} if ay else {})),
+            sc = dict(a=dict(src=pub(asrc, c.get('single', True) and not c.get('box', True)), t=at, x=ax, z=az, **({'y': ay} if ay else {})),
                       b=dict(src=pub(bsrc), t=bt, x=bx, z=bz, **({'y': by} if by else {})),
                       dur=dur, audio='a', words=ws, fx=fx)
             if tr(s.get('atrack'), at): sc['aTrack'] = tr(s['atrack'], at)
@@ -220,7 +220,7 @@ def main(ids):
             for sc in scenes:
                 for w in sc['words']:
                     if w.get('c'): w['c'] = DZC.get(w['c'], w['c'])
-        gen[k] = dict(top=c['top'], scenes=scenes, music=list(c['music']), single=c.get('single', True), style=style,
+        gen[k] = dict(top=c['top'], scenes=scenes, music=list(c['music']), single=c.get('single', True), style=style, box=c.get('box', True),
                       end=dict(img=img, x=e['x'], ax=e['ax'], ay=e['ay'], ex=e['ex'], ey=e['ey'], rot=e['rot']))
         print(k, round(sum(s['dur'] for s in scenes) / FPS, 1), 's +2.2 end |', ' / '.join(' '.join(w['w'] for w in s['words']) for s in scenes))
     json.dump(gen, open(p, 'w'), indent=1)
