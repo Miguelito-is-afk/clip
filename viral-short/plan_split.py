@@ -21,6 +21,23 @@ LFR = 'Lacy/Lacy_02-42-03_1422_translation'
 LCHAT = 'Lacy/Lacy_02-25-26_1405_gemini'
 RNUTS = 'StableRonaldo/StableRonaldo_02-53-13_1408_translation'
 
+SMAPS = 'Silky/Silky_01-35-50_1509_gemini'
+SMAG = 'Silky/Silky_01-15-50_1449_reaction'
+SCAL = 'Silky/Silky_01-46-54_1520_gemini'
+SFIRST = 'Silky/Silky_00-33-35_1407_firstlook'
+LWEATH = 'Lacy/Lacy_02-18-09_1358_gemini'
+LMUSIC = 'Lacy/Lacy_02-27-16_1407_gemini'
+LDADDY = 'Lacy/Lacy_03-07-52_1448_translation'
+LTAROT1 = 'Lacy/Lacy_02-43-22_1423_gemini'
+LTAROT2 = 'Lacy/Lacy_02-44-54_1425_gemini'
+LTAROT3 = 'Lacy/Lacy_02-45-24_1425_gemini'
+ALIVE = 'Adapt/Adapt_00-45-22_1431_translation'
+JDAD = 'JasonTheWeen/JasonTheWeen_01-29-04_1422_translation'
+
+
+def V(src, t, end, x=960, **kw):   # one-camera box scene (view b mirrors a; unused in box mode)
+    return dict(a=(src, t, x, None, 1.0), b=(src, t, x, None, 1.0), end=end, **kw)
+
 G, W, R, Y, P, C = '#3BE83B', '#FFFFFF', '#FF2A2A', '#FFE14A', '#FF3BD4', '#2EE8F2'
 
 CLIPS = {
@@ -136,6 +153,90 @@ CLIPS = {
            hl={'nuts.': R}, fx=[('punch', 'nuts'), ('emoji', 'nuts', 'e_laugh.png', 820, 1380, 200)]),
     ],
     end=dict(img=(RNUTS, 30.5), x=930, ax=335, ay=853, ex=880, ey=620, rot=0)),
+  # ---- batch 2026-12-14: 10 new box-mode clips (one camera each, same view a/b) ----
+  'slmaps': dict(top="Gentle Monster's intelligent eyewear does way more than look good", music=('goodbye.mp3', 0.12),
+    scenes=[
+      V(SMAPS, 28.85, 31.0, hl={'crazy': R, 'actually': Y}, fx=[('tint', 0, '#FF3030'), ('punch', 'crazy'), ('sfx', 0, 'r_wow.mp3', 0.3)]),
+      V(SMAPS, 15.55, 18.36, hl={'navigation': G, 'maps': C}, fx=[('punch', 'navigation')]),
+      V(SMAPS, 18.36, 22.3, fix={20.74: "it'll"}, hl={'directions': Y, 'glasses': G}, fx=[('punch', 'glasses'), ('sfx', 'glasses', 'r_correct.mp3', 0.3)]),
+      V(SMAPS, 22.3, 24.25, hl={'phone': R}, fx=[('punch', 'phone')]),
+      V(SMAPS, 24.5, 27.9, hl={'left': C, 'right': P}, fx=[('punch', 'left'), ('punch', 'right'), ('tint', 'right', '#3BE83B')]),
+      V(SMAPS, 38.5, 40.95, fix={40.16: '', 40.5: ''}, hl={'imagine': Y, 'left': G}, fx=[('punch', 'left'), ('emoji', 'left', 'e_laugh.png', 820, 1300, 200), ('sfx', 'left', 'r_huh.mp3', 0.3)]),
+    ], end=dict(img=(SMAPS, 30.2), g=(988, 373))),
+  'slmag': dict(top="Silky can't get over Gentle Monster's intelligent eyewear", music=('goodbye.mp3', 0.12),
+    scenes=[
+      V(SMAG, 48.9, 51.45, hl={'immediately': R, 'these': G}, fx=[('tint', 0, '#FF3030'), ('punch', 'immediately'), ('sfx', 0, 'r_wow.mp3', 0.3)]),
+      V(SMAG, 5.65, 9.05, hl={'magazine': C, 'says': Y}, fx=[('punch', 'magazine')]),
+      V(SMAG, 32.35, 35.45, hl={'goodness': P, 'crazy': R}, fx=[('punch', 'crazy'), ('sfx', 'crazy', 'r_shock.mp3', 0.3)]),
+      V(SMAG, 36.1, 38.0, hl={'trolling': Y, 'insane': R}, fx=[('punch', 'insane'), ('tint', 'insane', '#FFE14A')]),
+      V(SMAG, 39.25, 41.7, hl={'never': G, 'life': P}, fx=[('punch', 'life'), ('emoji', 'life', 'e_skull.png', 820, 1300, 200), ('sfx', 'life', 'r_fah.mp3', 0.3)]),
+      V(SMAG, 53.4, 55.2, hl={'everywhere': G}, fx=[('punch', 'everywhere'), ('tint', 'everywhere', '#3BE83B')]),
+    ], end=dict(img=(SMAG, 51.0), g=(1044, 448))),
+  'slcal': dict(top="Gentle Monster and Google built eyewear that helps you", music=('goodbye.mp3', 0.12),
+    scenes=[
+      V(SCAL, 10.7, 13.95, hl={'crazy': R}, fx=[('tint', 0, '#FF3030'), ('punch', 'crazy'), ('sfx', 'crazy', 'r_wow.mp3', 0.3)]),
+      V(SCAL, 0.0, 2.15, hl={'gemini': C}, fx=[('punch', 'Gemini')]),
+      V(SCAL, 2.15, 6.15, hl={'thursday': Y, 'meeting': G}, fx=[('punch', 'meeting')]),
+      V(SCAL, 6.15, 8.65, hl={'calendar': G, 'phone': R}, fx=[('punch', 'calendar'), ('sfx', 'calendar', 'r_correct.mp3', 0.3)]),
+      V(SCAL, 9.3, 10.45, hl={'wow': P}, fx=[('punch', 'Wow'), ('tint', 0, '#3BE83B'), ('emoji', 'Wow', 'e_laugh.png', 820, 1300, 200)]),
+    ], end=dict(img=(SCAL, 12.0), g=(1305, 280))),
+  'slfirst': dict(top="Silky tried Gentle Monster's intelligent eyewear for the first time", music=('goodbye.mp3', 0.12),
+    scenes=[
+      V(SFIRST, 12.15, 13.85, hl={'intelligent': G}, fx=[('tint', 0, '#3BE83B'), ('punch', 'intelligent'), ('sfx', 0, 'r_wow.mp3', 0.3)]),
+      V(SFIRST, 30.2, 32.7, hl={'blue': C, 'frame': Y}, fx=[('punch', 'blue')]),
+      V(SFIRST, 37.45, 40.1, fix={39.4: 'tint'}, hl={'never': R, 'tint': C}, fx=[('punch', 'tint')]),
+      V(SFIRST, 44.7, 46.45, hl={'indoor': G, 'outdoor': Y, 'off': R}, fx=[('punch', 'outdoor'), ('sfx', 'off', 'r_correct.mp3', 0.3)]),
+      V(SFIRST, 47.9, 49.0, hl={'like': P}, fx=[('punch', 'like'), ('tint', 'like', '#FF3BD4'), ('emoji', 'like', 'e_heart.png', 820, 1300, 200)]),
+    ], end=dict(img=(SFIRST, 44.0), g=(1320, 405))),
+  'lsweather': dict(top="Lacy asked Gemini a question and Gentle Monster eyewear answered", music=('goodbye.mp3', 0.12),
+    scenes=[
+      V(LWEATH, 12.45, 14.95, hl={'sick': R, 'actually': Y}, fx=[('tint', 0, '#FF3030'), ('punch', 'sick'), ('sfx', 0, 'r_wow.mp3', 0.3)]),
+      V(LWEATH, 2.05, 5.85, hl={'gemini': C, 'weather': Y}, fx=[('punch', 'weather')]),
+      V(LWEATH, 10.3, 12.35, hl={'sunny': Y, '74': G}, fx=[('punch', '74'), ('sfx', '74', 'r_correct.mp3', 0.3)]),
+      V(LWEATH, 15.0, 17.6, hl={'side': G}, fx=[('punch', 'side')]),
+      V(LWEATH, 17.6, 19.9, hl={'date': Y, 'gemini': C}, fx=[('punch', 'date')]),
+      V(LWEATH, 20.35, 22.5, hl={'stable': P}, fx=[('punch', 'stable'), ('tint', 'stable', '#FFE14A'), ('emoji', 'stable', 'e_laugh.png', 820, 1300, 200), ('sfx', 'stable', 'r_huh.mp3', 0.3)]),
+    ], end=dict(img=(LWEATH, 13.5), g=(1268, 317))),
+  'lsmusic': dict(top="Lacy testing Gentle Monster's intelligent eyewear live", music=('goodbye.mp3', 0.12),
+    scenes=[
+      V(LMUSIC, 10.85, 12.85, hl={'headphones': G}, fx=[('tint', 0, '#3BE83B'), ('punch', 'headphones'), ('sfx', 0, 'r_wow.mp3', 0.3)]),
+      V(LMUSIC, 4.4, 7.4, hl={'gosh': P, "can't": R}, fx=[('punch', 'hear')]),
+      V(LMUSIC, 25.5, 29.25, hl={'music': C, 'talking': Y}, fx=[('punch', 'music')]),
+      V(LMUSIC, 29.7, 31.05, hl={'pause': R, 'touch': G}, fx=[('punch', 'pause'), ('sfx', 'pause', 'r_correct.mp3', 0.3)]),
+      V(LMUSIC, 31.3, 32.95, hl={'anymore': R}, fx=[('punch', 'anymore'), ('tint', 'anymore', '#FF3030'), ('emoji', 'anymore', 'e_skull.png', 820, 1300, 200), ('sfx', 'anymore', 'r_fah.mp3', 0.3)]),
+    ], end=dict(img=(LMUSIC, 12.0), g=(914, 336))),
+  'lsdaddy': dict(top="Gentle Monster's intelligent eyewear made two languages feel like one", music=('goodbye.mp3', 0.12),
+    scenes=[
+      V(LDADDY, 24.45, 26.3, hl={'insane': R, 'crazy': P}, fx=[('tint', 0, '#FF3030'), ('punch', 'insane'), ('sfx', 0, 'r_wow.mp3', 0.3)]),
+      V(LDADDY, 18.3, 20.35, hl={'xin': Y, 'zhao': Y}, fx=[('punch', 'Xin', 1)]),
+      V(LDADDY, 23.03, 24.45, fix={23.02: ''}, hl={'full': G, 'conversation': G}, fx=[('punch', 'conversation'), ('sfx', 'conversation', 'r_correct.mp3', 0.3)]),
+      V(LDADDY, 26.45, 28.98, hl={'puppy': P, 'saying': Y}, fx=[('punch', 'puppy', 1), ('tint', 'What', '#FFE14A'), ('sfx', 'What', 'r_huh.mp3', 0.3)]),
+      V(LDADDY, 34.0, 38.0, hl={'daddy': R, 'works': G}, fx=[('punch', 'daddy'), ('emoji', 'daddy', 'e_skull.png', 820, 1300, 200), ('sfx', 'daddy', 'r_fah.mp3', 0.3), ('punch', 'works', 1)]),
+    ], end=dict(img=(LDADDY, 24.0), g=(270, 315))),
+  'lstarot': dict(top="Lacy testing Gemini in Gentle Monster's intelligent eyewear", music=('goodbye.mp3', 0.12),
+    scenes=[
+      V(LTAROT2, 3.15, 6.75, hl={'opportunities': G, 'reevaluating': R}, fx=[('tint', 0, '#FF3030'), ('punch', 'reevaluating'), ('sfx', 0, 'r_huh.mp3', 0.3)]),
+      V(LTAROT1, 4.35, 6.38, hl={'gemini': C, 'bad': Y}, fx=[('punch', 'gang')]),
+      V(LTAROT1, 6.38, 9.72, hl={'cards': Y, 'x': R, '-ray': R, 'vision': R}, fx=[('punch', 'vision'), ('emoji', 'vision', 'e_laugh.png', 820, 1300, 200), ('sfx', 'vision', 'r_ayo.mp3', 0.3)]),
+      V(LTAROT1, 16.0, 17.6, hl={'future': P}, fx=[('punch', 'future'), ('tint', 'future', '#FF3BD4')]),
+      V(LTAROT3, 44.25, 47.1, hl={'deep': R, 'gemini': C}, fx=[('punch', 'deep'), ('punch', 'deep', 1), ('emoji', 'deep', 'e_skull.png', 820, 1300, 200), ('sfx', 'deep', 'r_fah.mp3', 0.3)]),
+    ], end=dict(img=(LTAROT3, 45.5), g=(970, 261))),
+  'adlive': dict(top="Gentle Monster's intelligent eyewear just broke the language barrier", music=('goodbye.mp3', 0.12),
+    scenes=[
+      V(ALIVE, 33.82, 36.1, hl={'game': G, 'changing': G}, fx=[('tint', 0, '#3BE83B'), ('punch', 'changing'), ('sfx', 0, 'r_wow.mp3', 0.3)]),
+      V(ALIVE, 23.5, 24.65, hl={'cool': C}, fx=[('punch', 'cool')]),
+      V(ALIVE, 24.65, 28.45, hl={'live': Y, 'translation': G, 'sick': R}, fx=[('punch', 'sick'), ('sfx', 'sick', 'r_correct.mp3', 0.3)]),
+      V(ALIVE, 28.45, 33.82, hl={'conversation': C, 'real': Y, 'time': Y, 'understand': G}, fx=[('punch', 'real'), ('punch', 'understand')]),
+      V(ALIVE, 41.2, 42.4, hl={'dope': P}, fx=[('punch', 'dope', 1), ('tint', 'dope', '#FF3BD4'), ('emoji', 'dope', 'e_laugh.png', 820, 1300, 200)]),
+    ], end=dict(img=(ALIVE, 35.0), g=(951, 306))),
+  'jwdad': dict(top="Jason hyping up Gentle Monster's intelligent eyewear", music=('goodbye.mp3', 0.12),
+    scenes=[
+      V(JDAD, 32.38, 33.45, hl={'dad': R}, fx=[('tint', 0, '#FF3030'), ('punch', 'dad'), ('sfx', 0, 'r_aww.mp3', 0.3)]),
+      V(JDAD, 34.75, 35.5, hl={'trolling': Y}, fx=[('punch', 'trolling')]),
+      V(JDAD, 36.05, 38.65, hl={'friend': G, 'any': C, 'time': C}, fx=[('punch', 'friend'), ('emoji', 'friend', 'e_heart.png', 820, 1300, 200), ('sfx', 'friend', 'r_correct.mp3', 0.3)]),
+      V(JDAD, 41.15, 42.05, hl={'dad': R, 'call': G}, fx=[('punch', 'call'), ('tint', 'call', '#3BE83B')]),
+      V(JDAD, 32.38, 35.5, hl={'dad': R, 'trolling': Y}, fx=[('punch', 'dad'), ('emoji', 'trolling', 'e_laugh.png', 820, 1300, 200)]),
+    ], end=dict(img=(JDAD, 37.0), g=(895, 429))),
 }
 
 
@@ -177,7 +278,8 @@ def main(ids):
             dur = round((s['end'] - at) * FPS)
             ws = words(asrc, at, s['end'], s.get('fix', {}))
             for w in ws:
-                col = s.get('hl', {}).get(w['w'].lower())
+                hl = s.get('hl', {}); lw = w['w'].lower()
+                col = hl.get(lw) or hl.get(''.join(ch for ch in lw if ch.isalnum() or ch == "'"))
                 if col:
                     w['c'] = col
             def ref(r):
@@ -208,6 +310,19 @@ def main(ids):
         e = c['end']
         img = f"ls_{k}_end.jpg"
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', str(e['img'][1]), '-i', os.path.join(FOOT, e['img'][0] + '.mp4'), '-frames:v', '1', '-vf', 'scale=3414:1920:flags=lanczos,unsharp=5:5:0.55:5:5:0.0', '-q:v', '1', os.path.join(PUB, img)], check=True)
+        if 'g' in e:   # glasses at source (gx, gy): aim crop on them, arrow tip just left, sob emoji above-right
+            gx, gy = e['g']; K = 1920 / 1080; xc = int(min(1379, max(541, gx)))
+            gxf, gyf = 540 + (gx - xc) * K, gy * K
+            e = dict(e, x=xc, ax=int(gxf - 190 - 105), ay=int(gyf + 48), ex=int(gxf + 300), ey=int(gyf - 230), rot=0)
+        elif 'ax' not in e:   # auto: glasses ~40 % down the biggest face; arrow tip just left of them, emoji above-right
+            import cv2
+            im = cv2.imread(os.path.join(PUB, img)); g = cv2.cvtColor(cv2.resize(im, (1920, 1080)), cv2.COLOR_BGR2GRAY)
+            cc = cv2.CascadeClassifier(cv2.data.haarcascades + 'haarcascade_frontalface_default.xml')
+            fs = sorted(cc.detectMultiScale(g, 1.1, 5, minSize=(60, 60)), key=lambda r: -r[2])
+            fx_, fy_, fw_, fh_ = fs[0] if len(fs) else (e.get('x', 960) - 100, 300, 200, 200)
+            K = 1920 / 1080; gy = (fy_ + 0.42 * fh_) * K
+            e = dict(e, x=e.get('x', int(fx_ + fw_ / 2)), ax=int(540 - 0.5 * fw_ * K - 105), ay=int(gy + 48), ex=880, ey=int(max(300, gy - 230)), rot=0)
+            print(k, 'end face', fs[0] if len(fs) else None)
         trk = json.load(open(os.path.join(ROOT, 'split_track.json'))).get(k) if os.path.exists(os.path.join(ROOT, 'split_track.json')) else None
         if trk and c.get('single', True):  # single screen: face-tracked aim (haar every 0.5 s, smoothed)
             for sc, t in zip(scenes, trk):
