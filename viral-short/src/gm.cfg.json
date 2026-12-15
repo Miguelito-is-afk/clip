@@ -67,5 +67,586 @@
     9999
    ]
   ]
+ },
+ "gm02": {
+  "top": "Gentle Monster's intelligent eyewear translated that instantly",
+  "hl": {},
+  "cta": "",
+  "music": [
+   "goodbye",
+   0
+  ],
+  "musicVol": 0.1,
+  "intro": true,
+  "hardcut": false,
+  "cutSfx": "flash.mp3",
+  "src": "gm_gm02.mp4",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "tints": [
+   [
+    [
+     "main",
+     "sexy"
+    ],
+    "R"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "main",
+    "handsome"
+   ],
+   [
+    "main",
+    "sexy"
+   ],
+   [
+    "main",
+    "gorgeous"
+   ],
+   [
+    "main_c",
+    "Lacey"
+   ],
+   [
+    "main_c",
+    "translation"
+   ]
+  ],
+  "blowouts": [],
+  "blackFlash": [],
+  "streaks": [],
+  "extras": [],
+  "noSkull": true,
+  "topY": 215,
+  "topSize": 64,
+  "blurOff": [
+   [
+    0,
+    9999
+   ]
+  ]
+ },
+ "gm03": {
+  "top": "POV: Gentle Monster eyewear translates every word",
+  "hl": {},
+  "cta": "",
+  "music": [
+   "goodbye",
+   0
+  ],
+  "musicVol": 0.1,
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "src": "gm_gm03.mp4",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "tints": [
+   [
+    [
+     "main",
+     "kiss"
+    ],
+    "R"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "nice"
+   ],
+   [
+    "main",
+    "lips"
+   ],
+   [
+    "main",
+    "kiss"
+   ],
+   [
+    "main",
+    "accent"
+   ]
+  ],
+  "blowouts": [],
+  "blackFlash": [],
+  "streaks": [],
+  "extras": [
+   {
+    "at": [
+     "main",
+     "kiss"
+    ],
+    "kind": "png",
+    "file": "e_laugh.png",
+    "x": 830,
+    "y": 900
+   }
+  ],
+  "noSkull": true,
+  "topY": 215,
+  "topSize": 64,
+  "blurOff": [
+   [
+    0,
+    9999
+   ]
+  ]
+ },
+ "gm04": {
+  "top": "Gentle Monster's intelligent eyewear made two languages feel like one",
+  "hl": {},
+  "cta": "",
+  "music": [
+   "goodbye",
+   0
+  ],
+  "musicVol": 0.1,
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "src": "gm_gm04.mp4",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "tints": [
+   [
+    [
+     "main",
+     "conversation"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "clip"
+   ],
+   [
+    "main",
+    "insane"
+   ],
+   [
+    "main",
+    "conversation"
+   ],
+   [
+    "main",
+    "crazy"
+   ]
+  ],
+  "blowouts": [],
+  "blackFlash": [],
+  "streaks": [],
+  "extras": [],
+  "noSkull": true,
+  "topY": 215,
+  "topSize": 64,
+  "blurOff": [
+   [
+    0,
+    9999
+   ]
+  ]
+ },
+ "gm05": {
+  "top": "Lacy asked Gemini through Gentle Monster eyewear",
+  "hl": {},
+  "cta": "",
+  "music": [
+   "goodbye",
+   0
+  ],
+  "musicVol": 0.1,
+  "intro": true,
+  "hardcut": false,
+  "cutSfx": "flash.mp3",
+  "src": "gm_gm05.mp4",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "tints": [
+   [
+    [
+     "main",
+     "life"
+    ],
+    "R"
+   ],
+   [
+    [
+     "main_b",
+     "win"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "main",
+    "reevaluating"
+   ],
+   [
+    "main",
+    "life"
+   ],
+   [
+    "main_b",
+    "big"
+   ],
+   [
+    "main_b",
+    "tonight"
+   ]
+  ],
+  "blowouts": [],
+  "blackFlash": [],
+  "streaks": [],
+  "extras": [
+   {
+    "at": [
+     "main",
+     "life"
+    ],
+    "kind": "png",
+    "file": "e_sob.png",
+    "x": 830,
+    "y": 900
+   }
+  ],
+  "noSkull": true,
+  "topY": 215,
+  "topSize": 64,
+  "blurOff": [
+   [
+    0,
+    9999
+   ]
+  ]
+ },
+ "gm06": {
+  "top": "Ronaldo didn't expect Gentle Monster eyewear to know that",
+  "hl": {},
+  "cta": "",
+  "music": [
+   "goodbye",
+   0
+  ],
+  "musicVol": 0.1,
+  "intro": true,
+  "hardcut": false,
+  "cutSfx": "flash.mp3",
+  "src": "gm_gm06.mp4",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "tints": [
+   [
+    [
+     "main_b",
+     "wall"
+    ],
+    "R"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "main",
+    "ocean"
+   ],
+   [
+    "main",
+    "trick"
+   ],
+   [
+    "main_b",
+    "wall"
+   ],
+   [
+    "main_b",
+    "intelligent"
+   ]
+  ],
+  "blowouts": [],
+  "blackFlash": [],
+  "streaks": [],
+  "extras": [
+   {
+    "at": [
+     "main_b",
+     "intelligent"
+    ],
+    "kind": "png",
+    "file": "e_skull.png",
+    "x": 830,
+    "y": 900
+   }
+  ],
+  "noSkull": true,
+  "topY": 215,
+  "topSize": 64,
+  "blurOff": [
+   [
+    0,
+    9999
+   ]
+  ]
+ },
+ "gm07": {
+  "top": "he did not expect Gemini to know that",
+  "hl": {},
+  "cta": "",
+  "music": [
+   "goodbye",
+   0
+  ],
+  "musicVol": 0.1,
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "src": "gm_gm07.mp4",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "tints": [
+   [
+    [
+     "hook",
+     "UFO"
+    ],
+    "R"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "witchcraft"
+   ],
+   [
+    "hook",
+    "UFO"
+   ],
+   [
+    "main",
+    "alien"
+   ],
+   [
+    "main_b",
+    "Bermuda"
+   ],
+   [
+    "main_b",
+    "dangerous"
+   ]
+  ],
+  "blowouts": [],
+  "blackFlash": [],
+  "streaks": [],
+  "extras": [],
+  "noSkull": true,
+  "topY": 215,
+  "topSize": 64,
+  "blurOff": [
+   [
+    0,
+    9999
+   ]
+  ]
+ },
+ "gm08": {
+  "top": "Lacy was NOT ready for Gentle Monster's new eyewear",
+  "hl": {},
+  "cta": "",
+  "music": [
+   "goodbye",
+   0
+  ],
+  "musicVol": 0.1,
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "src": "gm_gm08.mp4",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "tints": [
+   [
+    [
+     "main",
+     "revolutionary"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "English"
+   ],
+   [
+    "main",
+    "nuts"
+   ],
+   [
+    "main",
+    "revolutionary"
+   ],
+   [
+    "main",
+    "missing"
+   ]
+  ],
+  "blowouts": [],
+  "blackFlash": [],
+  "streaks": [],
+  "extras": [],
+  "noSkull": true,
+  "topY": 215,
+  "topSize": 64,
+  "blurOff": [
+   [
+    0,
+    9999
+   ]
+  ]
+ },
+ "gm09": {
+  "top": "Silky can't get over Gentle Monster's intelligent eyewear",
+  "hl": {},
+  "cta": "",
+  "music": [
+   "goodbye",
+   0
+  ],
+  "musicVol": 0.1,
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "src": "gm_gm09.mp4",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "tints": [
+   [
+    [
+     "hook",
+     "insane"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "smart"
+   ],
+   [
+    "hook",
+    "insane"
+   ],
+   [
+    "main_c",
+    "Bengali"
+   ],
+   [
+    "main_c",
+    "Chinese"
+   ]
+  ],
+  "blowouts": [],
+  "blackFlash": [],
+  "streaks": [],
+  "extras": [],
+  "noSkull": true,
+  "topY": 215,
+  "topSize": 64,
+  "blurOff": [
+   [
+    0,
+    9999
+   ]
+  ]
+ },
+ "gm10": {
+  "top": "Silky needs Gentle Monster's intelligent eyewear now",
+  "hl": {},
+  "cta": "",
+  "music": [
+   "goodbye",
+   0
+  ],
+  "musicVol": 0.1,
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "src": "gm_gm10.mp4",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "tints": [
+   [
+    [
+     "main",
+     "AirPods"
+    ],
+    "R"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "immediately"
+   ],
+   [
+    "main",
+    "insane"
+   ],
+   [
+    "main",
+    "never"
+   ],
+   [
+    "main",
+    "AirPods"
+   ]
+  ],
+  "blowouts": [],
+  "blackFlash": [],
+  "streaks": [],
+  "extras": [
+   {
+    "at": [
+     "main",
+     "AirPods"
+    ],
+    "kind": "png",
+    "file": "e_sob.png",
+    "x": 830,
+    "y": 900
+   }
+  ],
+  "noSkull": true,
+  "topY": 215,
+  "topSize": 64,
+  "blurOff": [
+   [
+    0,
+    9999
+   ]
+  ]
  }
 }
