@@ -1,0 +1,524 @@
+[
+ {
+  "id": "gm02",
+  "src": "/tmp/claude-0/s/435160306231/scratchpad/dbx/src/Marlon/Marlon_00-58-05_1444_translation.mp4",
+  "tx": "/tmp/claude-0/s/435160306231/scratchpad/tx/Marlon_00-58-05_1444_translation.json",
+  "top": "Gentle Monster's intelligent eyewear translated that instantly",
+  "scenes": [
+   {
+    "id": "main",
+    "a": 33.7,
+    "b": 41.2
+   },
+   {
+    "id": "main_b",
+    "a": 43.6,
+    "b": 45.8
+   },
+   {
+    "id": "main_c",
+    "a": 49.4,
+    "b": 57.7
+   }
+  ],
+  "punch": [
+   [
+    "main",
+    "handsome"
+   ],
+   [
+    "main",
+    "sexy"
+   ],
+   [
+    "main",
+    "gorgeous"
+   ],
+   [
+    "main_c",
+    "Lacey"
+   ],
+   [
+    "main_c",
+    "translation"
+   ]
+  ],
+  "tints": [
+   [
+    [
+     "main",
+     "sexy"
+    ],
+    "R"
+   ]
+  ],
+  "fix": {
+   "Lacey.": "Lacy.",
+   "Lacey,": "Lacy,",
+   "changed": "chains"
+  }
+ },
+ {
+  "id": "gm03",
+  "src": "/tmp/claude-0/s/435160306231/scratchpad/dbx/src/Lacy/Lacy_02-53-35_1433_translation_edited.mp4",
+  "tx": "/tmp/claude-0/s/435160306231/scratchpad/tx/Lacy_02-53-35_1433_translation_edited.json",
+  "top": "POV: Gentle Monster eyewear translates every word",
+  "scenes": [
+   {
+    "id": "hook",
+    "a": 21.0,
+    "b": 23.5
+   },
+   {
+    "id": "main",
+    "a": 0.8,
+    "b": 20.9,
+    "subs": [
+     [
+      1.5,
+      8.6,
+      "*speaking Swedish*"
+     ]
+    ]
+   }
+  ],
+  "punch": [
+   [
+    "hook",
+    "nice"
+   ],
+   [
+    "main",
+    "lips"
+   ],
+   [
+    "main",
+    "kiss"
+   ],
+   [
+    "main",
+    "accent"
+   ]
+  ],
+  "tints": [
+   [
+    [
+     "main",
+     "kiss"
+    ],
+    "R"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "main",
+     "kiss"
+    ],
+    "kind": "png",
+    "file": "e_laugh.png",
+    "x": 830,
+    "y": 900
+   }
+  ]
+ },
+ {
+  "id": "gm04",
+  "src": "/tmp/claude-0/s/435160306231/scratchpad/dbx/src/Adapt/Adapt_01-01-52_1448_translation_edited.mp4",
+  "tx": "/tmp/claude-0/s/435160306231/scratchpad/tx/Adapt_01-01-52_1448_translation_edited.json",
+  "top": "Gentle Monster's intelligent eyewear made two languages feel like one",
+  "scenes": [
+   {
+    "id": "hook",
+    "a": 13.9,
+    "b": 15.6
+   },
+   {
+    "id": "main",
+    "a": 0.4,
+    "b": 10.6
+   }
+  ],
+  "fix": {
+   "It": "",
+   "fucked.": ""
+  },
+  "punch": [
+   [
+    "hook",
+    "clip"
+   ],
+   [
+    "main",
+    "insane"
+   ],
+   [
+    "main",
+    "conversation"
+   ],
+   [
+    "main",
+    "crazy"
+   ]
+  ],
+  "tints": [
+   [
+    [
+     "main",
+     "conversation"
+    ],
+    "G"
+   ]
+  ]
+ },
+ {
+  "id": "gm05",
+  "src": "/tmp/claude-0/s/435160306231/scratchpad/dbx/src/Lacy/Lacy_02-44-54_1425_gemini.mp4",
+  "tx": "/tmp/claude-0/s/435160306231/scratchpad/tx/Lacy_02-44-54_1425_gemini.json",
+  "top": "Lacy asked Gemini through Gentle Monster eyewear",
+  "scenes": [
+   {
+    "id": "main",
+    "a": 2.9,
+    "b": 8.4
+   },
+   {
+    "id": "main_b",
+    "a": 22.5,
+    "b": 26.0
+   }
+  ],
+  "fix": {
+   "a": ""
+  },
+  "punch": [
+   [
+    "main",
+    "reevaluating"
+   ],
+   [
+    "main",
+    "life"
+   ],
+   [
+    "main_b",
+    "big"
+   ],
+   [
+    "main_b",
+    "tonight"
+   ]
+  ],
+  "tints": [
+   [
+    [
+     "main",
+     "life"
+    ],
+    "R"
+   ],
+   [
+    [
+     "main_b",
+     "win"
+    ],
+    "G"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "main",
+     "life"
+    ],
+    "kind": "png",
+    "file": "e_sob.png",
+    "x": 830,
+    "y": 900
+   }
+  ]
+ },
+ {
+  "id": "gm06",
+  "src": "/tmp/claude-0/s/435160306231/scratchpad/dbx/src/StableRonaldo/StableRonaldo_03-06-03_1421_gemini.mp4",
+  "tx": "/tmp/claude-0/s/435160306231/scratchpad/tx/StableRonaldo_03-06-03_1421_gemini.json",
+  "top": "Ronaldo didn't expect Gentle Monster eyewear to know that",
+  "scenes": [
+   {
+    "id": "main",
+    "a": 1.0,
+    "b": 9.4
+   },
+   {
+    "id": "main_b",
+    "a": 15.0,
+    "b": 23.6
+   }
+  ],
+  "fix": {
+   "That": "",
+   "it's": "",
+   "not": "",
+   "actually": ""
+  },
+  "punch": [
+   [
+    "main",
+    "ocean"
+   ],
+   [
+    "main",
+    "trick"
+   ],
+   [
+    "main_b",
+    "wall"
+   ],
+   [
+    "main_b",
+    "intelligent"
+   ]
+  ],
+  "tints": [
+   [
+    [
+     "main_b",
+     "wall"
+    ],
+    "R"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "main_b",
+     "intelligent"
+    ],
+    "kind": "png",
+    "file": "e_skull.png",
+    "x": 830,
+    "y": 900
+   }
+  ]
+ },
+ {
+  "id": "gm07",
+  "src": "/tmp/claude-0/s/435160306231/scratchpad/dbx/src/Adapt/Adapt_00-29-04_1415_gemini.mp4",
+  "tx": "/tmp/claude-0/s/435160306231/scratchpad/tx/Adapt_00-29-04_1415_gemini.json",
+  "top": "he did not expect Gemini to know that",
+  "scenes": [
+   {
+    "id": "hook",
+    "a": 23.9,
+    "b": 28.3
+   },
+   {
+    "id": "main",
+    "a": 5.1,
+    "b": 7.4
+   },
+   {
+    "id": "main_b",
+    "a": 17.1,
+    "b": 23.9
+   }
+  ],
+  "punch": [
+   [
+    "hook",
+    "witchcraft"
+   ],
+   [
+    "hook",
+    "UFO"
+   ],
+   [
+    "main",
+    "alien"
+   ],
+   [
+    "main_b",
+    "Bermuda"
+   ],
+   [
+    "main_b",
+    "dangerous"
+   ]
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "UFO"
+    ],
+    "R"
+   ]
+  ]
+ },
+ {
+  "id": "gm08",
+  "src": "/tmp/claude-0/s/435160306231/scratchpad/dbx/src/Lacy/Lacy_02-40-45_1420_translation.mp4",
+  "tx": "/tmp/claude-0/s/435160306231/scratchpad/tx/Lacy_02-40-45_1420_translation.json",
+  "top": "Lacy was NOT ready for Gentle Monster's new eyewear",
+  "scenes": [
+   {
+    "id": "hook",
+    "a": 12.3,
+    "b": 15.6
+   },
+   {
+    "id": "main",
+    "a": 0.0,
+    "b": 11.8
+   }
+  ],
+  "fix": {
+   "-": ""
+  },
+  "punch": [
+   [
+    "hook",
+    "English"
+   ],
+   [
+    "main",
+    "nuts"
+   ],
+   [
+    "main",
+    "revolutionary"
+   ],
+   [
+    "main",
+    "missing"
+   ]
+  ],
+  "tints": [
+   [
+    [
+     "main",
+     "revolutionary"
+    ],
+    "G"
+   ]
+  ]
+ },
+ {
+  "id": "gm09",
+  "src": "/tmp/claude-0/s/435160306231/scratchpad/dbx/src/Silky/Silky_00-59-55_1433_translation_edited.mp4",
+  "tx": "/tmp/claude-0/s/435160306231/scratchpad/tx/Silky_00-59-55_1433_translation_edited.json",
+  "top": "Silky can't get over Gentle Monster's intelligent eyewear",
+  "scenes": [
+   {
+    "id": "hook",
+    "a": 41.0,
+    "b": 45.2
+   },
+   {
+    "id": "main",
+    "a": 2.5,
+    "b": 6.6
+   },
+   {
+    "id": "main_b",
+    "a": 28.9,
+    "b": 30.3
+   },
+   {
+    "id": "main_c",
+    "a": 36.2,
+    "b": 41.0
+   }
+  ],
+  "punch": [
+   [
+    "hook",
+    "smart"
+   ],
+   [
+    "hook",
+    "insane"
+   ],
+   [
+    "main_c",
+    "Bengali"
+   ],
+   [
+    "main_c",
+    "Chinese"
+   ]
+  ],
+  "tints": [
+   [
+    [
+     "hook",
+     "insane"
+    ],
+    "G"
+   ]
+  ]
+ },
+ {
+  "id": "gm10",
+  "src": "/tmp/claude-0/s/435160306231/scratchpad/dbx/src/Silky/Silky_01-15-50_1449_reaction.mp4",
+  "tx": "/tmp/claude-0/s/435160306231/scratchpad/tx/Silky_01-15-50_1449_reaction.json",
+  "top": "Silky needs Gentle Monster's intelligent eyewear now",
+  "scenes": [
+   {
+    "id": "hook",
+    "a": 48.8,
+    "b": 51.7
+   },
+   {
+    "id": "main",
+    "a": 32.6,
+    "b": 48.5
+   }
+  ],
+  "fix": {
+   "Air": "AirPods",
+   "Pop": "Pro",
+   "Po": "",
+   "3s.": "3s,"
+  },
+  "punch": [
+   [
+    "hook",
+    "immediately"
+   ],
+   [
+    "main",
+    "insane"
+   ],
+   [
+    "main",
+    "never"
+   ],
+   [
+    "main",
+    "AirPods"
+   ]
+  ],
+  "tints": [
+   [
+    [
+     "main",
+     "AirPods"
+    ],
+    "R"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "main",
+     "AirPods"
+    ],
+    "kind": "png",
+    "file": "e_sob.png",
+    "x": 830,
+    "y": 900
+   }
+  ]
+ }
+]
