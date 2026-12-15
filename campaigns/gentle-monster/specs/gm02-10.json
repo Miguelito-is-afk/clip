@@ -314,11 +314,6 @@
   "top": "he did not expect Gemini to know that",
   "scenes": [
    {
-    "id": "hook",
-    "a": 23.9,
-    "b": 28.3
-   },
-   {
     "id": "main",
     "a": 5.1,
     "b": 7.4
@@ -327,15 +322,20 @@
     "id": "main_b",
     "a": 17.1,
     "b": 23.9
+   },
+   {
+    "id": "main_c",
+    "a": 23.9,
+    "b": 28.3
    }
   ],
   "punch": [
    [
-    "hook",
+    "main_c",
     "witchcraft"
    ],
    [
-    "hook",
+    "main_c",
     "UFO"
    ],
    [
@@ -354,7 +354,7 @@
   "tints": [
    [
     [
-     "hook",
+     "main_c",
      "UFO"
     ],
     "R"

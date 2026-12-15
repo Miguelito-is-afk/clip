@@ -412,7 +412,7 @@
   ],
   "musicVol": 0.1,
   "intro": true,
-  "hardcut": true,
+  "hardcut": false,
   "cutSfx": "flash.mp3",
   "src": "gm_gm07.mp4",
   "ctaAt": null,
@@ -421,7 +421,7 @@
   "tints": [
    [
     [
-     "hook",
+     "main_c",
      "UFO"
     ],
     "R"
@@ -430,11 +430,11 @@
   "rizz": [],
   "punch": [
    [
-    "hook",
+    "main_c",
     "witchcraft"
    ],
    [
-    "hook",
+    "main_c",
     "UFO"
    ],
    [
