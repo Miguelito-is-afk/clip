@@ -1,0 +1,8 @@
+[{"id": "gm01", "src": "/tmp/claude-0/s/435160306231/scratchpad/dbx/src/Lacy/Lacy_03-06-37_1446_gemini_edited.mp4",
+  "tx": "/tmp/claude-0/s/435160306231/scratchpad/tx/Lacy_03-06-37_1446_gemini_edited.json",
+  "top": "Gentle Monster made eyewear that talks back",
+  "fix": {"Grift,": "", "grift": "", "Como": "¿Cómo", "téamas?": "te llamas?", "I've": "", "lost.": ""},
+  "scenes": [{"id": "hook", "a": 19.05, "b": 22.3}, {"id": "main", "a": 0.0, "b": 18.6}],
+  "punch": [["hook", "papi"], ["main", "daddy"], ["main", "glasses"], ["main", "cutscene"]],
+  "tints": [[["hook", "Jesus"], "R"]],
+  "extras": [{"at": ["main", "cutscene"], "kind": "png", "file": "e_sob.png", "x": 820, "y": 900}]}]

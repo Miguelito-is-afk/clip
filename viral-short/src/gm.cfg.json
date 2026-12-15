@@ -1,0 +1,71 @@
+{
+ "gm01": {
+  "top": "Gentle Monster made eyewear that talks back",
+  "hl": {},
+  "cta": "",
+  "music": [
+   "goodbye",
+   0
+  ],
+  "musicVol": 0.1,
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "src": "gm_gm01.mp4",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "tints": [
+   [
+    [
+     "hook",
+     "Jesus"
+    ],
+    "R"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "papi"
+   ],
+   [
+    "main",
+    "daddy"
+   ],
+   [
+    "main",
+    "glasses"
+   ],
+   [
+    "main",
+    "cutscene"
+   ]
+  ],
+  "blowouts": [],
+  "blackFlash": [],
+  "streaks": [],
+  "extras": [
+   {
+    "at": [
+     "main",
+     "cutscene"
+    ],
+    "kind": "png",
+    "file": "e_sob.png",
+    "x": 820,
+    "y": 900
+   }
+  ],
+  "noSkull": true,
+  "topY": 215,
+  "topSize": 64,
+  "blurOff": [
+   [
+    0,
+    9999
+   ]
+  ]
+ }
+}
