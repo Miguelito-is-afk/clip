@@ -60,7 +60,7 @@ def main():
             'cutSfx': 'flash.mp3', 'src': f'gm_{c["id"]}.mp4', 'ctaAt': None, 'track': '', 'calls': [],
             'tints': c.get('tints', []), 'rizz': [], 'punch': c.get('punch', []), 'blowouts': c.get('blowouts', []),
             'blackFlash': c.get('blackFlash', []), 'streaks': c.get('streaks', []), 'extras': c.get('extras', []),
-            'noSkull': True, 'topY': c.get('topY', 215), 'topSize': c.get('topSize', 64), 'blurOff': [[0, 9999]]}
+            'noSkull': True, 'topY': c.get('topY', 215 if len(c['top']) <= 44 else 165), 'topSize': c.get('topSize', 64 if len(c['top']) <= 44 else 56), 'blurOff': [[0, 9999]]}
         print(c['id'], sum(s['durationInFrames'] for s in scenes) / FPS, 's')
     json.dump(CFG, open(cfgp, 'w'), indent=1); json.dump(GEN, open(genp, 'w'))
 
