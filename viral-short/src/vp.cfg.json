@@ -1,35 +1,36 @@
 {
- "tlntrip": {
-  "top": "Grant teaches Trevor how to rip National Treasures",
+ "tllayer": {
+  "top": "Trevor on why this offense is a whole other level",
   "hl": {
-   "National": "#FFD400",
-   "Treasures": "#FFD400"
+   "whole": "#3BE83B",
+   "other": "#3BE83B",
+   "level": "#3BE83B"
   },
   "cta": "",
   "music": [
    "goodbye",
-   15
+   80
   ],
   "musicVol": 0.4,
   "intro": true,
   "hardcut": true,
   "cutSfx": "flash.mp3",
-  "src": "tl_nt.mp4",
+  "src": "tl_coen.mp4",
   "ctaAt": null,
   "track": "",
   "calls": [],
   "tints": [
    [
     [
-     "hook",
-     "electric"
+     "hook_b",
+     "layer"
     ],
     "G"
    ],
    [
     [
-     "main_d",
-     "National"
+     "main",
+     "much"
     ],
     "G"
    ]
@@ -38,61 +39,53 @@
   "punch": [
    [
     "hook",
-    "hit"
+    "whole"
    ],
    [
-    "hook",
-    "Trevor"
+    "hook_b",
+    "layer"
    ],
    [
-    "hook",
-    "electric"
+    "hook_b",
+    "diagnose"
    ],
    [
-    "main",
-    "napkin"
-   ],
-   [
-    "main",
-    "nicer"
+    "hook_b",
+    "defense"
    ],
    [
     "main",
-    "swoosh"
+    "past"
+   ],
+   [
+    "main",
+    "different."
+   ],
+   [
+    "main",
+    "quarterbacks,"
    ],
    [
     "main_b",
-    "show"
+    "huddle,"
    ],
    [
     "main_b",
-    "risk"
+    "run"
    ],
    [
     "main_b",
-    "hands"
+    "protection"
    ],
    [
     "main_c",
-    "sweat"
-   ],
-   [
-    "main_d",
-    "boxes"
-   ],
-   [
-    "main_d",
-    "nice"
-   ],
-   [
-    "main_d",
-    "National"
+    "prepared"
    ]
   ],
   "blowouts": [
    [
-    "hook",
-    "electric"
+    "hook_b",
+    "layer"
    ]
   ],
   "blackFlash": [
@@ -102,60 +95,38 @@
   ],
   "streaks": [
    [
-    "main_c"
+    "main"
    ],
    [
-    "main_d"
+    "main_c"
    ]
   ],
   "extras": [
    {
     "at": [
-     "hook",
-     "electric"
+     "hook_b",
+     "diagnose"
     ],
-    "kind": "ov",
-    "file": "r_gflash.mp4",
-    "dur": 30,
-    "op": 0.9
-   },
-   {
-    "at": [
-     "hook",
-     "electric"
-    ],
-    "off": 2,
     "kind": "sfx",
-    "file": "r_shock.mp3",
-    "v": 0.35
+    "file": "r_correct.mp3",
+    "v": 0.4
    },
    {
     "at": [
      "main",
-     "napkin"
+     "quarterbacks,"
     ],
     "kind": "png",
-    "file": "e_laugh.png",
+    "file": "e_think.png",
     "dur": 30,
     "x": 820,
     "y": 700,
-    "size": 180,
-    "sfx": "r_huh.mp3",
-    "sv": 0.3
+    "size": 170
    },
    {
     "at": [
      "main_b",
-     "risk"
-    ],
-    "kind": "sfx",
-    "file": "r_suspense.mp3",
-    "v": 0.3
-   },
-   {
-    "at": [
-     "main_d",
-     "National"
+     "protection"
     ],
     "kind": "sfx",
     "file": "r_ding.mp3",
@@ -165,10 +136,10 @@
   "ask": [
    {
     "at": [
-     "main_d",
-     "nice"
+     "main_c",
+     "got"
     ],
-    "text": "Would YOU rip NT? \ud83d\udc8e"
+    "text": "Could YOU learn this offense? \ud83e\udde0"
    }
   ]
  }
