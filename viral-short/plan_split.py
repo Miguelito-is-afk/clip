@@ -154,7 +154,7 @@ CLIPS = {
     ],
     end=dict(img=(RNUTS, 30.5), x=930, ax=335, ay=853, ex=880, ey=620, rot=0)),
   # ---- batch 2026-12-14: 10 new box-mode clips (one camera each, same view a/b) ----
-  'slmaps': dict(top="Gentle Monster's intelligent eyewear does way more than look good", music=('goodbye.mp3', 0.12),
+  'slmaps': dict(jc=True, top="Gentle Monster's intelligent eyewear does way more than look good", music=('goodbye.mp3', 0.12),
     scenes=[
       V(SMAPS, 28.85, 31.0, hl={'crazy': R, 'actually': Y}, fx=[('tint', 0, '#FF3030'), ('punch', 'crazy'), ('sfx', 0, 'r_wow.mp3', 0.3)]),
       V(SMAPS, 15.55, 18.36, hl={'navigation': G, 'maps': C}, fx=[('punch', 'navigation')]),
@@ -163,7 +163,7 @@ CLIPS = {
       V(SMAPS, 24.5, 27.9, hl={'left': C, 'right': P}, fx=[('punch', 'left'), ('punch', 'right'), ('tint', 'right', '#3BE83B')]),
       V(SMAPS, 38.5, 40.95, fix={40.16: '', 40.5: ''}, hl={'imagine': Y, 'left': G}, fx=[('punch', 'left'), ('emoji', 'left', 'e_laugh.png', 820, 1300, 200), ('sfx', 'left', 'r_huh.mp3', 0.3)]),
     ], end=dict(img=(SMAPS, 30.2), g=(988, 373))),
-  'slmag': dict(top="Silky can't get over Gentle Monster's intelligent eyewear", music=('goodbye.mp3', 0.12),
+  'slmag': dict(jc=True, top="Silky can't get over Gentle Monster's intelligent eyewear", music=('goodbye.mp3', 0.12),
     scenes=[
       V(SMAG, 48.9, 51.45, hl={'immediately': R, 'these': G}, fx=[('tint', 0, '#FF3030'), ('punch', 'immediately'), ('sfx', 0, 'r_wow.mp3', 0.3)]),
       V(SMAG, 5.65, 9.05, hl={'magazine': C, 'says': Y}, fx=[('punch', 'magazine')]),
@@ -172,7 +172,7 @@ CLIPS = {
       V(SMAG, 39.25, 41.7, hl={'never': G, 'life': P}, fx=[('punch', 'life'), ('emoji', 'life', 'e_skull.png', 820, 1300, 200), ('sfx', 'life', 'r_fah.mp3', 0.3)]),
       V(SMAG, 53.4, 55.2, hl={'everywhere': G}, fx=[('punch', 'everywhere'), ('tint', 'everywhere', '#3BE83B')]),
     ], end=dict(img=(SMAG, 51.0), g=(1044, 448))),
-  'slcal': dict(top="Gentle Monster and Google built eyewear that helps you", music=('goodbye.mp3', 0.12),
+  'slcal': dict(jc=True, top="Gentle Monster and Google built eyewear that helps you", music=('goodbye.mp3', 0.12),
     scenes=[
       V(SCAL, 10.7, 13.95, hl={'crazy': R}, fx=[('tint', 0, '#FF3030'), ('punch', 'crazy'), ('sfx', 'crazy', 'r_wow.mp3', 0.3)]),
       V(SCAL, 0.0, 2.15, hl={'gemini': C}, fx=[('punch', 'Gemini')]),
@@ -180,7 +180,7 @@ CLIPS = {
       V(SCAL, 6.15, 8.65, hl={'calendar': G, 'phone': R}, fx=[('punch', 'calendar'), ('sfx', 'calendar', 'r_correct.mp3', 0.3)]),
       V(SCAL, 9.3, 10.45, hl={'wow': P}, fx=[('punch', 'Wow'), ('tint', 0, '#3BE83B'), ('emoji', 'Wow', 'e_laugh.png', 820, 1300, 200)]),
     ], end=dict(img=(SCAL, 12.0), g=(1305, 280))),
-  'slfirst': dict(top="Silky tried Gentle Monster's intelligent eyewear for the first time", music=('goodbye.mp3', 0.12),
+  'slfirst': dict(jc=True, top="Silky tried Gentle Monster's intelligent eyewear for the first time", music=('goodbye.mp3', 0.12),
     scenes=[
       V(SFIRST, 12.15, 13.85, hl={'intelligent': G}, fx=[('tint', 0, '#3BE83B'), ('punch', 'intelligent'), ('sfx', 0, 'r_wow.mp3', 0.3)]),
       V(SFIRST, 30.2, 32.7, hl={'blue': C, 'frame': Y}, fx=[('punch', 'blue')]),
@@ -188,7 +188,7 @@ CLIPS = {
       V(SFIRST, 44.7, 46.45, hl={'indoor': G, 'outdoor': Y, 'off': R}, fx=[('punch', 'outdoor'), ('sfx', 'off', 'r_correct.mp3', 0.3)]),
       V(SFIRST, 47.9, 49.0, hl={'like': P}, fx=[('punch', 'like'), ('tint', 'like', '#FF3BD4'), ('emoji', 'like', 'e_heart.png', 820, 1300, 200)]),
     ], end=dict(img=(SFIRST, 44.0), g=(1320, 405))),
-  'lsweather': dict(top="Lacy asked Gemini a question and Gentle Monster eyewear answered", music=('goodbye.mp3', 0.12),
+  'lsweather': dict(jc=True, top="Lacy asked Gemini a question and Gentle Monster eyewear answered", music=('goodbye.mp3', 0.12),
     scenes=[
       V(LWEATH, 12.45, 14.95, hl={'sick': R, 'actually': Y}, fx=[('tint', 0, '#FF3030'), ('punch', 'sick'), ('sfx', 0, 'r_wow.mp3', 0.3)]),
       V(LWEATH, 2.05, 5.85, hl={'gemini': C, 'weather': Y}, fx=[('punch', 'weather')]),
@@ -197,7 +197,7 @@ CLIPS = {
       V(LWEATH, 17.6, 19.9, hl={'date': Y, 'gemini': C}, fx=[('punch', 'date')]),
       V(LWEATH, 20.35, 22.5, hl={'stable': P}, fx=[('punch', 'stable'), ('tint', 'stable', '#FFE14A'), ('emoji', 'stable', 'e_laugh.png', 820, 1300, 200), ('sfx', 'stable', 'r_huh.mp3', 0.3)]),
     ], end=dict(img=(LWEATH, 13.5), g=(1268, 317))),
-  'lsmusic': dict(top="Lacy testing Gentle Monster's intelligent eyewear live", music=('goodbye.mp3', 0.12),
+  'lsmusic': dict(jc=True, top="Lacy testing Gentle Monster's intelligent eyewear live", music=('goodbye.mp3', 0.12),
     scenes=[
       V(LMUSIC, 10.85, 12.85, hl={'headphones': G}, fx=[('tint', 0, '#3BE83B'), ('punch', 'headphones'), ('sfx', 0, 'r_wow.mp3', 0.3)]),
       V(LMUSIC, 4.4, 7.4, hl={'gosh': P, "can't": R}, fx=[('punch', 'hear')]),
@@ -205,7 +205,7 @@ CLIPS = {
       V(LMUSIC, 29.7, 31.05, hl={'pause': R, 'touch': G}, fx=[('punch', 'pause'), ('sfx', 'pause', 'r_correct.mp3', 0.3)]),
       V(LMUSIC, 31.3, 32.95, hl={'anymore': R}, fx=[('punch', 'anymore'), ('tint', 'anymore', '#FF3030'), ('emoji', 'anymore', 'e_skull.png', 820, 1300, 200), ('sfx', 'anymore', 'r_fah.mp3', 0.3)]),
     ], end=dict(img=(LMUSIC, 12.0), g=(914, 336))),
-  'lsdaddy': dict(top="Gentle Monster's intelligent eyewear made two languages feel like one", music=('goodbye.mp3', 0.12),
+  'lsdaddy': dict(jc=True, top="Gentle Monster's intelligent eyewear made two languages feel like one", music=('goodbye.mp3', 0.12),
     scenes=[
       V(LDADDY, 24.45, 26.3, hl={'insane': R, 'crazy': P}, fx=[('tint', 0, '#FF3030'), ('punch', 'insane'), ('sfx', 0, 'r_wow.mp3', 0.3)]),
       V(LDADDY, 18.3, 20.35, hl={'xin': Y, 'zhao': Y}, fx=[('punch', 'Xin', 1)]),
@@ -213,7 +213,7 @@ CLIPS = {
       V(LDADDY, 26.45, 28.98, hl={'puppy': P, 'saying': Y}, fx=[('punch', 'puppy', 1), ('tint', 'What', '#FFE14A'), ('sfx', 'What', 'r_huh.mp3', 0.3)]),
       V(LDADDY, 34.0, 38.0, hl={'daddy': R, 'works': G}, fx=[('punch', 'daddy'), ('emoji', 'daddy', 'e_skull.png', 820, 1300, 200), ('sfx', 'daddy', 'r_fah.mp3', 0.3), ('punch', 'works', 1)]),
     ], end=dict(img=(LDADDY, 24.0), g=(270, 315))),
-  'lstarot': dict(top="Lacy testing Gemini in Gentle Monster's intelligent eyewear", music=('goodbye.mp3', 0.12),
+  'lstarot': dict(jc=True, top="Lacy testing Gemini in Gentle Monster's intelligent eyewear", music=('goodbye.mp3', 0.12),
     scenes=[
       V(LTAROT2, 3.15, 6.75, hl={'opportunities': G, 'reevaluating': R}, fx=[('tint', 0, '#FF3030'), ('punch', 'reevaluating'), ('sfx', 0, 'r_huh.mp3', 0.3)]),
       V(LTAROT1, 4.35, 6.38, hl={'gemini': C, 'bad': Y}, fx=[('punch', 'gang')]),
@@ -221,7 +221,7 @@ CLIPS = {
       V(LTAROT1, 16.0, 17.6, hl={'future': P}, fx=[('punch', 'future'), ('tint', 'future', '#FF3BD4')]),
       V(LTAROT3, 44.25, 47.1, hl={'deep': R, 'gemini': C}, fx=[('punch', 'deep'), ('punch', 'deep', 1), ('emoji', 'deep', 'e_skull.png', 820, 1300, 200), ('sfx', 'deep', 'r_fah.mp3', 0.3)]),
     ], end=dict(img=(LTAROT3, 45.5), g=(970, 261))),
-  'adlive': dict(top="Gentle Monster's intelligent eyewear just broke the language barrier", music=('goodbye.mp3', 0.12),
+  'adlive': dict(jc=True, top="Gentle Monster's intelligent eyewear just broke the language barrier", music=('goodbye.mp3', 0.12),
     scenes=[
       V(ALIVE, 33.82, 36.1, hl={'game': G, 'changing': G}, fx=[('tint', 0, '#3BE83B'), ('punch', 'changing'), ('sfx', 0, 'r_wow.mp3', 0.3)]),
       V(ALIVE, 23.5, 24.65, hl={'cool': C}, fx=[('punch', 'cool')]),
@@ -229,7 +229,7 @@ CLIPS = {
       V(ALIVE, 28.45, 33.82, hl={'conversation': C, 'real': Y, 'time': Y, 'understand': G}, fx=[('punch', 'real'), ('punch', 'understand')]),
       V(ALIVE, 41.2, 42.4, hl={'dope': P}, fx=[('punch', 'dope', 1), ('tint', 'dope', '#FF3BD4'), ('emoji', 'dope', 'e_laugh.png', 820, 1300, 200)]),
     ], end=dict(img=(ALIVE, 35.0), g=(951, 306))),
-  'jwdad': dict(top="Jason hyping up Gentle Monster's intelligent eyewear", music=('goodbye.mp3', 0.12),
+  'jwdad': dict(jc=True, top="Jason hyping up Gentle Monster's intelligent eyewear", music=('goodbye.mp3', 0.12),
     scenes=[
       V(JDAD, 32.38, 33.45, hl={'dad': R}, fx=[('tint', 0, '#FF3030'), ('punch', 'dad'), ('sfx', 0, 'r_aww.mp3', 0.3)]),
       V(JDAD, 34.75, 35.5, hl={'trolling': Y}, fx=[('punch', 'trolling')]),
@@ -267,11 +267,60 @@ def pub(src, hq=False):
     return name
 
 
+
+def jumpcut(c):
+    """user 2026-12-16 "better editing for virality": cut the dead air inside every scene (gap > 0.32 s between words),
+    alternate 1.0 / 1.14 zoom on each jump cut so it reads as a punch, and send each fx to the sub-scene holding its word."""
+    out = []
+    for sc in c['scenes']:
+        (src, t, x, y, z), b = sc['a'], sc['b']
+        fix = sc.get('fix', {})
+        tx = json.load(open(os.path.join(FOOT, 'tx', os.path.basename(src) + '.json')))
+        ws = [(w0, w1, fix.get(round(w0, 2), tt.strip())) for sg in tx['segs'] for w0, w1, tt in sg['w'] if t - 0.05 <= w0 < sc['end']]
+        ws = [w for w in ws if w[2]]
+        groups = [[ws[0]]] if ws else []
+        for w in ws[1:]:
+            if w[0] - min(groups[-1][-1][1], w[0]) > 0.32: groups.append([w])
+            else: groups[-1].append(w)
+        if len(groups) < 2:
+            out.append(sc); continue
+        cuts = []
+        for j, g in enumerate(groups):
+            a0 = t if j == 0 else max(g[0][0] - 0.06, groups[j - 1][-1][1])
+            a1 = sc['end'] if j == len(groups) - 1 else min(g[-1][1] + 0.10, groups[j + 1][0][0] - 0.04)
+            cuts.append((a0, a1, [w[2].lower() for w in g]))
+        def where(word, nth=0):   # sub-scene index holding the nth word starting with `word`
+            k = 0
+            for j, (_, _, wl) in enumerate(cuts):
+                for w in wl:
+                    if w.startswith(word.lower()):
+                        if k == nth: return j, sum(1 for v in wl[:wl.index(w)] if v.startswith(word.lower()))
+                        k += 1
+            return 0, 0
+        subs = [dict(sc, fx=[], end=a1, a=(src, a0, x, (430 if j % 2 else y), (1.14 if j % 2 else z)), b=(b[0], a0) + tuple(b[2:]), jc=j > 0) for j, (a0, a1, _) in enumerate(cuts)]
+        for f in sc.get('fx', []):
+            if isinstance(f[1], str):
+                nth = f[2] if f[0] == 'punch' and len(f) > 2 else 0
+                j, n2 = where(f[1], nth)
+                subs[j]['fx'].append((f[0], f[1], n2) + tuple(f[3:]) if f[0] == 'punch' and len(f) > 2 else f)
+            else:
+                subs[0]['fx'].append(f)
+        for sb in subs:
+            sb.pop('atrack', None); sb.pop('btrack', None)
+        out += subs
+    return dict(c, scenes=out)
+
+
 def main(ids):
     p = os.path.join(ROOT, 'src', 'split.gen.json')
     gen = json.load(open(p)) if os.path.exists(p) else {}
     for k in ids:
         c = CLIPS[k]
+        if c.get('jc'):   # bake the per-scene framing in before splitting into jump cuts
+            t0 = json.load(open(os.path.join(ROOT, 'split_track.json'))).get(k) if os.path.exists(os.path.join(ROOT, 'split_track.json')) else None
+            if t0 and len(t0) == len(c['scenes']):
+                c = dict(c, scenes=[dict(sc, a=(sc['a'][0], sc['a'][1], t[0][1]) + tuple(sc['a'][3:])) for sc, t in zip(c['scenes'], t0)])
+            c = jumpcut(c)
         scenes = []
         for s in c['scenes']:
             (asrc, at, ax, ay, az), (bsrc, bt, bx, by, bz) = s['a'], s['b']
@@ -304,6 +353,7 @@ def main(ids):
             sc = dict(a=dict(src=pub(asrc, c.get('single', True) and not c.get('box', True)), t=at, x=ax, z=az, **({'y': ay} if ay else {})),
                       b=dict(src=pub(bsrc), t=bt, x=bx, z=bz, **({'y': by} if by else {})),
                       dur=dur, audio='a', words=ws, fx=fx)
+            if s.get('jc'): sc['jc'] = True
             if tr(s.get('atrack'), at): sc['aTrack'] = tr(s['atrack'], at)
             if tr(s.get('btrack'), bt): sc['bTrack'] = tr(s['btrack'], bt)
             scenes.append(sc)
@@ -324,7 +374,7 @@ def main(ids):
             e = dict(e, x=e.get('x', int(fx_ + fw_ / 2)), ax=int(540 - 0.5 * fw_ * K - 105), ay=int(gy + 48), ex=880, ey=int(max(300, gy - 230)), rot=0)
             print(k, 'end face', fs[0] if len(fs) else None)
         trk = json.load(open(os.path.join(ROOT, 'split_track.json'))).get(k) if os.path.exists(os.path.join(ROOT, 'split_track.json')) else None
-        if trk and c.get('single', True):  # single screen: face-tracked aim (haar every 0.5 s, smoothed)
+        if trk and c.get('single', True) and len(trk) == len(scenes):  # single screen: face-tracked aim (haar every 0.5 s, smoothed)
             for sc, t in zip(scenes, trk):
                 sc['a']['x'] = t[0][1]
                 sc['aTrack'] = t[1:] or None
