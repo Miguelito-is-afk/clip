@@ -43,6 +43,22 @@ CL = {
    punch=[('hook', 'One'), ('hook', 'triple'), ('main', 'Anakin'), ('main', 'Padme'), ('main_b', 'way'), ('main_b', 'fat'), ('main_c', 'LeBron'),
           ('main_c', 'major'), ('main_c', 'crazy')],
    blow=[('hook', 'triple')], green=[('hook', 'One')], money=[('hook', 'One'), ('main_c', 'major')]),
+ 'bpdart': dict(n='dartpapa', sw=1080, sh=1920,
+   scenes=[('hook', 121.50, 124.55, (540, 900, 1650)), ('main', 9.00, 14.35, (540, 825, 1650)), ('main_b', 55.50, 61.50, (600, 1180, 1000)),
+           ('main_c', 86.30, 94.60, (540, 825, 1650)), ('main_d', 118.15, 121.50, (540, 825, 1650))],
+   fix={}, rep={'Jackson': 'Jaxson', 'dark': 'Dart', '101': '1/1.', 'Koopa?': ''},
+   top="$200,000+ Jaxson Dart Papa 1/1 pulled LIVE", hl={'$200,000+': '#3BE83B'},
+   ask=[('main_c', 'leaving'), 'Did he call it or what? 🤯'],
+   punch=[('hook', 'Pink'), ('hook', 'auto'), ('main', 'Jaxson'), ('main', 'Papa'), ('main_c', 'walked'), ('main_c', 'leaving'), ('main_c', 'Papa'), ('main_d', 'Superfractor')],
+   blow=[('hook', 'Papa')], green=[('main', 'Papa')], money=[('hook', 'auto'), ('main_d', 'Superfractor')]),
+ 'bpflagg': dict(n='flagg', sw=1080, sh=1920,
+   scenes=[('hook', 64.90, 73.00, (700, 360, 720)), ('main', 29.50, 36.10, (540, 420, 900)), ('main_b', 49.50, 57.00, (540, 825, 1650)),
+           ('main_c', 58.90, 64.90, (540, 825, 1650))],
+   fix={}, rep={'360.': '360!', 'life': 'life-changing', '-changing': ''},
+   top="$100,000+ Cooper Flagg Papa 1/1 pulled LIVE", hl={'$100,000+': '#3BE83B'},
+   ask=[('main_b', 'goodness'), 'Would YOU sell it? 🤔'],
+   punch=[('hook', '360'), ('hook', 'X'), ('main', 'Papa'), ('main', 'One'), ('main', 'life'), ('main_b', 'We'), ('main_b', 'goodness'), ('main_c', 'Why')],
+   blow=[('hook', '360')], green=[('main', 'Papa')], money=[('hook', '360'), ('main', 'life')]),
 }
 
 gen = json.load(open('src/edits.gen.json')); CFG = json.load(open('src/sb.cfg.json'))
@@ -52,7 +68,7 @@ for eid, d in CL.items():
     for sid, a, b, c in d['scenes']:
         n = round((b - a) * 30); words = []
         for ws, we, tx in W:
-            tx = d['fix'].get((round(ws, 2), tx.strip()), tx.strip())
+            tx = d['fix'].get((round(ws, 2), tx.strip()), d.get('rep', {}).get(tx.strip(), tx.strip()))
             if a - 0.05 <= ws < b - 0.05 and tx:
                 f0 = max(0, round((ws - a) * 30)); words.append({'word': tx.strip(','), 'startFrame': f0, 'endFrame': min(n, max(f0 + 6, round((we - a) * 30) + 4))})
         for k in range(len(words) - 1): words[k]['endFrame'] = min(words[k]['endFrame'], words[k + 1]['startFrame'])
