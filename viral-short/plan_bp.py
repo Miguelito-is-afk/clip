@@ -1,0 +1,87 @@
+# Backyard Breaks "Historical Big Pulls" tab (tracker priority #1). Default (VverPaldo) look on the vertical box (sb2 layout):
+# payoff hook + hard cut, story in order, ends right before the hook so it loops. Price ONLY from the tracker's Card Value column.
+# Sources: footage/bp/<n>.mp4 (gdown from the tracker links), words from footage/bp/<n>.v.json (faster-whisper beam 5, no VAD).
+# Each clip's scenes are pre-cut (crop + Default grade) into public/bp_<id>.mp4; Guess plays them back to back.
+# usage: python3 plan_bp.py [--only=id,id] [--no-excerpts]
+import json, subprocess, sys
+ONLY = [x for a in sys.argv if a.startswith('--only=') for x in a[7:].split(',')]
+BOXT, BOXB = 250, 1900
+AR = 1080 / (BOXB - BOXT)                     # box aspect w/h = 0.6545
+GRADE = ("format=gbrp,split[ga][gb];[gb]gblur=sigma=14[gg];[ga][gg]blend=all_mode=softlight:all_opacity=0.245,unsharp=5:5:1.2,"
+         "eq=contrast=1.11:saturation=1.26,curves=all='0/0 0.25/0.23 0.75/0.77 1/1',colortemperature=temperature=8000")
+
+def box(cx, cy, h, sw, sh):
+    """crop (w, h, x, y) with the box aspect, centred on (cx, cy), clamped to the source"""
+    h = min(h, sh, round(sw / AR)); w = round(h * AR)
+    return w, h, int(min(sw - w, max(0, cx - w / 2))), int(min(sh - h, max(0, cy - h / 2)))
+
+# scenes: (id, a, b, (cx, cy, h))   fix: {(t, word): new}  ('' drops the word from the captions)
+CL = {
+ 'bpclark': dict(n='clark', sw=720, sh=1280,
+   scenes=[('hook', 19.70, 25.90, (455, 300, 600)), ('main', 0.00, 4.00, (360, 640, 1100)), ('main_b', 5.00, 12.10, (360, 550, 1100)),
+           ('main_c', 16.90, 19.70, (400, 300, 600))],
+   fix={(10.36, 'if'): '', (10.52, "it's"): '', (10.70, 'hurt.'): ''},
+   top="$234,000 Caitlin Clark 1/1 pulled LIVE", hl={'$234,000': '#3BE83B'},
+   ask=[('main_b', 'trash'), 'Would YOU sell it for $234K? 🤔'],
+   punch=[('hook', 'No'), ('main', 'one'), ('main', 'gold'), ('main', 'rookie'), ('main_b', 'God'), ('main_b', 'possible'), ('main_b', 'trash'), ('main_b', 'way')],
+   blow=[('main', 'gold')], green=[('main', 'gold')], money=[('hook', 'No'), ('main', 'gold')]),
+ 'bplbj': dict(n='lbjlogo', sw=1080, sh=1920,
+   scenes=[('hook', 24.80, 29.90, (540, 825, 1650)), ('main', 9.00, 11.95, (540, 825, 1650)), ('main_b', 12.05, 17.95, (540, 825, 1650)),
+           ('main_c', 20.40, 24.80, (540, 825, 1650))],
+   fix={(14.48, '101?'): '1/1?', (17.58, '101.'): '1/1.', (28.40, 'You'): '', (28.50, 'sure?'): ''},
+   top="$350,000+ LeBron Logoman pulled LIVE", hl={'$350,000+': '#3BE83B'},
+   ask=[('main_b', 'Oh'), 'Would YOU sell it? 🤔'],
+   punch=[('hook', 'LeBron'), ('main', 'headband'), ('main', 'hand'), ('main_b', 'red'), ('main_b', 'understand'), ('main_b', '1/1?'), ('main_b', '1/1.'), ('main_c', 'Mom')],
+   blow=[('main_b', '1/1.')], green=[('main_b', '1/1.')], money=[('hook', 'LeBron'), ('main_b', '1/1.')]),
+ 'bpsw': dict(n='starwars', sw=1080, sh=1920,
+   scenes=[('hook', 83.85, 88.30, (540, 1280, 1150)), ('main', 56.20, 62.20, (540, 825, 1650)), ('main_b', 67.95, 72.95, (540, 600, 1250)),
+           ('main_c', 73.45, 83.85, (540, 825, 1650))],
+   fix={(84.42, 'OB'): 'Obi-Wan,', (84.92, 'bad'): 'Padme,', (85.30, 'mate'): '', (75.78, 'Bosch'): 'Bosh,', (78.16, 'Bosch'): 'Bosh,',
+        (75.58, 'Wade'): 'Wade,', (78.08, 'Wade'): 'Wade,', (60.34, 'Obi,'): 'Obi-Wan,', (81.60, 'Yo,'): '', (82.14, 'that'): '', (76.34, 'Lebron!'): 'LeBron!', (78.72, 'Lebron!'): 'LeBron!'},
+   top="$12,000+ Star Wars 1/1 triple auto pulled LIVE", hl={'$12,000+': '#3BE83B'},
+   ask=[('main_c', 'Literally'), 'Would YOU sell it? 🤔'],
+   punch=[('hook', 'One'), ('hook', 'triple'), ('main', 'Anakin'), ('main', 'Padme'), ('main_b', 'way'), ('main_b', 'fat'), ('main_c', 'LeBron'),
+          ('main_c', 'major'), ('main_c', 'crazy')],
+   blow=[('hook', 'triple')], green=[('hook', 'One')], money=[('hook', 'One'), ('main_c', 'major')]),
+}
+
+gen = json.load(open('src/edits.gen.json')); CFG = json.load(open('src/sb.cfg.json'))
+for eid, d in CL.items():
+    W = sorted(w for s in json.load(open(f"../footage/bp/{d['n']}.v.json")) for w in s['w'])
+    scenes, t = [], 0.0
+    for sid, a, b, c in d['scenes']:
+        n = round((b - a) * 30); words = []
+        for ws, we, tx in W:
+            tx = d['fix'].get((round(ws, 2), tx.strip()), tx.strip())
+            if a - 0.05 <= ws < b - 0.05 and tx:
+                f0 = max(0, round((ws - a) * 30)); words.append({'word': tx.strip(','), 'startFrame': f0, 'endFrame': min(n, max(f0 + 6, round((we - a) * 30) + 4))})
+        for k in range(len(words) - 1): words[k]['endFrame'] = min(words[k]['endFrame'], words[k + 1]['startFrame'])
+        scenes.append({'id': sid, 'videoStartSec': round(t, 3), 'durationInFrames': n, 'cropX': 960, 'crops': [[0, 960]], 'words': words}); t += n / 30
+    gen[eid] = scenes
+    print(eid, round(t, 1), 's |', ' / '.join(s['id'] + ': ' + ' '.join(w['word'] for w in s['words']) for s in scenes))
+    if '--no-excerpts' not in sys.argv and (not ONLY or eid in ONLY):
+        cmd = ['ffmpeg', '-v', 'error', '-y']; fc = []; bw = round(1080 * AR)
+        for i, (sid, a, b, (cx, cy, h)) in enumerate(d['scenes']):
+            w, h, x, y = box(cx, cy, h, d['sw'], d['sh']); dd = round((b - a) * 30) / 30
+            cmd += ['-ss', f'{a:.3f}', '-t', f'{dd:.4f}', '-i', f"../footage/bp/{d['n']}.mp4"]
+            fc.append(f'[{i}:v]fps=30,setpts=PTS-STARTPTS,crop={w}:{h}:{x}:{y},scale={bw}:1080:flags=lanczos,'
+                      + GRADE.replace('[ga]', f'[ga{i}]').replace('[gb]', f'[gb{i}]').replace('[gg]', f'[gg{i}]')
+                      + f',format=yuv420p,pad=1920:1080:{(1920 - bw) // 2}:0:color=black,setsar=1,trim=duration={dd:.4f}[v{i}]')
+            fc.append(f'[{i}:a]asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo,apad,atrim=0:{dd:.4f}[a{i}]')
+        k = len(d['scenes']); fc.append(''.join(f'[v{i}][a{i}]' for i in range(k)) + f'concat=n={k}:v=1:a=1[cv][ca]')
+        subprocess.run(cmd + ['-filter_complex', ';'.join(fc), '-map', '[cv]', '-map', '[ca]', '-c:v', 'libx264', '-preset', 'medium', '-crf', '12', '-g', '15',
+                              '-c:a', 'aac', '-b:a', '192k', '-map_metadata', '-1', f'public/bp_{eid}.mp4'], check=True)
+    sc = {s['id']: [w['word'].lower() for w in s['words']] for s in scenes}
+    def ref(r):
+        r = list(r); assert r[0] in sc, (eid, r)
+        assert any(w.startswith(r[1].lower()) for w in sc[r[0]]), (eid, r, sc[r[0]])
+        return r
+    ex = [dict(at=[s['id']], kind='sfx', file='r_swoosh.mp3', v=0.45, off=0) for s in scenes[2:]]
+    for r in d['money']: ex += [dict(at=ref(r), kind='ov', file='r_gflash.mp4', dur=34, op=0.6, off=0), dict(at=ref(r), kind='sfx', file='r_money.mp3', v=0.5, off=0),
+                                dict(at=ref(r), kind='sfx', file='r_ding.mp3', v=0.45, off=0)]
+    ex.append(dict(at=[scenes[-1]['id']], kind='sfx', file='r_riser.mp3', v=0.4, off=max(0, scenes[-1]['durationInFrames'] - 50)))
+    CFG[eid] = dict(top=d['top'], hl=d['hl'], src=f'bp_{eid}.mp4', cta='', ask=[{'at': ref(d['ask'][0]), 'text': d['ask'][1]}], track='none', calls=[], trackData={},
+                    music=['goodbye', 80], musicVol=0.40, tints=[[ref(r), 'G'] for r in d['green']], rizz=[], punch=[ref(r) for r in d['punch']],
+                    blowouts=[ref(r) for r in d['blow']], blackFlash=[], streaks=[[scenes[2]['id']]], intro=True, hardcut=True, cutSfx='flash.mp3',
+                    sat=1.0, noFocus=True, loop=True, progress=False, srcVol=1, origAudio=False, extras=ex, vo=None, boxTop=BOXT, boxBottom=BOXB, capY=860)
+json.dump(gen, open('src/edits.gen.json', 'w')); json.dump(CFG, open('src/sb.cfg.json', 'w'), indent=1); print('cfg ok')
