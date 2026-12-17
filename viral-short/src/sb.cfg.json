@@ -936,5 +936,372 @@
   "boxTop": 250,
   "boxBottom": 1900,
   "capY": 860
+ },
+ "bplbj3": {
+  "top": "$2.4 MILLION LeBron triple Logoman pulled LIVE",
+  "hl": {
+   "$2.4": "#3BE83B",
+   "MILLION": "#3BE83B"
+  },
+  "src": "bp_bplbj3.mp4",
+  "cta": "",
+  "ask": [
+   {
+    "at": [
+     "main_c",
+     "told"
+    ],
+    "text": "What would YOU do with it? \ud83e\udd2f"
+   }
+  ],
+  "track": "none",
+  "calls": [],
+  "trackData": {},
+  "music": [
+   "goodbye",
+   80
+  ],
+  "musicVol": 0.4,
+  "tints": [
+   [
+    [
+     "main_c",
+     "Logo"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "King"
+   ],
+   [
+    "hook",
+    "pulls"
+   ],
+   [
+    "hook",
+    "Logo"
+   ],
+   [
+    "main",
+    "cameras"
+   ],
+   [
+    "main",
+    "heart"
+   ],
+   [
+    "main",
+    "clip"
+   ],
+   [
+    "main_c",
+    "Logo"
+   ],
+   [
+    "main_c",
+    "told"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "Logo"
+   ]
+  ],
+  "blackFlash": [],
+  "streaks": [
+   [
+    "main_b"
+   ]
+  ],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "sat": 1.0,
+  "noFocus": true,
+  "loop": true,
+  "progress": false,
+  "srcVol": 1,
+  "origAudio": false,
+  "extras": [
+   {
+    "at": [
+     "main_b"
+    ],
+    "kind": "sfx",
+    "file": "r_swoosh.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_c"
+    ],
+    "kind": "sfx",
+    "file": "r_swoosh.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook",
+     "pulls"
+    ],
+    "kind": "ov",
+    "file": "r_gflash.mp4",
+    "dur": 34,
+    "op": 0.6,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook",
+     "pulls"
+    ],
+    "kind": "sfx",
+    "file": "r_money.mp3",
+    "v": 0.5,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook",
+     "pulls"
+    ],
+    "kind": "sfx",
+    "file": "r_ding.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_c",
+     "Logo"
+    ],
+    "kind": "ov",
+    "file": "r_gflash.mp4",
+    "dur": 34,
+    "op": 0.6,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_c",
+     "Logo"
+    ],
+    "kind": "sfx",
+    "file": "r_money.mp3",
+    "v": 0.5,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_c",
+     "Logo"
+    ],
+    "kind": "sfx",
+    "file": "r_ding.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_c"
+    ],
+    "kind": "sfx",
+    "file": "r_riser.mp3",
+    "v": 0.4,
+    "off": 223
+   }
+  ],
+  "vo": null,
+  "boxTop": 250,
+  "boxBottom": 1900,
+  "capY": 860
+ },
+ "bpwarriors": {
+  "top": "$350,000 Warriors triple Logoman pulled LIVE",
+  "hl": {
+   "$350,000": "#3BE83B"
+  },
+  "src": "bp_bpwarriors.mp4",
+  "cta": "",
+  "ask": [
+   {
+    "at": [
+     "main_b",
+     "way"
+    ],
+    "text": "Curry, Klay AND Draymond \ud83d\ude33 sell or keep?"
+   }
+  ],
+  "track": "none",
+  "calls": [],
+  "trackData": {},
+  "music": [
+   "goodbye",
+   80
+  ],
+  "musicVol": 0.4,
+  "tints": [
+   [
+    [
+     "main_b",
+     "way"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "No"
+   ],
+   [
+    "hook",
+    "Stop"
+   ],
+   [
+    "main",
+    "Stop"
+   ],
+   [
+    "main",
+    "tearing"
+   ],
+   [
+    "main_b",
+    "Stop"
+   ],
+   [
+    "main_b",
+    "way"
+   ],
+   [
+    "main_b",
+    "god"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "No"
+   ]
+  ],
+  "blackFlash": [],
+  "streaks": [
+   [
+    "main_b"
+   ]
+  ],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "sat": 1.0,
+  "noFocus": true,
+  "loop": true,
+  "progress": false,
+  "srcVol": 1,
+  "origAudio": false,
+  "extras": [
+   {
+    "at": [
+     "main_b"
+    ],
+    "kind": "sfx",
+    "file": "r_swoosh.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_c"
+    ],
+    "kind": "sfx",
+    "file": "r_swoosh.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook",
+     "No"
+    ],
+    "kind": "ov",
+    "file": "r_gflash.mp4",
+    "dur": 34,
+    "op": 0.6,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook",
+     "No"
+    ],
+    "kind": "sfx",
+    "file": "r_money.mp3",
+    "v": 0.5,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook",
+     "No"
+    ],
+    "kind": "sfx",
+    "file": "r_ding.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_b",
+     "way"
+    ],
+    "kind": "ov",
+    "file": "r_gflash.mp4",
+    "dur": 34,
+    "op": 0.6,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_b",
+     "way"
+    ],
+    "kind": "sfx",
+    "file": "r_money.mp3",
+    "v": 0.5,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_b",
+     "way"
+    ],
+    "kind": "sfx",
+    "file": "r_ding.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_c"
+    ],
+    "kind": "sfx",
+    "file": "r_riser.mp3",
+    "v": 0.4,
+    "off": 130
+   }
+  ],
+  "vo": null,
+  "boxTop": 250,
+  "boxBottom": 1900,
+  "capY": 860
  }
 }

@@ -59,6 +59,22 @@ CL = {
    ask=[('main_b', 'goodness'), 'Would YOU sell it? 🤔'],
    punch=[('hook', '360'), ('hook', 'X'), ('main', 'Papa'), ('main', 'One'), ('main', 'life'), ('main_b', 'We'), ('main_b', 'goodness'), ('main_c', 'Why')],
    blow=[('hook', '360')], green=[('main', 'Papa')], money=[('hook', '360'), ('main', 'life')]),
+ 'bplbj3': dict(n='lbj3logo', sw=1920, sh=1080,
+   scenes=[('hook', 481.40, 487.40, ('S', 0, 285, 1360, 420)), ('main', 428.50, 436.30, ('S', 0, 285, 1520, 360)), ('main_b', 446.00, 454.00, ('S', 0, 285, 1520, 360)),
+           ('main_c', 465.20, 474.30, ('S', 0, 285, 1520, 360))],
+   fix={}, rep={'lame': 'Logo!', '-o!': '', 'king': 'King', 'logo': 'Logoman!', 'man!': ''},
+   top="$2.4 MILLION LeBron triple Logoman pulled LIVE", hl={'$2.4': '#3BE83B', 'MILLION': '#3BE83B'},
+   ask=[('main_c', 'told'), 'What would YOU do with it? 🤯'],
+   punch=[('hook', 'King'), ('hook', 'pulls'), ('hook', 'Logo'), ('main', 'cameras'), ('main', 'heart'), ('main', 'clip'), ('main_c', 'Logo'), ('main_c', 'told')],
+   blow=[('hook', 'Logo')], green=[('main_c', 'Logo')], money=[('hook', 'pulls'), ('main_c', 'Logo')]),
+ 'bpwarriors': dict(n='warriors', sw=1920, sh=1080,
+   scenes=[('hook', 490.00, 497.00, ('S', 200, 245)), ('main', 441.00, 448.00, ('S', 200, 245)), ('main_b', 451.40, 459.30, ('S', 200, 245)),
+           ('main_c', 466.00, 472.00, ('S', 200, 245))],
+   fix={}, rep={},
+   top="$350,000 Warriors triple Logoman pulled LIVE", hl={'$350,000': '#3BE83B'},
+   ask=[('main_b', 'way'), 'Curry, Klay AND Draymond 😳 sell or keep?'],
+   punch=[('hook', 'No'), ('hook', 'Stop'), ('main', 'Stop'), ('main', 'tearing'), ('main_b', 'Stop'), ('main_b', 'way'), ('main_b', 'god')],
+   blow=[('hook', 'No')], green=[('main_b', 'way')], money=[('hook', 'No'), ('main_b', 'way')]),
 }
 
 gen = json.load(open('src/edits.gen.json')); CFG = json.load(open('src/sb.cfg.json'))
@@ -77,10 +93,17 @@ for eid, d in CL.items():
     print(eid, round(t, 1), 's |', ' / '.join(s['id'] + ': ' + ' '.join(w['word'] for w in s['words']) for s in scenes))
     if '--no-excerpts' not in sys.argv and (not ONLY or eid in ONLY):
         cmd = ['ffmpeg', '-v', 'error', '-y']; fc = []; bw = round(1080 * AR)
-        for i, (sid, a, b, (cx, cy, h)) in enumerate(d['scenes']):
-            w, h, x, y = box(cx, cy, h, d['sw'], d['sh']); dd = round((b - a) * 30) / 30
+        for i, (sid, a, b, c) in enumerate(d['scenes']):
+            dd = round((b - a) * 30) / 30
             cmd += ['-ss', f'{a:.3f}', '-t', f'{dd:.4f}', '-i', f"../footage/bp/{d['n']}.mp4"]
-            fc.append(f'[{i}:v]fps=30,setpts=PTS-STARTPTS,crop={w}:{h}:{x}:{y},scale={bw}:1080:flags=lanczos,'
+            if c[0] == 'S':   # stack: host cam (top, src 1340x780 at y=c[1]) over the phone/card pane (src 1340+580x548 at y=c[2])
+                th = round(bw * 780 / 1340); fc.append(f'[{i}:v]fps=30,setpts=PTS-STARTPTS,split[sa{i}][sb{i}];[sa{i}]crop=1340:780:0:{c[1]},scale={bw}:{th}:flags=lanczos[st{i}];'
+                                                     f'[sb{i}]crop={c[4] if len(c) > 4 else 580}:{round((c[4] if len(c) > 4 else 580) * 548 / 580)}:{c[3] if len(c) > 3 else 1340}:{c[2]},scale={bw}:{1080 - th}:flags=lanczos[sc{i}];[st{i}][sc{i}]vstack[sv{i}]')
+                pre = f'[sv{i}]'
+            else:
+                cx, cy, h = c; w, h, x, y = box(cx, cy, h, d['sw'], d['sh'])
+                pre = f'[{i}:v]fps=30,setpts=PTS-STARTPTS,crop={w}:{h}:{x}:{y},scale={bw}:1080:flags=lanczos,'
+            fc.append((pre if c[0] != 'S' else pre + 'null,')
                       + GRADE.replace('[ga]', f'[ga{i}]').replace('[gb]', f'[gb{i}]').replace('[gg]', f'[gg{i}]')
                       + f',format=yuv420p,pad=1920:1080:{(1920 - bw) // 2}:0:color=black,setsar=1,trim=duration={dd:.4f}[v{i}]')
             fc.append(f'[{i}:a]asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo,apad,atrim=0:{dd:.4f}[a{i}]')
