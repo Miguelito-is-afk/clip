@@ -75,11 +75,34 @@ CL = {
    ask=[('main_b', 'way'), 'Curry, Klay AND Draymond 😳 sell or keep?'],
    punch=[('hook', 'No'), ('hook', 'Stop'), ('main', 'Stop'), ('main', 'tearing'), ('main_b', 'Stop'), ('main_b', 'way'), ('main_b', 'god')],
    blow=[('hook', 'No')], green=[('main_b', 'way')], money=[('hook', 'No'), ('main_b', 'way')]),
+ 'bptlshield': dict(n='tlshield', sw=720, sh=1280,
+   scenes=[('hook', 48.50, 54.25, (360, 550, 1100)), ('main', 17.30, 22.10, (360, 550, 1100)), ('main_b', 27.30, 33.20, (360, 550, 1100)),
+           ('main_c', 40.40, 48.50, (360, 550, 1100))],
+   fix={(42.83, 'no'): '', (43.21, 'D'): '', (43.81, ".W's,"): '', (40.47, 'No,'): ''}, rep={},
+   top="$40,000+ Trevor Lawrence NFL Shield pulled LIVE", hl={'$40,000+': '#3BE83B'},
+   ask=[('main_b', 'God'), 'Jaguars fans, would YOU sell it? 🐆'],
+   punch=[('hook', 'did'), ('hook', 'god'), ('main', 'No'), ('main_b', 'Whoa'), ('main_b', 'God'), ('main_c', 'go'), ('main_c', 'sign')],
+   blow=[('hook', 'did')], green=[('main_b', 'Whoa')], money=[('hook', 'did'), ('main_b', 'Whoa')]),
+ 'bpcaleb': dict(n='caleb', sw=1080, sh=1920,
+   scenes=[('hook', 13.60, 19.10, (540, 825, 1650)), ('main', 26.50, 35.00, (540, 825, 1650)), ('main_b', 36.30, 47.30, (540, 825, 1650))],
+   fix={(44.36, 'of'): ''}, rep={'pop': 'Papa', 'eric': 'Eric'},
+   top="$20,000+ Caleb Williams Papa 1/1 pulled LIVE", hl={'$20,000+': '#3BE83B'},
+   ask=[('main', 'understand'), 'Bears fans, would YOU sell it? 🐻'],
+   punch=[('hook', 'way'), ('hook', 'both'), ('main', 'Eric'), ('main', 'gosh'), ('main', 'understand'), ('main_b', 'Papa'), ('main_b', 'crazy')],
+   blow=[('hook', 'both')], green=[('main_b', 'Papa')], money=[('hook', 'way'), ('main_b', 'Papa')]),
+ 'bpmahomes': dict(n='mahomes', sw=1080, sh=1920,
+   scenes=[('hook', 23.20, 29.95, (540, 825, 1650)), ('main', 0.00, 4.15, (540, 825, 1650)), ('main_b', 7.40, 9.65, (540, 825, 1650)),
+           ('main_c', 12.00, 23.20, (540, 825, 1650))],
+   fix={}, rep={},
+   top="$40,000+ Patrick Mahomes Kaboom pulled LIVE", hl={'$40,000+': '#3BE83B'},
+   ask=[('main_b', 'coming'), 'Chiefs fans, would YOU sell it? 🏈'],
+   punch=[('hook', 'dead'), ('hook', 'insane'), ('hook', 'WILD'), ('main', 'four'), ('main_b', 'coming')],
+   blow=[('hook', 'WILD')], green=[('hook', 'insane')], money=[('hook', 'case'), ('hook', 'WILD')]),
 }
 
 gen = json.load(open('src/edits.gen.json')); CFG = json.load(open('src/sb.cfg.json'))
 for eid, d in CL.items():
-    W = sorted(w for s in json.load(open(f"../footage/bp/{d['n']}.v.json")) for w in s['w'])
+    W = sorted((w for s in json.load(open(f"../footage/bp/{d['n']}.v.json")) for w in s['w']), key=lambda w: w[0])
     scenes, t = [], 0.0
     for sid, a, b, c in d['scenes']:
         n = round((b - a) * 30); words = []
