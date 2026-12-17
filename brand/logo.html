@@ -1,0 +1,32 @@
+<!DOCTYPE html><html><head><style>
+@font-face{font-family:Inter;src:url(file:///usr/share/fonts/opentype/inter/Inter-Black.otf)}
+html,body{margin:0;background:transparent}
+.c{width:1024px;height:1024px;border-radius:50%;overflow:hidden;position:relative;
+ background:radial-gradient(circle at 50% 38%,#2a1340 0%,#0b0714 62%,#05030a 100%)}
+svg{position:absolute;inset:0}
+.t{position:absolute;left:0;right:0;text-align:center;font-family:Inter;color:#fff;letter-spacing:6px}
+</style></head><body><div class="c">
+<svg viewBox="0 0 1024 1024" width="1024" height="1024">
+ <defs>
+  <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF2FB3"/><stop offset="1" stop-color="#2E9BFF"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ </defs>
+ <circle cx="512" cy="512" r="488" fill="none" stroke="url(#g)" stroke-width="22" filter="url(#glow)"/>
+ <!-- stopwatch -->
+ <g filter="url(#glow)">
+  <rect x="472" y="150" width="80" height="36" rx="10" fill="url(#g)"/>
+  <rect x="497" y="180" width="30" height="34" fill="url(#g)"/>
+  <circle cx="512" cy="400" r="190" fill="none" stroke="url(#g)" stroke-width="30"/>
+  <line x1="660" y1="236" x2="690" y2="206" stroke="url(#g)" stroke-width="26" stroke-linecap="round"/>
+ </g>
+ <!-- play button -->
+ <path d="M470 318 L470 482 L606 400 Z" fill="#fff" stroke="#fff" stroke-width="22" stroke-linejoin="round"/>
+ <!-- tick marks -->
+ <g stroke="#ffffff" stroke-opacity=".55" stroke-width="10" stroke-linecap="round">
+  <line x1="512" y1="232" x2="512" y2="252"/><line x1="680" y1="400" x2="660" y2="400"/>
+  <line x1="512" y1="568" x2="512" y2="548"/><line x1="344" y1="400" x2="364" y2="400"/>
+ </g>
+</svg>
+<div class="t" style="top:640px;font-size:150px;line-height:1">ARENA</div>
+<div class="t" style="top:790px;font-size:92px;line-height:1;background:linear-gradient(90deg,#FF2FB3,#2E9BFF);-webkit-background-clip:text;color:transparent;letter-spacing:22px">CUTS</div>
+</div></body></html>
