@@ -98,10 +98,37 @@ CL = {
    ask=[('main_b', 'coming'), 'Chiefs fans, would YOU sell it? 🏈'],
    punch=[('hook', 'dead'), ('hook', 'insane'), ('hook', 'WILD'), ('main', 'four'), ('main_b', 'coming')],
    blow=[('hook', 'WILD')], green=[('hook', 'insane')], money=[('hook', 'case'), ('hook', 'WILD')]),
+ 'bpwemby': dict(n='wemby', sw=1080, sh=1920,
+   scenes=[('hook', 12.82, 15.55, (540, 900, 1650)), ('hook_b', 15.55, 20.15, (540, 960, 1650)), ('main', 0.00, 4.95, (540, 900, 1650)),
+           ('main_b', 4.95, 12.80, (540, 960, 1080))],
+   fix={(0.0, 'Dr.'): '', (0.38, "Wembley's"): '', (0.7, 'on'): '', (0.8, 'planet'): '', (1.18, 'Earth'): '', (1.48, 'is'): '', (2.08, 'here.'): ''},
+   rep={'Wembley.': 'Wemby.'},
+   top="$170,000+ Victor Wembanyama 1/1 pulled LIVE", hl={'$170,000+': '#3BE83B'},
+   ask=[('main_b', 'banana'), 'Spurs fans, would YOU sell it? 🏀'],
+   punch=[('hook', 'sexiest'), ('hook', 'championship'), ('hook_b', 'One'), ('main', 'Oh'), ('main_b', 'What'), ('main_b', 'banana')],
+   blow=[('hook', 'championship')], green=[('hook_b', 'One')], money=[('hook', 'championship'), ('main', 'Oh')]),
+ 'bpkon': dict(n='kon', sw=1080, sh=1920,
+   scenes=[('hook', 55.90, 62.60, (540, 825, 1650)), ('main', 16.05, 21.35, (540, 825, 1650)), ('main_b', 21.35, 28.45, (540, 825, 1650)),
+           ('main_c', 46.40, 52.45, (540, 825, 1650))],
+   fix={(23.0, "How's"): '', (23.38, 'your'): '', (23.5, 'day?'): ''},
+   rep={'conned!': 'cooked!', 'Otto!': 'auto!', 'Owl,': '', 'Baker': 'banker'},
+   top="$100,000 Kon Knueppel Papa 1/1 pulled LIVE", hl={'$100,000': '#3BE83B'},
+   ask=[('main_b', 'cooked'), 'Hornets fans, hold it or take the $100K? 🐝'],
+   punch=[('hook', '100K'), ('hook', 'racks'), ('main', 'again'), ('main', 'Can'), ('main_b', 'Papa'), ('main_b', 'cooked'), ('main_c', 'six'), ('main_c', 'banker')],
+   blow=[('hook', '100K')], green=[('main_b', 'Papa')], money=[('hook', '100K'), ('main_b', 'Papa')]),
+ 'bpohtani': dict(n='oht80', sw=1080, sh=1920,
+   scenes=[('hook', 22.30, 27.95, ('V', 0, 525, 750)), ('main', 6.00, 10.10, ('V', 0, 525, 750)), ('main_b', 11.20, 22.30, ('V', 0, 525, 750))],
+   fix={(14.2, 'Come'): '', (14.8, 'on,'): '', (15.28, 'dad!'): '', (17.76, 'for'): '', (20.32, 'In'): '', (20.54, 'the'): '', (20.78, 'dunk'): '', (21.06, 'game!'): ''},
+   rep={'Joey': 'Shohei', 'Superado!': 'Super auto!', '101.': '1/1.', 'best': 'Best'},
+   top="$80,000 Shohei Ohtani Superfractor 1/1 pulled LIVE", hl={'$80,000': '#3BE83B'},
+   ask=[('main_b', 'kidding'), 'Dodgers fans, would YOU sell it? ⚾'],
+   punch=[('hook', 'Shohei'), ('hook', 'Super'), ('main', 'Superfractor'), ('main', '1/1'), ('main_b', 'Oh'), ('main_b', 'kidding'), ('main_b', 'god')],
+   blow=[('hook', 'Shohei')], green=[('main_b', 'Are')], money=[('hook', 'Shohei'), ('main_b', 'Are')]),
 }
 
 gen = json.load(open('src/edits.gen.json')); CFG = json.load(open('src/sb.cfg.json'))
 for eid, d in CL.items():
+    if ONLY and eid not in ONLY: continue   # keep the stored gen/cfg of edits not rebuilt (their footage may be gone)
     W = sorted((w for s in json.load(open(f"../footage/bp/{d['n']}.v.json")) for w in s['w']), key=lambda w: w[0])
     scenes, t = [], 0.0
     for sid, a, b, c in d['scenes']:
@@ -123,10 +150,15 @@ for eid, d in CL.items():
                 th = round(bw * 780 / 1340); fc.append(f'[{i}:v]fps=30,setpts=PTS-STARTPTS,split[sa{i}][sb{i}];[sa{i}]crop=1340:780:0:{c[1]},scale={bw}:{th}:flags=lanczos[st{i}];'
                                                      f'[sb{i}]crop={c[4] if len(c) > 4 else 580}:{round((c[4] if len(c) > 4 else 580) * 548 / 580)}:{c[3] if len(c) > 3 else 1340}:{c[2]},scale={bw}:{1080 - th}:flags=lanczos[sc{i}];[st{i}][sc{i}]vstack[sv{i}]')
                 pre = f'[sv{i}]'
+            elif c[0] == 'V':   # vertical stack from a 1080-wide source: host cam rows c[1]..c[2] over card cam from c[3], skipping the burned-in banner
+                tsrc = c[2] - c[1]; th = round(bw * tsrc / d['sw']); bsrc = round((1080 - th) * d['sw'] / bw)
+                fc.append(f'[{i}:v]fps=30,setpts=PTS-STARTPTS,split[sa{i}][sb{i}];[sa{i}]crop={d["sw"]}:{tsrc}:0:{c[1]},scale={bw}:{th}:flags=lanczos[st{i}];'
+                          f'[sb{i}]crop={d["sw"]}:{bsrc}:0:{c[3]},scale={bw}:{1080 - th}:flags=lanczos[sc{i}];[st{i}][sc{i}]vstack[sv{i}]')
+                pre = f'[sv{i}]'
             else:
                 cx, cy, h = c; w, h, x, y = box(cx, cy, h, d['sw'], d['sh'])
                 pre = f'[{i}:v]fps=30,setpts=PTS-STARTPTS,crop={w}:{h}:{x}:{y},scale={bw}:1080:flags=lanczos,'
-            fc.append((pre if c[0] != 'S' else pre + 'null,')
+            fc.append((pre if c[0] not in ('S', 'V') else pre + 'null,')
                       + GRADE.replace('[ga]', f'[ga{i}]').replace('[gb]', f'[gb{i}]').replace('[gg]', f'[gg{i}]')
                       + f',format=yuv420p,pad=1920:1080:{(1920 - bw) // 2}:0:color=black,setsar=1,trim=duration={dd:.4f}[v{i}]')
             fc.append(f'[{i}:a]asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo,apad,atrim=0:{dd:.4f}[a{i}]')

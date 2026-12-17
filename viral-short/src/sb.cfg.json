@@ -1829,5 +1829,539 @@
   "boxTop": 250,
   "boxBottom": 1900,
   "capY": 860
+ },
+ "bpwemby": {
+  "top": "$170,000+ Victor Wembanyama 1/1 pulled LIVE",
+  "hl": {
+   "$170,000+": "#3BE83B"
+  },
+  "src": "bp_bpwemby.mp4",
+  "cta": "",
+  "ask": [
+   {
+    "at": [
+     "main_b",
+     "banana"
+    ],
+    "text": "Spurs fans, would YOU sell it? \ud83c\udfc0"
+   }
+  ],
+  "track": "none",
+  "calls": [],
+  "trackData": {},
+  "music": [
+   "goodbye",
+   80
+  ],
+  "musicVol": 0.4,
+  "tints": [
+   [
+    [
+     "hook_b",
+     "One"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "sexiest"
+   ],
+   [
+    "hook",
+    "championship"
+   ],
+   [
+    "hook_b",
+    "One"
+   ],
+   [
+    "main",
+    "Oh"
+   ],
+   [
+    "main_b",
+    "What"
+   ],
+   [
+    "main_b",
+    "banana"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "championship"
+   ]
+  ],
+  "blackFlash": [],
+  "streaks": [
+   [
+    "main"
+   ]
+  ],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "sat": 1.0,
+  "noFocus": true,
+  "loop": true,
+  "progress": false,
+  "srcVol": 1,
+  "origAudio": false,
+  "extras": [
+   {
+    "at": [
+     "main"
+    ],
+    "kind": "sfx",
+    "file": "r_swoosh.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_b"
+    ],
+    "kind": "sfx",
+    "file": "r_swoosh.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook",
+     "championship"
+    ],
+    "kind": "ov",
+    "file": "r_gflash.mp4",
+    "dur": 34,
+    "op": 0.6,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook",
+     "championship"
+    ],
+    "kind": "sfx",
+    "file": "r_money.mp3",
+    "v": 0.5,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook",
+     "championship"
+    ],
+    "kind": "sfx",
+    "file": "r_ding.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "main",
+     "Oh"
+    ],
+    "kind": "ov",
+    "file": "r_gflash.mp4",
+    "dur": 34,
+    "op": 0.6,
+    "off": 0
+   },
+   {
+    "at": [
+     "main",
+     "Oh"
+    ],
+    "kind": "sfx",
+    "file": "r_money.mp3",
+    "v": 0.5,
+    "off": 0
+   },
+   {
+    "at": [
+     "main",
+     "Oh"
+    ],
+    "kind": "sfx",
+    "file": "r_ding.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_b"
+    ],
+    "kind": "sfx",
+    "file": "r_riser.mp3",
+    "v": 0.4,
+    "off": 186
+   }
+  ],
+  "vo": null,
+  "boxTop": 250,
+  "boxBottom": 1900,
+  "capY": 860
+ },
+ "bpkon": {
+  "top": "$100,000 Kon Knueppel Papa 1/1 pulled LIVE",
+  "hl": {
+   "$100,000": "#3BE83B"
+  },
+  "src": "bp_bpkon.mp4",
+  "cta": "",
+  "ask": [
+   {
+    "at": [
+     "main_b",
+     "cooked"
+    ],
+    "text": "Hornets fans, hold it or take the $100K? \ud83d\udc1d"
+   }
+  ],
+  "track": "none",
+  "calls": [],
+  "trackData": {},
+  "music": [
+   "goodbye",
+   80
+  ],
+  "musicVol": 0.4,
+  "tints": [
+   [
+    [
+     "main_b",
+     "Papa"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "100K"
+   ],
+   [
+    "hook",
+    "racks"
+   ],
+   [
+    "main",
+    "again"
+   ],
+   [
+    "main",
+    "Can"
+   ],
+   [
+    "main_b",
+    "Papa"
+   ],
+   [
+    "main_b",
+    "cooked"
+   ],
+   [
+    "main_c",
+    "six"
+   ],
+   [
+    "main_c",
+    "banker"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "100K"
+   ]
+  ],
+  "blackFlash": [],
+  "streaks": [
+   [
+    "main_b"
+   ]
+  ],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "sat": 1.0,
+  "noFocus": true,
+  "loop": true,
+  "progress": false,
+  "srcVol": 1,
+  "origAudio": false,
+  "extras": [
+   {
+    "at": [
+     "main_b"
+    ],
+    "kind": "sfx",
+    "file": "r_swoosh.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_c"
+    ],
+    "kind": "sfx",
+    "file": "r_swoosh.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook",
+     "100K"
+    ],
+    "kind": "ov",
+    "file": "r_gflash.mp4",
+    "dur": 34,
+    "op": 0.6,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook",
+     "100K"
+    ],
+    "kind": "sfx",
+    "file": "r_money.mp3",
+    "v": 0.5,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook",
+     "100K"
+    ],
+    "kind": "sfx",
+    "file": "r_ding.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_b",
+     "Papa"
+    ],
+    "kind": "ov",
+    "file": "r_gflash.mp4",
+    "dur": 34,
+    "op": 0.6,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_b",
+     "Papa"
+    ],
+    "kind": "sfx",
+    "file": "r_money.mp3",
+    "v": 0.5,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_b",
+     "Papa"
+    ],
+    "kind": "sfx",
+    "file": "r_ding.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_c"
+    ],
+    "kind": "sfx",
+    "file": "r_riser.mp3",
+    "v": 0.4,
+    "off": 132
+   }
+  ],
+  "vo": null,
+  "boxTop": 250,
+  "boxBottom": 1900,
+  "capY": 860
+ },
+ "bpohtani": {
+  "top": "$80,000 Shohei Ohtani Superfractor 1/1 pulled LIVE",
+  "hl": {
+   "$80,000": "#3BE83B"
+  },
+  "src": "bp_bpohtani.mp4",
+  "cta": "",
+  "ask": [
+   {
+    "at": [
+     "main_b",
+     "kidding"
+    ],
+    "text": "Dodgers fans, would YOU sell it? \u26be"
+   }
+  ],
+  "track": "none",
+  "calls": [],
+  "trackData": {},
+  "music": [
+   "goodbye",
+   80
+  ],
+  "musicVol": 0.4,
+  "tints": [
+   [
+    [
+     "main_b",
+     "Are"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "Shohei"
+   ],
+   [
+    "hook",
+    "Super"
+   ],
+   [
+    "main",
+    "Superfractor"
+   ],
+   [
+    "main",
+    "1/1"
+   ],
+   [
+    "main_b",
+    "Oh"
+   ],
+   [
+    "main_b",
+    "kidding"
+   ],
+   [
+    "main_b",
+    "god"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "Shohei"
+   ]
+  ],
+  "blackFlash": [],
+  "streaks": [
+   [
+    "main_b"
+   ]
+  ],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "sat": 1.0,
+  "noFocus": true,
+  "loop": true,
+  "progress": false,
+  "srcVol": 1,
+  "origAudio": false,
+  "extras": [
+   {
+    "at": [
+     "main_b"
+    ],
+    "kind": "sfx",
+    "file": "r_swoosh.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook",
+     "Shohei"
+    ],
+    "kind": "ov",
+    "file": "r_gflash.mp4",
+    "dur": 34,
+    "op": 0.6,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook",
+     "Shohei"
+    ],
+    "kind": "sfx",
+    "file": "r_money.mp3",
+    "v": 0.5,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook",
+     "Shohei"
+    ],
+    "kind": "sfx",
+    "file": "r_ding.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_b",
+     "Are"
+    ],
+    "kind": "ov",
+    "file": "r_gflash.mp4",
+    "dur": 34,
+    "op": 0.6,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_b",
+     "Are"
+    ],
+    "kind": "sfx",
+    "file": "r_money.mp3",
+    "v": 0.5,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_b",
+     "Are"
+    ],
+    "kind": "sfx",
+    "file": "r_ding.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_b"
+    ],
+    "kind": "sfx",
+    "file": "r_riser.mp3",
+    "v": 0.4,
+    "off": 283
+   }
+  ],
+  "vo": null,
+  "boxTop": 250,
+  "boxBottom": 1900,
+  "capY": 860
  }
 }
