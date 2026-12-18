@@ -1,0 +1,32 @@
+{
+ "src": "footage/bg/e3_08.mp4",
+ "words_json": "footage/bg/e3_08.json",
+ "start": 0,
+ "end": 14.2,
+ "hook": "Imagine standing this close to a wall of cash",
+ "out": "out_bg/dz3.mp4",
+ "hl": [
+  "energy",
+  "mine"
+ ],
+ "hook_emoji": "1f633",
+ "pops": [
+  [
+   1.5,
+   "1f4b0"
+  ],
+  [
+   10.3,
+   "1f64f"
+  ]
+ ],
+ "capHl": {
+  "energy": "#FFB020",
+  "mine": "#3BE83B",
+  "know": "#2E9BFF"
+ },
+ "hookHl": {
+  "cash": "#3BE83B"
+ },
+ "style": "deadzzz"
+}

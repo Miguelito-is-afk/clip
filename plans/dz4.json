@@ -1,0 +1,53 @@
+{
+ "src": "footage/bg/e3_02.mp4",
+ "words_json": "footage/bg/e3_02.json",
+ "start": 0,
+ "end": 14.95,
+ "hook": "Picked the Eiffel Tower on HARD but did his eyebrows first",
+ "out": "out_bg/dz4.mp4",
+ "hl": [
+  "tweezers",
+  "eyebrows",
+  "eiffel",
+  "tower",
+  "gentle",
+  "hands",
+  "intense"
+ ],
+ "fix": {
+  "twizzers": "tweezers."
+ },
+ "precrop": "1920:820:0:130",
+ "hook_emoji": "1f62d",
+ "pops": [
+  [
+   5.8,
+   "1f480"
+  ],
+  [
+   7.4,
+   "1f62d"
+  ],
+  [
+   13.8,
+   "1f62c"
+  ]
+ ],
+ "capHl": {
+  "intense": "#FF1A1A",
+  "tweezers": "#2E9BFF",
+  "eyebrows": "#E81CE8",
+  "eiffel": "#FFB020",
+  "tower": "#FFB020",
+  "gentle": "#2E9BFF",
+  "hands": "#2E9BFF",
+  "good": "#3BE83B"
+ },
+ "hookHl": {
+  "hard": "#FF1A1A",
+  "eyebrows": "#E81CE8",
+  "eiffel": "#FFB020",
+  "tower": "#FFB020"
+ },
+ "style": "deadzzz"
+}

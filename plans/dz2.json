@@ -1,0 +1,39 @@
+{
+ "src": "footage/bg/e1_02.mp4",
+ "words_json": "footage/bg/e1_02.json",
+ "start": 0,
+ "end": 11.45,
+ "hook": "\"I came here to win\"... until a million dollars came up",
+ "out": "out_bg/dz2.mp4",
+ "hl": [
+  "win",
+  "million",
+  "dollars",
+  "leave"
+ ],
+ "hook_emoji": "1f480",
+ "pops": [
+  [
+   8.15,
+   "1f480"
+  ],
+  [
+   9.4,
+   "1f602"
+  ]
+ ],
+ "capHl": {
+  "win": "#2E9BFF",
+  "million": "#3BE83B",
+  "dollars": "#3BE83B",
+  "leave": "#FF1A1A",
+  "yeah": "#FFB020",
+  "champion": "#E81CE8"
+ },
+ "hookHl": {
+  "win": "#2E9BFF",
+  "million": "#3BE83B",
+  "dollars": "#3BE83B"
+ },
+ "style": "deadzzz"
+}

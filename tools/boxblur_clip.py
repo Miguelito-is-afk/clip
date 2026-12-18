@@ -86,6 +86,38 @@ for ln in lines:
                 parts.append(c + txt + (r'{\r}' if c else ''))
         pop = r'{\fscx90\fscy90\t(0,80,\fscx100\fscy100)}' if j == 0 else ''
         ass += f'Dialogue: 1,{t(s)},{t(e)},Cap,,0,0,0,,{pop}{" ".join(parts)}\n'
+DZ = p.get('style') == 'deadzzz'
+DZ_FONT = os.path.join(ROOT, 'public', 'fonts', 'LEMONMILK-Bold.otf')
+cap_hl = {k.lower(): v for k, v in p.get('capHl', {}).items()}
+
+def bgr(hexc):
+    h = hexc.lstrip('#'); return f'&H{h[4:6]}{h[2:4]}{h[0:2]}&'
+
+if DZ:   # Deadzzz (vipfx / SE text_anim): Lemon Milk caps, 5 % spacing, neon same-colour glow, elastic pop 1.39 -> 1,
+         # 3-word lines that build word by word, dark drop shadow
+    ass = ass.split('[V4+ Styles]')[0] + f"""[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Glow,LEMON MILK,92,&H40FFFFFF,&H00FFFFFF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,4,0,1,6,0,8,50,50,{BOX_Y + BOX_H + 70},1
+Style: Cap,LEMON MILK,92,&H00FFFFFF,&H00FFFFFF,&H00000000,&H5A000000,-1,0,0,0,100,100,4,0,1,0,3,8,50,50,{BOX_Y + BOX_H + 70},1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+"""
+    pop = r'\fscx139\fscy139\t(0,100,\fscx97\fscy97)\t(100,200,\fscx103\fscy103)\t(200,300,\fscx100\fscy100)'
+    for ln in lines:
+        for j, i in enumerate(ln):
+            s_ = words[i][0]; e_ = words[ln[j + 1]][0] if j + 1 < len(ln) else words[i][1]
+            glow, crisp = [], []
+            for k in ln[:j + 1]:
+                txt = esc(words[k][2].upper().rstrip(',.'))
+                c = cap_hl.get(key(words[k][2]), '#FFFFFF'); C = bgr(c)
+                pk = pop if k == i else ''
+                gc = '&HFFFFFF&' if c == '#FFFFFF' else C
+                glow.append(f'{{\\1c{gc}\\3c{gc}\\blur9{pk}}}{txt}')
+                crisp.append(f'{{\\1c{C}{pk}}}{txt}')
+            ass += f'Dialogue: 0,{t(s_)},{t(e_)},Glow,,0,0,0,,{" ".join(glow)}\n'
+            ass += f'Dialogue: 1,{t(s_)},{t(e_)},Cap,,0,0,0,,{" ".join(crisp)}\n'
+
 ass_path = base + '.ass'
 open(ass_path, 'w').write(ass)
 
@@ -114,9 +146,46 @@ def hook_png(text, emoji, path):
     img.save(path)
     return W, H
 
+from PIL import ImageFilter
+
+def dz_hook_png(text, emoji, path, hook_hl):
+    """Lemon Milk caps, 5 % tracking, white neon glow (key words: own colour + glow), dark drop shadow, emoji at the end."""
+    size = 60; f = ImageFont.truetype(DZ_FONT, size); tr = size * 0.05
+    wlen = lambda w: sum(f.getlength(ch) + tr for ch in w) - tr
+    sp = f.getlength(' ') + tr; es = 70
+    ws = text.upper().split(); rows, row, rw = [], [], 0
+    for w in ws:
+        add = wlen(w) + (sp if row else 0) + (es + 14 if w is ws[-1] and emoji else 0)
+        if row and rw + add > 940: rows.append(row); row, rw = [], 0; add = wlen(w) + (es + 14 if w is ws[-1] and emoji else 0)
+        row.append(w); rw += add
+    rows.append(row)
+    lh, m = 78, 40
+    widths = [sum(wlen(w) for w in r) + sp * (len(r) - 1) + (es + 14 if emoji and r is rows[-1] else 0) for r in rows]
+    W = int(max(widths)) + m * 2; H = lh * len(rows) + m * 2
+    glow = Image.new('RGBA', (W, H)); txt = Image.new('RGBA', (W, H)); gd, td = ImageDraw.Draw(glow), ImageDraw.Draw(txt)
+    for n, r in enumerate(rows):
+        x = m + (max(widths) - widths[n]) / 2; y = m + n * lh
+        for w in r:
+            c = hook_hl.get(w.lower().strip('.,!?"'), '#FFFFFF'); rgb = tuple(int(c[i:i + 2], 16) for i in (1, 3, 5))
+            for ch in w:
+                gd.text((x, y), ch, font=f, fill=rgb + (255,)); td.text((x, y), ch, font=f, fill=rgb + (255,))
+                x += f.getlength(ch) + tr
+            x += sp - tr + tr
+        if emoji and n == len(rows) - 1:
+            em = Image.open(os.path.join(EMOJI, emoji + '.png')).convert('RGBA').resize((es, es), Image.LANCZOS)
+            txt.alpha_composite(em, (int(x + 4), int(y - 4)))
+    a = txt.getchannel('A'); shadow = Image.new('RGBA', (W, H), (0, 0, 0, 0)); shadow.putalpha(a.point(lambda v: v * 0.65))
+    out = Image.new('RGBA', (W, H))
+    out.alpha_composite(shadow.filter(ImageFilter.GaussianBlur(4)), (5, 4))
+    g = glow.filter(ImageFilter.GaussianBlur(12)); out.alpha_composite(g); out.alpha_composite(g)
+    out.alpha_composite(glow.filter(ImageFilter.GaussianBlur(4)))
+    out.alpha_composite(txt); out.save(path)
+    return W, H
+
 hp = base + '_hook.png'
-hw, hh = hook_png(p['hook'], p.get('hook_emoji'), hp)
-hx, hy = (1080 - hw) // 2, BOX_Y - hh - 50
+hw, hh = (dz_hook_png(p['hook'], p.get('hook_emoji'), hp, {k.lower(): v for k, v in p.get('hookHl', {}).items()})
+          if DZ else hook_png(p['hook'], p.get('hook_emoji'), hp))
+hx, hy = (1080 - hw) // 2, BOX_Y - hh - (10 if DZ else 50)
 
 # ---- ffmpeg graph
 pc = f"crop={PRE}," if PRE else ""
@@ -126,7 +195,7 @@ g = (f"[0:v]{pc}split[a][b];"
      f"[b]scale=1280:{BOX_H},crop=1080:{BOX_H}[fg];"
      f"[bg][fg]overlay=0:{BOX_Y}[v0];"
      f"[v0][1:v]overlay={hx}:'{hy}+60*max(0,1-t*6)':shortest=1[v1];"     # hook slides in on frame 1
-     f"[v1]ass={ass_path}[v2];")
+     f"[v1]ass={ass_path}:fontsdir={os.path.join(ROOT, 'public', 'fonts')}[v2];")
 last = 'v2'
 for n, (pt, em) in enumerate(p.get('pops', [])):
     pt -= S
