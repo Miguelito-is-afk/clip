@@ -1,0 +1,1 @@
+{"src": "footage/bg/e3_02.mp4", "words_json": "footage/bg/e3_02.json", "start": 0, "end": 14.95, "hook": "He picked the Eiffel Tower on hard. First: eyebrows.", "out": "out_bg/bg4.mp4", "hl": ["tweezers", "eyebrows", "eiffel", "tower", "gentle", "hands", "intense"], "fix": {"twizzers": "tweezers."}, "precrop": "1920:820:0:130"}
