@@ -1,0 +1,96 @@
+{
+ "src": "footage/bg/e3_11.mp4",
+ "t0": 0,
+ "t1": 7.25,
+ "hook": [
+  "He studied corruption.",
+  "Now everyone is a suspect"
+ ],
+ "hookHl": [
+  "CORRUPTION.",
+  "SUSPECT"
+ ],
+ "words": [
+  [
+   0.0,
+   0.42,
+   "It's"
+  ],
+  [
+   0.42,
+   0.6,
+   "very"
+  ],
+  [
+   0.6,
+   1.06,
+   "ironic"
+  ],
+  [
+   1.06,
+   1.7,
+   "because"
+  ],
+  [
+   1.7,
+   2.16,
+   "my"
+  ],
+  [
+   2.16,
+   2.78,
+   "PhD"
+  ],
+  [
+   2.78,
+   3.44,
+   "was"
+  ],
+  [
+   3.44,
+   3.66,
+   "on"
+  ],
+  [
+   3.66,
+   4.02,
+   "corruption"
+  ],
+  [
+   4.02,
+   5.08,
+   "and"
+  ],
+  [
+   5.08,
+   5.64,
+   "everyone"
+  ],
+  [
+   5.64,
+   6.06,
+   "looks"
+  ],
+  [
+   6.06,
+   6.52,
+   "suspicious"
+  ],
+  [
+   6.52,
+   6.8,
+   "to"
+  ],
+  [
+   6.8,
+   6.96,
+   "me."
+  ]
+ ],
+ "hl": {
+  "corruption": "#FF2A2A",
+  "suspicious": "#FF2A2A",
+  "phd": "#2EE8F2"
+ },
+ "chunk": 3
+}

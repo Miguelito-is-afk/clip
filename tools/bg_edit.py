@@ -31,7 +31,7 @@ ass = [
  '', '[Events]', 'Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text']
 
 # hook, whole clip, sits in the band above the footage
-hl = {w.upper() for w in cfg.get('hookHl', [])}
+hl = {w.strip('.,?!\'"').upper() for w in cfg.get('hookHl', [])}
 def hookline(line):
     return ' '.join(f'{{\\c{YEL}}}{w}{{\\c&H00FFFFFF&}}' if w.strip('.,?!\'"').upper() in hl else w for w in line.upper().split())
 hook = '\\N'.join(hookline(l) for l in cfg['hook'])
