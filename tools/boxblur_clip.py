@@ -1,34 +1,54 @@
 """Campaign layout (Beast Games brief, Sample 3 look): show footage in the middle of a 9:16 frame,
-blurred copy above and below, CAPS hook in a black box on top, word-by-word captions on the footage.
+blurred copy above and below, hook on top, word-by-word captions under the footage.
 Own audio only: no music, no SFX.
 usage: python3 tools/boxblur_clip.py <plan.json>
-plan: {src, words_json, start, end, hook, out, fix: {old: new}, hl: [words], drop: [[s, e]]}"""
-import json, subprocess, sys
+plan: {src, words_json, start, end, hook, out,
+       fix: {old: new}, hl: [words], precrop: 'w:h:x:y',
+       hook_emoji: '1f62d',                 # emoji PNG name from public/emoji, drawn after the hook text
+       pops: [[time, '1f480'], ...],        # reaction emoji that bounce in above the captions (~1.4 s)
+       chunk: 3}                            # words per caption line; spoken word lit yellow
+Hook style: sentence case, black text on a white rounded box (native TikTok text look)."""
+import json, os, subprocess, sys
+from PIL import Image, ImageDraw, ImageFont
 
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+EMOJI = os.path.join(ROOT, 'public', 'emoji')
 p = json.load(open(sys.argv[1]))
-S, E = p['start'], p['end']
+S, E = p['start'], p['end']; D = E - S
 fix = {k.lower(): v for k, v in p.get('fix', {}).items()}
 hl = {w.lower() for w in p.get('hl', [])}
+CHUNK = p.get('chunk', 3)
 FONT = 'Inter Black'
+HOOK_FONT = '/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf'
 PRE = p.get('precrop')            # e.g. '1920:820:0:130' to drop baked-in letterbox bars
 sw, sh = (int(v) for v in PRE.split(':')[:2]) if PRE else (1920, 1080)
 BOX_H = round(1280 * sh / sw / 2) * 2   # footage scaled to 1280 wide, centre 1080 kept
 BOX_Y = (1920 - BOX_H) // 2
+base = p['out'].rsplit('.', 1)[0]
 
+# ---- words -> timed list
 words = []
 for seg in json.load(open(p['words_json'])):
     for s, e, w in seg['w']:
         w = w.strip()
         if s < S or s >= E:
             continue
-        key = w.lower().strip('.,!?')
-        w = fix.get(key, w)
+        w = fix.get(w.lower().strip('.,!?'), w)
         if w:
             words.append([s - S, min(e, E) - S, w])
-# hold each word until the next one (gap under 0.3 s) so captions do not flicker
+for i, w in enumerate(words):   # hold each word until the next one when the gap is short
+    nxt = words[i + 1][0] if i + 1 < len(words) else D
+    w[1] = nxt if nxt - w[1] < 0.3 else w[1] + 0.15
+
+# ---- caption lines: break on chunk size or sentence end / pause
+lines, cur = [], []
 for i, w in enumerate(words):
-    nxt = words[i + 1][0] if i + 1 < len(words) else E - S
-    w[1] = nxt if nxt - w[1] < 0.3 else w[1] + 0.12
+    cur.append(i)
+    end_sent = w[2][-1] in '.?!,'
+    gap = (words[i + 1][0] - w[1]) if i + 1 < len(words) else 9
+    if len(cur) >= CHUNK or end_sent or gap > 0.25:
+        lines.append(cur); cur = []
+if cur: lines.append(cur)
 
 def t(x):
     x = max(0, x); h = int(x // 3600); m = int(x % 3600 // 60); s = x % 60
@@ -36,6 +56,9 @@ def t(x):
 
 def esc(s):
     return s.replace('{', '(').replace('}', ')')
+
+def key(w):
+    return w.lower().strip('.,!?$"')
 
 ass = f"""[Script Info]
 ScriptType: v4.00+
@@ -45,29 +68,79 @@ WrapStyle: 0
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Hook,{FONT},64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,3,26,0,2,80,80,{1920 - BOX_Y + 70},1
-Style: Cap,{FONT},96,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,1,0,1,9,4,8,60,60,{BOX_Y + BOX_H + 60},1
+Style: Cap,{FONT},84,&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,0,0,0,0,100,100,0,0,1,8,5,8,50,50,{BOX_Y + BOX_H + 70},1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,{t(0)},{t(E - S)},Hook,,0,0,0,,{esc(p['hook'].upper())}
 """
-for s, e, w in words:
-    up = w.upper().strip(',.')
-    col = r'\c&H0000E5FF&' if w.lower().strip('.,!?$') in hl or any(c.isdigit() for c in w) else ''
-    pop = r'\fscx112\fscy112\t(0,90,\fscx100\fscy100)'
-    ass += f'Dialogue: 1,{t(s)},{t(e)},Cap,,0,0,0,,{{{pop}{col}}}{esc(up)}\n'
-
-ass_path = p['out'].rsplit('.', 1)[0] + '.ass'
+for ln in lines:
+    for j, i in enumerate(ln):
+        s = words[i][0]; e = words[ln[j + 1]][0] if j + 1 < len(ln) else words[i][1]
+        parts = []
+        for k in ln:
+            txt = esc(words[k][2].upper().rstrip(',.'))
+            if k == i:
+                parts.append(r'{\c&H0000E5FF&\fscx108\fscy108}' + txt + r'{\r}')   # spoken word: yellow
+            elif k < i or True:
+                c = r'{\c&H0000E5FF&}' if (key(words[k][2]) in hl and k < i) else ''
+                parts.append(c + txt + (r'{\r}' if c else ''))
+        pop = r'{\fscx90\fscy90\t(0,80,\fscx100\fscy100)}' if j == 0 else ''
+        ass += f'Dialogue: 1,{t(s)},{t(e)},Cap,,0,0,0,,{pop}{" ".join(parts)}\n'
+ass_path = base + '.ass'
 open(ass_path, 'w').write(ass)
 
+# ---- hook PNG: white rounded box, black sentence-case text, emoji at the end of the last line
+def hook_png(text, emoji, path):
+    f = ImageFont.truetype(HOOK_FONT, 58)
+    maxw, words_, rows, row = 900, text.split(), [], ''
+    for w in words_:
+        test = (row + ' ' + w).strip()
+        if f.getlength(test) + (80 if w == words_[-1] and emoji else 0) > maxw and row:
+            rows.append(row); row = w
+        else:
+            row = test
+    rows.append(row)
+    lh, pad, es = 74, 30, 66
+    widths = [f.getlength(r) + (es + 12 if emoji and r is rows[-1] else 0) for r in rows]
+    W = int(max(widths)) + pad * 2; H = lh * len(rows) + pad * 2 - 8
+    img = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(img)
+    d.rounded_rectangle([0, 0, W - 1, H - 1], radius=26, fill=(255, 255, 255, 255))
+    for n, r in enumerate(rows):
+        x = (W - widths[n]) / 2; y = pad + n * lh - 6
+        d.text((x, y), r, font=f, fill=(0, 0, 0, 255))
+        if emoji and n == len(rows) - 1:
+            em = Image.open(os.path.join(EMOJI, emoji + '.png')).convert('RGBA').resize((es, es))
+            img.alpha_composite(em, (int(x + f.getlength(r) + 12), int(y + 6)))
+    img.save(path)
+    return W, H
+
+hp = base + '_hook.png'
+hw, hh = hook_png(p['hook'], p.get('hook_emoji'), hp)
+hx, hy = (1080 - hw) // 2, BOX_Y - hh - 50
+
+# ---- ffmpeg graph
 pc = f"crop={PRE}," if PRE else ""
-vf = (f"[0:v]{pc}split[a][b];"
-      f"[a]scale=-2:1920,crop=1080:1920,boxblur=28:2,eq=brightness=-0.18[bg];"
-      f"[b]scale=1280:{BOX_H},crop=1080:{BOX_H}[fg];"
-      f"[bg][fg]overlay=0:{BOX_Y},ass={ass_path},format=yuv420p[v]")
-subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', str(S), '-to', str(E), '-i', p['src'],
-                '-filter_complex', vf, '-map', '[v]', '-map', '0:a',
-                '-af', 'afade=t=out:st=%.2f:d=0.15' % (E - S - 0.15),
+inputs = ['-ss', str(S), '-to', str(E), '-i', p['src'], '-loop', '1', '-framerate', '30', '-t', str(D), '-i', hp]
+g = (f"[0:v]{pc}split[a][b];"
+     f"[a]scale=-2:1920,crop=1080:1920,boxblur=28:2,eq=brightness=-0.18[bg];"
+     f"[b]scale=1280:{BOX_H},crop=1080:{BOX_H}[fg];"
+     f"[bg][fg]overlay=0:{BOX_Y}[v0];"
+     f"[v0][1:v]overlay={hx}:'{hy}+60*max(0,1-t*6)':shortest=1[v1];"     # hook slides in on frame 1
+     f"[v1]ass={ass_path}[v2];")
+last = 'v2'
+for n, (pt, em) in enumerate(p.get('pops', [])):
+    pt -= S
+    idx = 2 + n; sz = 150
+    ep = f'{base}_pop{n}.png'      # re-save through PIL: some source PNGs trip ffmpeg's decoder
+    Image.open(os.path.join(EMOJI, em + '.png')).convert('RGBA').resize((sz, sz), Image.LANCZOS).save(ep)
+    inputs += ['-loop', '1', '-framerate', '30', '-t', str(D), '-i', ep]
+    ex = 1080 - sz - 70; ey = BOX_Y + BOX_H - sz // 2 - 10        # sits on the footage's bottom-right edge
+    g += (f"[{idx}:v]format=rgba,rotate='0.18*sin(2*PI*1.2*t)':c=none:ow={sz + 30}:oh={sz + 30}[e{n}];"
+          f"[{last}][e{n}]overlay={ex}:'{ey}+90*max(0,1-(t-{pt:.2f})*7)':"
+          f"enable='between(t,{pt:.2f},{pt + 1.4:.2f})':shortest=1[p{n}];")
+    last = f'p{n}'
+g += f"[{last}]format=yuv420p[v]"
+subprocess.run(['ffmpeg', '-v', 'error', '-y', *inputs, '-filter_complex', g, '-map', '[v]', '-map', '0:a',
+                '-af', 'afade=t=out:st=%.2f:d=0.15' % (D - 0.15),
                 '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '14', '-c:a', 'aac', '-b:a', '192k', p['out']], check=True)
 print(p['out'])

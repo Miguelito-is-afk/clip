@@ -1,1 +1,34 @@
-{"src":"footage/bg/e2_05.mp4","words_json":"footage/bg/e2_05.json","start":0,"end":16.62,"hook":"$500,000 was one arm length away","out":"out_bg/bg1.mp4","hl":["half","million","dollars","nope","families","bank"],"fix":{"yes!":"yes!"}}
+{
+ "src": "footage/bg/e2_05.mp4",
+ "words_json": "footage/bg/e2_05.json",
+ "start": 0,
+ "end": 16.62,
+ "hook": "He had $500,000 one arm length away and said nope",
+ "out": "out_bg/bg1.mp4",
+ "hl": [
+  "half",
+  "million",
+  "dollars",
+  "nope",
+  "families",
+  "bank"
+ ],
+ "fix": {
+  "yes!": "yes!"
+ },
+ "hook_emoji": "1f979",
+ "pops": [
+  [
+   8.3,
+   "1f633"
+  ],
+  [
+   11.1,
+   "1f979"
+  ],
+  [
+   14.5,
+   "1f525"
+  ]
+ ]
+}

@@ -1,1 +1,25 @@
-{"src":"footage/bg/e1_02.mp4","words_json":"footage/bg/e1_02.json","start":0,"end":11.45,"hook":"He came to win. Then he heard $1,000,000","out":"out_bg/bg2.mp4","hl":["win","million","dollars","leave"]}
+{
+ "src": "footage/bg/e1_02.mp4",
+ "words_json": "footage/bg/e1_02.json",
+ "start": 0,
+ "end": 11.45,
+ "hook": "\"I came here to win\"... until a million dollars came up",
+ "out": "out_bg/bg2.mp4",
+ "hl": [
+  "win",
+  "million",
+  "dollars",
+  "leave"
+ ],
+ "hook_emoji": "1f480",
+ "pops": [
+  [
+   8.15,
+   "1f480"
+  ],
+  [
+   9.4,
+   "1f602"
+  ]
+ ]
+}
