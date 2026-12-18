@@ -1829,5 +1829,161 @@
   "boxTop": 250,
   "boxBottom": 1900,
   "capY": 860
+ },
+ "cmachorus": {
+  "top": "they did not have to go this hard on their cmas debut \ud83d\ude2d",
+  "hl": {
+   "hard": "#FF2A2A"
+  },
+  "src": "cma_cmachorus.mp4",
+  "cta": "",
+  "ask": [
+   {
+    "at": [
+     "main_b"
+    ],
+    "text": "who hit harder, marcus or chris? \ud83d\udc47"
+   }
+  ],
+  "track": "none",
+  "calls": [],
+  "trackData": {},
+  "music": [],
+  "musicVol": 0,
+  "tints": [],
+  "rizz": [],
+  "punch": [],
+  "blowouts": [],
+  "blackFlash": [],
+  "streaks": [],
+  "intro": true,
+  "hardcut": true,
+  "sat": 1.0,
+  "noFocus": true,
+  "loop": true,
+  "progress": false,
+  "srcVol": 1,
+  "origAudio": true,
+  "extras": [],
+  "vo": null,
+  "capY": 1060,
+  "noSkull": true
+ },
+ "cmachris": {
+  "top": "chris stapleton and mumford on one stage is unfair to everyone else \ud83d\ude2d",
+  "hl": {
+   "unfair": "#FF2A2A"
+  },
+  "src": "cma_cmachris.mp4",
+  "cta": "",
+  "ask": [
+   {
+    "at": [
+     "main_c"
+    ],
+    "text": "rate this voice 1-10 \ud83d\udc47"
+   }
+  ],
+  "track": "none",
+  "calls": [],
+  "trackData": {},
+  "music": [],
+  "musicVol": 0,
+  "tints": [],
+  "rizz": [],
+  "punch": [],
+  "blowouts": [],
+  "blackFlash": [],
+  "streaks": [],
+  "intro": true,
+  "hardcut": true,
+  "sat": 1.0,
+  "noFocus": true,
+  "loop": true,
+  "progress": false,
+  "srcVol": 1,
+  "origAudio": true,
+  "extras": [],
+  "vo": null,
+  "capY": 1060,
+  "noSkull": true
+ },
+ "cmabridge": {
+  "top": "the british invasion of nashville was not on my 2026 bingo card \ud83d\ude2d",
+  "hl": {
+   "nashville": "#58EE28"
+  },
+  "src": "cma_cmabridge.mp4",
+  "cta": "",
+  "ask": [
+   {
+    "at": [
+     "main_c"
+    ],
+    "text": "would you go see this live? \ud83c\udf9f\ufe0f"
+   }
+  ],
+  "track": "none",
+  "calls": [],
+  "trackData": {},
+  "music": [],
+  "musicVol": 0,
+  "tints": [],
+  "rizz": [],
+  "punch": [],
+  "blowouts": [],
+  "blackFlash": [],
+  "streaks": [],
+  "intro": true,
+  "hardcut": true,
+  "sat": 1.0,
+  "noFocus": true,
+  "loop": true,
+  "progress": false,
+  "srcVol": 1,
+  "origAudio": true,
+  "extras": [],
+  "vo": null,
+  "capY": 1060,
+  "noSkull": true
+ },
+ "cmafinal": {
+  "top": "i'm officially naming the marcus mumford & chris stapleton duo mapleton",
+  "hl": {
+   "mapleton": "#58EE28"
+  },
+  "src": "cma_cmafinal.mp4",
+  "cta": "",
+  "ask": [
+   {
+    "at": [
+     "main_e"
+    ],
+    "text": "better name than mapleton? \ud83d\udc47"
+   }
+  ],
+  "track": "none",
+  "calls": [],
+  "trackData": {},
+  "music": [],
+  "musicVol": 0,
+  "tints": [],
+  "rizz": [],
+  "punch": [],
+  "blowouts": [],
+  "blackFlash": [],
+  "streaks": [],
+  "intro": true,
+  "hardcut": true,
+  "sat": 1.0,
+  "noFocus": true,
+  "loop": true,
+  "progress": false,
+  "srcVol": 1,
+  "origAudio": true,
+  "extras": [],
+  "vo": null,
+  "capY": 1060,
+  "noSkull": false
  }
 }
