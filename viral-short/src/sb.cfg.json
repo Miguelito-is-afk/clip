@@ -1829,5 +1829,945 @@
   "boxTop": 250,
   "boxBottom": 1900,
   "capY": 860
+ },
+ "bpshields": {
+  "top": "Josh Allen AND Brock Purdy NFL Shields in ONE pack \ud83d\ude33",
+  "hl": {
+   "Shields": "#3BE83B",
+   "ONE": "#FFE14A"
+  },
+  "src": "bp_bpshields.mp4",
+  "cta": "",
+  "ask": [
+   {
+    "at": [
+     "main"
+    ],
+    "text": "Bills or 49ers\u2026 which one you keeping? \ud83c\udfc8"
+   }
+  ],
+  "track": "none",
+  "calls": [],
+  "trackData": {},
+  "music": [
+   "goodbye",
+   80
+  ],
+  "musicVol": 0.4,
+  "tints": [
+   [
+    [
+     "main"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "main"
+   ],
+   [
+    "main_b"
+   ]
+  ],
+  "blowouts": [
+   [
+    "main"
+   ]
+  ],
+  "blackFlash": [],
+  "streaks": [
+   [
+    "main"
+   ]
+  ],
+  "intro": false,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "sat": 1.0,
+  "noFocus": true,
+  "loop": true,
+  "progress": false,
+  "srcVol": 1,
+  "origAudio": false,
+  "extras": [
+   {
+    "at": [
+     "main"
+    ],
+    "kind": "sfx",
+    "file": "r_swoosh.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_b"
+    ],
+    "kind": "sfx",
+    "file": "r_swoosh.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook_b"
+    ],
+    "kind": "ov",
+    "file": "r_gflash.mp4",
+    "dur": 34,
+    "op": 0.6,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook_b"
+    ],
+    "kind": "sfx",
+    "file": "r_money.mp3",
+    "v": 0.5,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook_b"
+    ],
+    "kind": "sfx",
+    "file": "r_ding.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "main"
+    ],
+    "kind": "ov",
+    "file": "r_gflash.mp4",
+    "dur": 34,
+    "op": 0.6,
+    "off": 0
+   },
+   {
+    "at": [
+     "main"
+    ],
+    "kind": "sfx",
+    "file": "r_money.mp3",
+    "v": 0.5,
+    "off": 0
+   },
+   {
+    "at": [
+     "main"
+    ],
+    "kind": "sfx",
+    "file": "r_ding.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_b"
+    ],
+    "kind": "sfx",
+    "file": "r_riser.mp3",
+    "v": 0.4,
+    "off": 40
+   }
+  ],
+  "vo": null,
+  "boxTop": 250,
+  "boxBottom": 1900,
+  "capY": 860,
+  "stamp": {
+   "y": 1440,
+   "text": "$5K-$12K+",
+   "sub": "EACH\u2026 SAME PACK"
+  }
+ },
+ "bphunter": {
+  "top": "He almost didn't open it\u2026 Travis Hunter 1/1 Kaboom",
+  "hl": {
+   "1/1": "#3BE83B",
+   "Kaboom": "#3BE83B"
+  },
+  "src": "bp_bphunter.mp4",
+  "cta": "",
+  "ask": [
+   {
+    "at": [
+     "main_b",
+     "actually"
+    ],
+    "text": "Jaguars fans, keep or sell? \ud83d\udc06"
+   }
+  ],
+  "track": "none",
+  "calls": [],
+  "trackData": {},
+  "music": [
+   "goodbye",
+   80
+  ],
+  "musicVol": 0.4,
+  "tints": [
+   [
+    [
+     "hook",
+     "One"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "Travis"
+   ],
+   [
+    "hook",
+    "One"
+   ],
+   [
+    "hook",
+    "Kaboom"
+   ],
+   [
+    "main",
+    "ripping"
+   ],
+   [
+    "main_b",
+    "actually"
+   ],
+   [
+    "main_b",
+    "scream"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "Kaboom"
+   ]
+  ],
+  "blackFlash": [],
+  "streaks": [
+   [
+    "main_b"
+   ]
+  ],
+  "intro": false,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "sat": 1.0,
+  "noFocus": true,
+  "loop": true,
+  "progress": false,
+  "srcVol": 1,
+  "origAudio": false,
+  "extras": [
+   {
+    "at": [
+     "main_b"
+    ],
+    "kind": "sfx",
+    "file": "r_swoosh.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_c"
+    ],
+    "kind": "sfx",
+    "file": "r_swoosh.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook",
+     "Travis"
+    ],
+    "kind": "ov",
+    "file": "r_gflash.mp4",
+    "dur": 34,
+    "op": 0.6,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook",
+     "Travis"
+    ],
+    "kind": "sfx",
+    "file": "r_money.mp3",
+    "v": 0.5,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook",
+     "Travis"
+    ],
+    "kind": "sfx",
+    "file": "r_ding.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook",
+     "Kaboom"
+    ],
+    "kind": "ov",
+    "file": "r_gflash.mp4",
+    "dur": 34,
+    "op": 0.6,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook",
+     "Kaboom"
+    ],
+    "kind": "sfx",
+    "file": "r_money.mp3",
+    "v": 0.5,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook",
+     "Kaboom"
+    ],
+    "kind": "sfx",
+    "file": "r_ding.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_c"
+    ],
+    "kind": "sfx",
+    "file": "r_riser.mp3",
+    "v": 0.4,
+    "off": 85
+   }
+  ],
+  "vo": null,
+  "boxTop": 250,
+  "boxBottom": 1900,
+  "capY": 860,
+  "stamp": {
+   "y": 1440,
+   "text": "$10,000+",
+   "sub": "1 OF 1 KABOOM"
+  }
+ },
+ "bpmurray": {
+  "top": "He CALLED Jamal Murray\u2026 then pulled the 1/1 Papa",
+  "hl": {
+   "CALLED": "#FFE14A",
+   "1/1": "#3BE83B"
+  },
+  "src": "bp_bpmurray.mp4",
+  "cta": "",
+  "ask": [
+   {
+    "at": [
+     "main",
+     "call"
+    ],
+    "text": "Nuggets fans, keep or sell? \u26cf\ufe0f"
+   }
+  ],
+  "track": "none",
+  "calls": [],
+  "trackData": {},
+  "music": [
+   "goodbye",
+   80
+  ],
+  "musicVol": 0.4,
+  "tints": [
+   [
+    [
+     "main",
+     "Papa"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "BUGZY"
+   ],
+   [
+    "hook_b",
+    "KNOW"
+   ],
+   [
+    "hook_b",
+    "FREE"
+   ],
+   [
+    "main",
+    "colors"
+   ],
+   [
+    "main",
+    "Murray"
+   ],
+   [
+    "main",
+    "Papa"
+   ],
+   [
+    "main_b",
+    "never"
+   ],
+   [
+    "main_b",
+    "one"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook_b",
+    "FREE"
+   ]
+  ],
+  "blackFlash": [],
+  "streaks": [
+   [
+    "main"
+   ]
+  ],
+  "intro": false,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "sat": 1.0,
+  "noFocus": true,
+  "loop": true,
+  "progress": false,
+  "srcVol": 1,
+  "origAudio": false,
+  "extras": [
+   {
+    "at": [
+     "main"
+    ],
+    "kind": "sfx",
+    "file": "r_swoosh.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_b"
+    ],
+    "kind": "sfx",
+    "file": "r_swoosh.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook_b",
+     "FREE"
+    ],
+    "kind": "ov",
+    "file": "r_gflash.mp4",
+    "dur": 34,
+    "op": 0.6,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook_b",
+     "FREE"
+    ],
+    "kind": "sfx",
+    "file": "r_money.mp3",
+    "v": 0.5,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook_b",
+     "FREE"
+    ],
+    "kind": "sfx",
+    "file": "r_ding.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_b",
+     "one"
+    ],
+    "kind": "ov",
+    "file": "r_gflash.mp4",
+    "dur": 34,
+    "op": 0.6,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_b",
+     "one"
+    ],
+    "kind": "sfx",
+    "file": "r_money.mp3",
+    "v": 0.5,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_b",
+     "one"
+    ],
+    "kind": "sfx",
+    "file": "r_ding.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_b"
+    ],
+    "kind": "sfx",
+    "file": "r_riser.mp3",
+    "v": 0.4,
+    "off": 115
+   }
+  ],
+  "vo": null,
+  "boxTop": 250,
+  "boxBottom": 1900,
+  "capY": 860,
+  "stamp": {
+   "y": 1440,
+   "text": "$4,000+",
+   "sub": "FOR FREE"
+  }
+ },
+ "bpiverson": {
+  "top": "FREE box\u2026 Allen Iverson 1/1 Superfractor",
+  "hl": {
+   "FREE": "#FFE14A",
+   "1/1": "#3BE83B"
+  },
+  "src": "bp_bpiverson.mp4",
+  "cta": "",
+  "ask": [
+   {
+    "at": [
+     "main_c",
+     "giving"
+    ],
+    "text": "Would YOU sell it or keep it? \ud83e\udd14"
+   }
+  ],
+  "track": "none",
+  "calls": [],
+  "trackData": {},
+  "music": [
+   "goodbye",
+   80
+  ],
+  "musicVol": 0.4,
+  "tints": [
+   [
+    [
+     "main_b",
+     "zero"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "disgusting"
+   ],
+   [
+    "hook_b",
+    "disgusting"
+   ],
+   [
+    "hook_b",
+    "God"
+   ],
+   [
+    "main",
+    "Darren"
+   ],
+   [
+    "main_b",
+    "zero"
+   ],
+   [
+    "main_c",
+    "giving"
+   ],
+   [
+    "main_d",
+    "Super"
+   ]
+  ],
+  "blowouts": [
+   [
+    "main_d",
+    "Super"
+   ]
+  ],
+  "blackFlash": [],
+  "streaks": [
+   [
+    "main"
+   ]
+  ],
+  "intro": false,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "sat": 1.0,
+  "noFocus": true,
+  "loop": true,
+  "progress": false,
+  "srcVol": 1,
+  "origAudio": false,
+  "extras": [
+   {
+    "at": [
+     "main"
+    ],
+    "kind": "sfx",
+    "file": "r_swoosh.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_b"
+    ],
+    "kind": "sfx",
+    "file": "r_swoosh.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_c"
+    ],
+    "kind": "sfx",
+    "file": "r_swoosh.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_d"
+    ],
+    "kind": "sfx",
+    "file": "r_swoosh.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook",
+     "disgusting"
+    ],
+    "kind": "ov",
+    "file": "r_gflash.mp4",
+    "dur": 34,
+    "op": 0.6,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook",
+     "disgusting"
+    ],
+    "kind": "sfx",
+    "file": "r_money.mp3",
+    "v": 0.5,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook",
+     "disgusting"
+    ],
+    "kind": "sfx",
+    "file": "r_ding.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_d",
+     "Super"
+    ],
+    "kind": "ov",
+    "file": "r_gflash.mp4",
+    "dur": 34,
+    "op": 0.6,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_d",
+     "Super"
+    ],
+    "kind": "sfx",
+    "file": "r_money.mp3",
+    "v": 0.5,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_d",
+     "Super"
+    ],
+    "kind": "sfx",
+    "file": "r_ding.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_d"
+    ],
+    "kind": "sfx",
+    "file": "r_riser.mp3",
+    "v": 0.4,
+    "off": 61
+   }
+  ],
+  "vo": null,
+  "boxTop": 250,
+  "boxBottom": 1900,
+  "capY": 860,
+  "stamp": {
+   "y": 1440,
+   "text": "$8,000+",
+   "sub": "FOR FREE"
+  }
+ },
+ "bpjordan": {
+  "top": "Did he just pull the 1986 Michael Jordan ROOKIE?!",
+  "hl": {
+   "ROOKIE?!": "#3BE83B",
+   "1986": "#FFE14A"
+  },
+  "src": "bp_bpjordan.mp4",
+  "cta": "",
+  "ask": [
+   {
+    "at": [
+     "main_b",
+     "sweat"
+    ],
+    "text": "Bulls fans, keep or sell? \ud83d\udc02"
+   }
+  ],
+  "track": "none",
+  "calls": [],
+  "trackData": {},
+  "music": [
+   "goodbye",
+   80
+  ],
+  "musicVol": 0.4,
+  "tints": [
+   [
+    [
+     "main_c",
+     "MJ's"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "Let"
+   ],
+   [
+    "hook_b",
+    "Graham"
+   ],
+   [
+    "main",
+    "slow"
+   ],
+   [
+    "main_b",
+    "sweating"
+   ],
+   [
+    "main_b",
+    "lifetime"
+   ],
+   [
+    "main_c",
+    "MJ's"
+   ],
+   [
+    "main_d",
+    "saw"
+   ]
+  ],
+  "blowouts": [
+   [
+    "main_d",
+    "saw"
+   ]
+  ],
+  "blackFlash": [],
+  "streaks": [
+   [
+    "main"
+   ]
+  ],
+  "intro": false,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "sat": 1.0,
+  "noFocus": true,
+  "loop": true,
+  "progress": false,
+  "srcVol": 1,
+  "origAudio": false,
+  "extras": [
+   {
+    "at": [
+     "main"
+    ],
+    "kind": "sfx",
+    "file": "r_swoosh.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_b"
+    ],
+    "kind": "sfx",
+    "file": "r_swoosh.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_c"
+    ],
+    "kind": "sfx",
+    "file": "r_swoosh.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_d"
+    ],
+    "kind": "sfx",
+    "file": "r_swoosh.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook",
+     "Let"
+    ],
+    "kind": "ov",
+    "file": "r_gflash.mp4",
+    "dur": 34,
+    "op": 0.6,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook",
+     "Let"
+    ],
+    "kind": "sfx",
+    "file": "r_money.mp3",
+    "v": 0.5,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook",
+     "Let"
+    ],
+    "kind": "sfx",
+    "file": "r_ding.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_d",
+     "saw"
+    ],
+    "kind": "ov",
+    "file": "r_gflash.mp4",
+    "dur": 34,
+    "op": 0.6,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_d",
+     "saw"
+    ],
+    "kind": "sfx",
+    "file": "r_money.mp3",
+    "v": 0.5,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_d",
+     "saw"
+    ],
+    "kind": "sfx",
+    "file": "r_ding.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_d"
+    ],
+    "kind": "sfx",
+    "file": "r_riser.mp3",
+    "v": 0.4,
+    "off": 91
+   }
+  ],
+  "vo": null,
+  "boxTop": 250,
+  "boxBottom": 1900,
+  "capY": 860,
+  "stamp": {
+   "y": 1440,
+   "text": "$3K-$5K",
+   "sub": "MJ ROOKIE CARD"
+  }
  }
 }

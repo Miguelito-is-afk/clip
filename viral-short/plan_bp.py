@@ -98,6 +98,53 @@ CL = {
    ask=[('main_b', 'coming'), 'Chiefs fans, would YOU sell it? 🏈'],
    punch=[('hook', 'dead'), ('hook', 'insane'), ('hook', 'WILD'), ('main', 'four'), ('main_b', 'coming')],
    blow=[('hook', 'WILD')], green=[('hook', 'insane')], money=[('hook', 'case'), ('hook', 'WILD')]),
+ # ---- batch 4 (2026-12-18, analytics: Trevor Shield 37% stayed, 62.6% swiped): frame 0 = card close-up + huge tracker price stamp,
+ # curiosity top line, 17-20 s, dead setup cut. stamp = {text, sub}
+ 'bpshields': dict(n='twoshields', sw=1080, sh=1920,
+   scenes=[('hook', 47.50, 48.40, (470, 1210, 900)), ('hook_b', 48.40, 56.00, (540, 825, 1650)), ('main', 13.90, 17.90, (400, 1190, 1000)),
+           ('main_b', 44.50, 47.50, (540, 825, 1650))],
+   fix={(44.84, 'Antonio'): '', (45.74, 'slab'): '', (46.34, 'yum'): '', (43.72, 'slob'): '', (44.06, 'it'): ''}, rep={},
+   top="Josh Allen AND Brock Purdy NFL Shields in ONE pack 😳", hl={'Shields': '#3BE83B', 'ONE': '#FFE14A'},
+   stamp={'text': '$5K-$12K+', 'sub': 'EACH… SAME PACK'},
+   ask=[('main',), 'Bills or 49ers… which one you keeping? 🏈'],
+   punch=[('main',), ('main_b',)],
+   blow=[('main',)], green=[('main',)], money=[('hook_b',), ('main',)]),
+ 'bphunter': dict(n='hunter', sw=1080, sh=1920,
+   scenes=[('hook', 21.30, 28.90, (480, 1190, 1000)), ('main', 3.70, 6.20, (540, 825, 1650)), ('main_b', 9.80, 15.00, (540, 825, 1650)),
+           ('main_c', 16.80, 21.30, (540, 825, 1650))],
+   fix={(25.80, 'On'): '', (26.24, 'guard.'): '', (3.68, '-Aid.'): '', (5.00, 'Band'): 'Band-Aid', (5.18, '-Aid'): ''}, rep={},
+   top="He almost didn't open it… Travis Hunter 1/1 Kaboom", hl={'1/1': '#3BE83B', 'Kaboom': '#3BE83B'},
+   stamp={'text': '$10,000+', 'sub': '1 OF 1 KABOOM'},
+   ask=[('main_b', 'actually'), 'Jaguars fans, keep or sell? 🐆'],
+   punch=[('hook', 'Travis'), ('hook', 'One'), ('hook', 'Kaboom'), ('main', 'ripping'), ('main_b', 'actually'), ('main_b', 'scream')],
+   blow=[('hook', 'Kaboom')], green=[('hook', 'One')], money=[('hook', 'Travis'), ('hook', 'Kaboom')]),
+ 'bpmurray': dict(n='murray', sw=1080, sh=1920,
+   scenes=[('hook', 17.40, 18.60, (340, 1240, 1000)), ('hook_b', 18.60, 23.20, (540, 960, 1650)), ('main', 6.80, 13.90, (540, 960, 1650)), ('main_b', 26.00, 31.50, (540, 960, 1650))],
+   fix={(17.10, 'I'): "I'M", (19.58, 'I'): "I'M", (20.62, 'What'): '', (20.62, 'a'): '', (20.86, 'call!'): ''},
+   rep={"'M": '', 'BOGSEED!': 'BUGZY!', 'PRODUCE!': 'PRODUCT!', '-Papa': 'Papa'},
+   top="He CALLED Jamal Murray… then pulled the 1/1 Papa", hl={'CALLED': '#FFE14A', '1/1': '#3BE83B'},
+   stamp={'text': '$4,000+', 'sub': 'FOR FREE'},
+   ask=[('main', 'call'), 'Nuggets fans, keep or sell? ⛏️'],
+   punch=[('hook', 'BUGZY'), ('hook_b', 'KNOW'), ('hook_b', 'FREE'), ('main', 'colors'), ('main', 'Murray'), ('main', 'Papa'), ('main_b', 'never'), ('main_b', 'one')],
+   blow=[('hook_b', 'FREE')], green=[('main', 'Papa')], money=[('hook_b', 'FREE'), ('main_b', 'one')]),
+ 'bpiverson': dict(n='iverson', sw=1080, sh=1920,
+   scenes=[('hook', 45.60, 48.80, (555, 1080, 1000)), ('hook_b', 48.80, 53.30, (540, 825, 1650)), ('main', 6.30, 8.20, (540, 825, 1650)),
+           ('main_b', 26.60, 28.70, (540, 825, 1650)), ('main_c', 36.60, 41.00, (540, 825, 1650)), ('main_d', 41.90, 45.60, (540, 825, 1650))],
+   fix={(38.58, 'slapped'): '', (39.02, 'up'): '', (42.84, 'super'): 'Superfractor.', (43.00, 'factor.'): ''}, rep={},
+   top="FREE box… Allen Iverson 1/1 Superfractor", hl={'FREE': '#FFE14A', '1/1': '#3BE83B'},
+   stamp={'text': '$8,000+', 'sub': 'FOR FREE'},
+   ask=[('main_c', 'giving'), 'Would YOU sell it or keep it? 🤔'],
+   punch=[('hook', 'disgusting'), ('hook_b', 'disgusting'), ('hook_b', 'God'), ('main', 'Darren'), ('main_b', 'zero'), ('main_c', 'giving'), ('main_d', 'Super')],
+   blow=[('main_d', 'Super')], green=[('main_b', 'zero')], money=[('hook', 'disgusting'), ('main_d', 'Super')]),
+ 'bpjordan': dict(n='jordan', sw=1080, sh=1920,
+   scenes=[('hook', 57.60, 60.00, (540, 950, 1000)), ('hook_b', 60.00, 64.00, (540, 825, 1650)), ('main', 7.60, 10.80, (540, 825, 1650)),
+           ('main_b', 15.30, 18.90, (540, 825, 1650)), ('main_c', 46.00, 48.10, (540, 825, 1650)), ('main_d', 52.30, 57.00, (540, 825, 1650))],
+   fix={(55.32, 'Uh'): 'Uh-oh,', (55.48, '-oh,'): ''}, rep={},
+   top="Did he just pull the 1986 Michael Jordan ROOKIE?!", hl={'ROOKIE?!': '#3BE83B', '1986': '#FFE14A'},
+   stamp={'text': '$3K-$5K', 'sub': 'MJ ROOKIE CARD'},
+   ask=[('main_b', 'sweat'), 'Bulls fans, keep or sell? 🐂'],
+   punch=[('hook', 'Let'), ('hook_b', 'Graham'), ('main', 'slow'), ('main_b', 'sweating'), ('main_b', 'lifetime'), ('main_c', "MJ's"), ('main_d', 'saw')],
+   blow=[('main_d', 'saw')], green=[('main_c', "MJ's")], money=[('hook', 'Let'), ('main_d', 'saw')]),
 }
 
 gen = json.load(open('src/edits.gen.json')); CFG = json.load(open('src/sb.cfg.json'))
@@ -136,7 +183,7 @@ for eid, d in CL.items():
     sc = {s['id']: [w['word'].lower() for w in s['words']] for s in scenes}
     def ref(r):
         r = list(r); assert r[0] in sc, (eid, r)
-        assert any(w.startswith(r[1].lower()) for w in sc[r[0]]), (eid, r, sc[r[0]])
+        assert len(r) == 1 or any(w.startswith(r[1].lower()) for w in sc[r[0]]), (eid, r, sc[r[0]])
         return r
     ex = [dict(at=[s['id']], kind='sfx', file='r_swoosh.mp3', v=0.45, off=0) for s in scenes[2:]]
     for r in d['money']: ex += [dict(at=ref(r), kind='ov', file='r_gflash.mp4', dur=34, op=0.6, off=0), dict(at=ref(r), kind='sfx', file='r_money.mp3', v=0.5, off=0),
@@ -144,6 +191,6 @@ for eid, d in CL.items():
     ex.append(dict(at=[scenes[-1]['id']], kind='sfx', file='r_riser.mp3', v=0.4, off=max(0, scenes[-1]['durationInFrames'] - 50)))
     CFG[eid] = dict(top=d['top'], hl=d['hl'], src=f'bp_{eid}.mp4', cta='', ask=[{'at': ref(d['ask'][0]), 'text': d['ask'][1]}], track='none', calls=[], trackData={},
                     music=['goodbye', 80], musicVol=0.40, tints=[[ref(r), 'G'] for r in d['green']], rizz=[], punch=[ref(r) for r in d['punch']],
-                    blowouts=[ref(r) for r in d['blow']], blackFlash=[], streaks=[[scenes[2]['id']]], intro=True, hardcut=True, cutSfx='flash.mp3',
-                    sat=1.0, noFocus=True, loop=True, progress=False, srcVol=1, origAudio=False, extras=ex, vo=None, boxTop=BOXT, boxBottom=BOXB, capY=860)
+                    blowouts=[ref(r) for r in d['blow']], blackFlash=[], streaks=[[scenes[2]['id']]], intro='stamp' not in d, hardcut=True, cutSfx='flash.mp3',
+                    sat=1.0, noFocus=True, loop=True, progress=False, srcVol=1, origAudio=False, extras=ex, vo=None, boxTop=BOXT, boxBottom=BOXB, capY=860, **({'stamp': {'y': 1440, **d['stamp']}} if 'stamp' in d else {}))
 json.dump(gen, open('src/edits.gen.json', 'w')); json.dump(CFG, open('src/sb.cfg.json', 'w'), indent=1); print('cfg ok')
