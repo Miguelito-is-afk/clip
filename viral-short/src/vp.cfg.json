@@ -159,7 +159,7 @@
   "intro": true,
   "hardcut": true,
   "cutSfx": "flash.mp3",
-  "src": "bt_ep1.mp4",
+  "src": "res/bt_ep1.mp4",
   "ctaAt": null,
   "track": "",
   "calls": [],
@@ -312,7 +312,7 @@
   "intro": true,
   "hardcut": true,
   "cutSfx": "flash.mp3",
-  "src": "bt_ep1.mp4",
+  "src": "res/bt_ep1.mp4",
   "ctaAt": null,
   "track": "",
   "calls": [],
@@ -461,7 +461,7 @@
   "intro": true,
   "hardcut": true,
   "cutSfx": "flash.mp3",
-  "src": "bt_ep1.mp4",
+  "src": "res/bt_ep1.mp4",
   "ctaAt": null,
   "track": "",
   "calls": [],
@@ -508,7 +508,7 @@
    ],
    [
     "hook",
-    "mad."
+    "reason!"
    ],
    [
     "main",
@@ -594,6 +594,561 @@
      "Chet."
     ],
     "text": "Could YOU hide the spice? \ud83c\udf36\ufe0f"
+   }
+  ],
+  "wm": {
+   "file": "watermark.webp",
+   "x": 30,
+   "y": 435,
+   "w": 200
+  }
+ },
+ "btpoint": {
+  "top": "They ALL Pointed At HER in Bad Taste",
+  "hl": {
+   "ALL": "#FF1A1A",
+   "HER": "#3BE83B"
+  },
+  "cta": "",
+  "music": [
+   "goodbye",
+   60
+  ],
+  "musicVol": 0.3,
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "src": "res/bt_ep1_point.mp4",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "tints": [
+   [
+    [
+     "hook",
+     "taste"
+    ],
+    "R"
+   ],
+   [
+    [
+     "main",
+     "spicy."
+    ],
+    "R"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "bad"
+   ],
+   [
+    "hook",
+    "taste"
+   ],
+   [
+    "hook",
+    "three,"
+   ],
+   [
+    "hook",
+    "Chet."
+   ],
+   [
+    "main",
+    "Mike."
+   ],
+   [
+    "main",
+    "spicy."
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "Chet."
+   ]
+  ],
+  "blackFlash": [
+   [
+    "main"
+   ]
+  ],
+  "streaks": [
+   [
+    "hook"
+   ],
+   [
+    "main"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "three,"
+    ],
+    "kind": "sfx",
+    "file": "r_awk.mp3",
+    "v": 0.35
+   },
+   {
+    "at": [
+     "hook",
+     "Chet."
+    ],
+    "kind": "sfx",
+    "file": "r_ding.mp3",
+    "v": 0.4
+   },
+   {
+    "at": [
+     "hook",
+     "Chet."
+    ],
+    "kind": "png",
+    "file": "e_skull.png",
+    "dur": 30,
+    "x": 820,
+    "y": 700,
+    "size": 170
+   }
+  ],
+  "ask": [
+   {
+    "at": [
+     "main",
+     "Mike."
+    ],
+    "text": "Could YOU spot the liar? \ud83d\udc40"
+   }
+  ],
+  "wm": {
+   "file": "watermark.webp",
+   "x": 30,
+   "y": 435,
+   "w": 200
+  }
+ },
+ "btgarlic2": {
+  "top": "She Found a HUGE Garlic Clove in Bad Taste",
+  "hl": {
+   "HUGE": "#FF1A1A",
+   "Garlic": "#FF1A1A"
+  },
+  "cta": "",
+  "music": [
+   "goodbye",
+   45
+  ],
+  "musicVol": 0.3,
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "src": "res/bt_ep1_garlic2.mp4",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "tints": [
+   [
+    [
+     "hook",
+     "that?"
+    ],
+    "R"
+   ],
+   [
+    [
+     "main",
+     "No!"
+    ],
+    "R"
+   ],
+   [
+    [
+     "main_b",
+     "awful."
+    ],
+    "R"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "taste"
+   ],
+   [
+    "hook",
+    "one?"
+   ],
+   [
+    "hook",
+    "that?"
+   ],
+   [
+    "main",
+    "garlic."
+   ],
+   [
+    "main",
+    "No!"
+   ],
+   [
+    "main",
+    "God!"
+   ],
+   [
+    "main_b",
+    "bad"
+   ],
+   [
+    "main_b",
+    "awful."
+   ]
+  ],
+  "blowouts": [
+   [
+    "main",
+    "No!"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "main"
+   ]
+  ],
+  "streaks": [
+   [
+    "hook"
+   ],
+   [
+    "main_b"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "main",
+     "garlic."
+    ],
+    "kind": "sfx",
+    "file": "r_awk.mp3",
+    "v": 0.4
+   },
+   {
+    "at": [
+     "main",
+     "No!"
+    ],
+    "kind": "png",
+    "file": "e_skull.png",
+    "dur": 30,
+    "x": 820,
+    "y": 700,
+    "size": 170
+   },
+   {
+    "at": [
+     "main_b",
+     "awful."
+    ],
+    "kind": "sfx",
+    "file": "r_ding.mp3",
+    "v": 0.35
+   }
+  ],
+  "ask": [
+   {
+    "at": [
+     "main_b",
+     "bad"
+    ],
+    "text": "Would YOU eat raw garlic to win? \ud83e\uddc4"
+   }
+  ],
+  "wm": {
+   "file": "watermark.webp",
+   "x": 30,
+   "y": 435,
+   "w": 200
+  }
+ },
+ "btworms": {
+  "top": "They Put MEALWORMS In His Food in Bad Taste",
+  "hl": {
+   "MEALWORMS": "#FF1A1A",
+   "Food": "#3BE83B"
+  },
+  "cta": "",
+  "music": [
+   "goodbye",
+   50
+  ],
+  "musicVol": 0.3,
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "src": "res/bt_ep2_worms.mp4",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "tints": [
+   [
+    [
+     "hook",
+     "god."
+    ],
+    "R"
+   ],
+   [
+    [
+     "main",
+     "gag."
+    ],
+    "R"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "mealworms."
+   ],
+   [
+    "hook",
+    "god."
+   ],
+   [
+    "hook",
+    "serious?"
+   ],
+   [
+    "hook",
+    "humans?"
+   ],
+   [
+    "hook",
+    "all."
+   ],
+   [
+    "main",
+    "far?"
+   ],
+   [
+    "main",
+    "gag."
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "god."
+   ]
+  ],
+  "blackFlash": [
+   [
+    "main"
+   ]
+  ],
+  "streaks": [
+   [
+    "hook"
+   ],
+   [
+    "main"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "mealworms."
+    ],
+    "kind": "sfx",
+    "file": "r_awk.mp3",
+    "v": 0.4
+   },
+   {
+    "at": [
+     "hook",
+     "god."
+    ],
+    "kind": "png",
+    "file": "e_skull.png",
+    "dur": 30,
+    "x": 820,
+    "y": 700,
+    "size": 170
+   },
+   {
+    "at": [
+     "main",
+     "gag."
+    ],
+    "kind": "sfx",
+    "file": "r_ding.mp3",
+    "v": 0.35
+   }
+  ],
+  "ask": [
+   {
+    "at": [
+     "main",
+     "far?"
+    ],
+    "text": "Would YOU eat mealworms? \ud83d\udc1b"
+   }
+  ],
+  "wm": {
+   "file": "watermark.webp",
+   "x": 30,
+   "y": 435,
+   "w": 200
+  }
+ },
+ "bthotsauce": {
+  "top": "600,000 Scoville HOT SAUCE in Bad Taste",
+  "hl": {
+   "600,000": "#FF1A1A",
+   "HOT": "#FF1A1A",
+   "SAUCE": "#FF1A1A"
+  },
+  "cta": "",
+  "music": [
+   "goodbye",
+   50
+  ],
+  "musicVol": 0.3,
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "src": "res/bt_ep2_hotsauce.mp4",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "tints": [
+   [
+    [
+     "hook",
+     "God."
+    ],
+    "R"
+   ],
+   [
+    [
+     "hook",
+     "painful"
+    ],
+    "R"
+   ],
+   [
+    [
+     "main",
+     "right?"
+    ],
+    "R"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "Reaper"
+   ],
+   [
+    "hook",
+    "God."
+   ],
+   [
+    "hook",
+    "600,000"
+   ],
+   [
+    "hook",
+    "Scoville"
+   ],
+   [
+    "hook",
+    "painful"
+   ],
+   [
+    "hook",
+    "done."
+   ],
+   [
+    "main",
+    "right?"
+   ],
+   [
+    "main",
+    "me."
+   ],
+   [
+    "main",
+    "faster."
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "God."
+   ]
+  ],
+  "blackFlash": [
+   [
+    "main"
+   ]
+  ],
+  "streaks": [
+   [
+    "hook"
+   ],
+   [
+    "main"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "600,000"
+    ],
+    "kind": "sfx",
+    "file": "r_awk.mp3",
+    "v": 0.4
+   },
+   {
+    "at": [
+     "hook",
+     "God."
+    ],
+    "kind": "png",
+    "file": "e_skull.png",
+    "dur": 30,
+    "x": 820,
+    "y": 700,
+    "size": 170
+   },
+   {
+    "at": [
+     "hook",
+     "painful"
+    ],
+    "kind": "sfx",
+    "file": "r_ding.mp3",
+    "v": 0.35
+   }
+  ],
+  "ask": [
+   {
+    "at": [
+     "main",
+     "me."
+    ],
+    "text": "Could YOU handle 600K Scoville? \ud83c\udf36\ufe0f"
    }
   ],
   "wm": {
