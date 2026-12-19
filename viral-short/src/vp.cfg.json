@@ -142,5 +142,465 @@
     "text": "Could YOU learn this offense? \ud83e\udde0"
    }
   ]
+ },
+ "btreveal1": {
+  "top": "She ate SABOTAGED food and fooled EVERYONE",
+  "hl": {
+   "SABOTAGED": "#FF1A1A",
+   "fooled": "#3BE83B",
+   "EVERYONE": "#3BE83B"
+  },
+  "cta": "",
+  "music": [
+   "goodbye",
+   80
+  ],
+  "musicVol": 0.3,
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "src": "bt_ep1.mp4",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "tints": [
+   [
+    [
+     "hook",
+     "nightmare"
+    ],
+    "R"
+   ],
+   [
+    [
+     "main",
+     "Phil."
+    ],
+    "G"
+   ],
+   [
+    [
+     "main_b",
+     "Chetna."
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "sabotage"
+   ],
+   [
+    "hook",
+    "nightmare"
+   ],
+   [
+    "hook",
+    "disgust,"
+   ],
+   [
+    "hook",
+    "lie"
+   ],
+   [
+    "main",
+    "Phil."
+   ],
+   [
+    "main",
+    "Julia."
+   ],
+   [
+    "main",
+    "vote."
+   ],
+   [
+    "main_b",
+    "known?"
+   ],
+   [
+    "main_b",
+    "Chetna."
+   ],
+   [
+    "main_b",
+    "obvious!"
+   ]
+  ],
+  "blowouts": [
+   [
+    "main_b",
+    "Chetna."
+   ]
+  ],
+  "blackFlash": [
+   [
+    "main"
+   ]
+  ],
+  "streaks": [
+   [
+    "hook"
+   ],
+   [
+    "main_b"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "nightmare"
+    ],
+    "kind": "sfx",
+    "file": "r_awk.mp3",
+    "v": 0.35
+   },
+   {
+    "at": [
+     "main_b",
+     "Chetna."
+    ],
+    "kind": "sfx",
+    "file": "r_ding.mp3",
+    "v": 0.4
+   },
+   {
+    "at": [
+     "main_b",
+     "Chetna."
+    ],
+    "kind": "png",
+    "file": "e_skull.png",
+    "dur": 30,
+    "x": 820,
+    "y": 700,
+    "size": 170
+   }
+  ],
+  "ask": [
+   {
+    "at": [
+     "main",
+     "vote."
+    ],
+    "text": "Could YOU spot the liar? \ud83d\udc40"
+   }
+  ],
+  "wm": {
+   "file": "watermark.webp",
+   "x": 30,
+   "y": 435,
+   "w": 200
+  }
+ },
+ "btgarlic": {
+  "top": "They put RAW GARLIC in her food and she had to HIDE it",
+  "hl": {
+   "RAW": "#FF1A1A",
+   "GARLIC": "#FF1A1A",
+   "HIDE": "#3BE83B"
+  },
+  "cta": "",
+  "music": [
+   "goodbye",
+   45
+  ],
+  "musicVol": 0.3,
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "src": "bt_ep1.mp4",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "tints": [
+   [
+    [
+     "hook",
+     "one?"
+    ],
+    "R"
+   ],
+   [
+    [
+     "main",
+     "No!"
+    ],
+    "R"
+   ],
+   [
+    [
+     "main_b",
+     "awful."
+    ],
+    "R"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "taste"
+   ],
+   [
+    "hook",
+    "one?"
+   ],
+   [
+    "hook",
+    "that?"
+   ],
+   [
+    "main",
+    "garlic."
+   ],
+   [
+    "main",
+    "No!"
+   ],
+   [
+    "main",
+    "savage."
+   ],
+   [
+    "main_b",
+    "awful."
+   ],
+   [
+    "main_b",
+    "reeking"
+   ],
+   [
+    "main_b",
+    "train."
+   ]
+  ],
+  "blowouts": [
+   [
+    "main",
+    "No!"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "main"
+   ]
+  ],
+  "streaks": [
+   [
+    "hook"
+   ],
+   [
+    "main_b"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "main",
+     "garlic."
+    ],
+    "kind": "sfx",
+    "file": "r_awk.mp3",
+    "v": 0.4
+   },
+   {
+    "at": [
+     "main",
+     "No!"
+    ],
+    "kind": "png",
+    "file": "e_skull.png",
+    "dur": 30,
+    "x": 820,
+    "y": 700,
+    "size": 170
+   },
+   {
+    "at": [
+     "main_b",
+     "awful."
+    ],
+    "kind": "sfx",
+    "file": "r_ding.mp3",
+    "v": 0.35
+   }
+  ],
+  "ask": [
+   {
+    "at": [
+     "main_b",
+     "train."
+    ],
+    "text": "Would YOU eat raw garlic to win? \ud83e\uddc4"
+   }
+  ],
+  "wm": {
+   "file": "watermark.webp",
+   "x": 30,
+   "y": 435,
+   "w": 200
+  }
+ },
+ "btspicy": {
+  "top": "They put PEPPERS in his chocolate and he had NO IDEA",
+  "hl": {
+   "PEPPERS": "#FF1A1A",
+   "NO": "#3BE83B",
+   "IDEA": "#3BE83B"
+  },
+  "cta": "",
+  "music": [
+   "goodbye",
+   60
+  ],
+  "musicVol": 0.3,
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "src": "bt_ep1.mp4",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "tints": [
+   [
+    [
+     "hook",
+     "No!"
+    ],
+    "R"
+   ],
+   [
+    [
+     "main",
+     "incident."
+    ],
+    "R"
+   ],
+   [
+    [
+     "main_b",
+     "spicy."
+    ],
+    "R"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "Oh!"
+   ],
+   [
+    "hook",
+    "No!"
+   ],
+   [
+    "hook",
+    "Pepper's."
+   ],
+   [
+    "hook",
+    "fuck!"
+   ],
+   [
+    "hook",
+    "mad."
+   ],
+   [
+    "main",
+    "chocolate."
+   ],
+   [
+    "main",
+    "incident."
+   ],
+   [
+    "main_b",
+    "Chet."
+   ],
+   [
+    "main_b",
+    "spicy."
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "fuck!"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "main"
+   ]
+  ],
+  "streaks": [
+   [
+    "hook"
+   ],
+   [
+    "main_b"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "Pepper's."
+    ],
+    "kind": "sfx",
+    "file": "r_awk.mp3",
+    "v": 0.4
+   },
+   {
+    "at": [
+     "hook",
+     "fuck!"
+    ],
+    "kind": "png",
+    "file": "e_skull.png",
+    "dur": 30,
+    "x": 820,
+    "y": 700,
+    "size": 170
+   },
+   {
+    "at": [
+     "main",
+     "incident."
+    ],
+    "kind": "sfx",
+    "file": "r_ding.mp3",
+    "v": 0.35
+   },
+   {
+    "at": [
+     "main_b",
+     "spicy."
+    ],
+    "kind": "sfx",
+    "file": "r_awk.mp3",
+    "v": 0.4
+   }
+  ],
+  "ask": [
+   {
+    "at": [
+     "main_b",
+     "Chet."
+    ],
+    "text": "Could YOU hide the spice? \ud83c\udf36\ufe0f"
+   }
+  ],
+  "wm": {
+   "file": "watermark.webp",
+   "x": 30,
+   "y": 435,
+   "w": 200
+  }
  }
 }
