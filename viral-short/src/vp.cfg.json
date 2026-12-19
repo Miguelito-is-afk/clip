@@ -1157,5 +1157,360 @@
    "y": 435,
    "w": 200
   }
+ },
+ "bt2worms": {
+  "top": "He had to eat WORMS and nobody even KNEW",
+  "hl": {
+   "WORMS": "#3BE83B",
+   "KNEW": "#FF1A1A"
+  },
+  "cta": "",
+  "music": [
+   "goodbye",
+   45
+  ],
+  "musicVol": 0.3,
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "src": "res/bt_ep2.mp4",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "tints": [
+   [
+    [
+     "main",
+     "worms,"
+    ],
+    "G"
+   ],
+   [
+    [
+     "main",
+     "sour."
+    ],
+    "R"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "What?"
+   ],
+   [
+    "hook",
+    "three,"
+   ],
+   [
+    "main",
+    "worms,"
+   ],
+   [
+    "main",
+    "baby."
+   ],
+   [
+    "main",
+    "sour."
+   ],
+   [
+    "main",
+    "like..."
+   ]
+  ],
+  "blowouts": [
+   [
+    "main",
+    "worms,"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "main"
+   ]
+  ],
+  "streaks": [
+   [
+    "hook"
+   ],
+   [
+    "main"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "main",
+     "worms,"
+    ],
+    "kind": "sfx",
+    "file": "r_awk.mp3",
+    "vol": 0.6
+   },
+   {
+    "at": [
+     "main",
+     "like..."
+    ],
+    "kind": "sfx",
+    "file": "r_awk.mp3",
+    "vol": 0.5
+   },
+   {
+    "at": [
+     "main",
+     "worms,"
+    ],
+    "kind": "emoji",
+    "file": "e_skull.png"
+   }
+  ],
+  "ask": "Would YOU eat worms?",
+  "wm": {
+   "file": "watermark.webp",
+   "x": 30,
+   "y": 435,
+   "w": 200
+  }
+ },
+ "bt2disgust": {
+  "top": "How do you say DISGUSTING politely at a dinner party",
+  "hl": {
+   "DISGUSTING": "#FF1A1A"
+  },
+  "cta": "",
+  "music": [
+   "goodbye",
+   30
+  ],
+  "musicVol": 0.3,
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "src": "res/bt_ep2.mp4",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "tints": [
+   [
+    [
+     "hook",
+     "horrible."
+    ],
+    "R"
+   ],
+   [
+    [
+     "hook",
+     "disgusting"
+    ],
+    "R"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "horrible."
+   ],
+   [
+    "hook",
+    "disgusting"
+   ],
+   [
+    "hook",
+    "politely?"
+   ],
+   [
+    "main",
+    "struggling."
+   ],
+   [
+    "main",
+    "bluff."
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "disgusting"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "main"
+   ]
+  ],
+  "streaks": [
+   [
+    "hook"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "horrible."
+    ],
+    "kind": "sfx",
+    "file": "r_awk.mp3",
+    "vol": 0.6
+   },
+   {
+    "at": [
+     "hook",
+     "disgusting"
+    ],
+    "kind": "sfx",
+    "file": "r_awk.mp3",
+    "vol": 0.5
+   },
+   {
+    "at": [
+     "hook",
+     "horrible."
+    ],
+    "kind": "emoji",
+    "file": "e_skull.png"
+   }
+  ],
+  "ask": "What would YOU say?",
+  "wm": {
+   "file": "watermark.webp",
+   "x": 30,
+   "y": 435,
+   "w": 200
+  }
+ },
+ "bt2spicy": {
+  "top": "He hid HOT SAUCE in the chocolate and they all LOST IT",
+  "hl": {
+   "HOT": "#FF1A1A",
+   "SAUCE": "#FF1A1A",
+   "LOST": "#3BE83B"
+  },
+  "cta": "",
+  "music": [
+   "goodbye",
+   75
+  ],
+  "musicVol": 0.3,
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "src": "res/bt_ep2.mp4",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "tints": [
+   [
+    [
+     "hook",
+     "what?!"
+    ],
+    "R"
+   ],
+   [
+    [
+     "hook",
+     "spicy?"
+    ],
+    "R"
+   ],
+   [
+    [
+     "main",
+     "spicy,"
+    ],
+    "R"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "Yeah!"
+   ],
+   [
+    "hook",
+    "what?!"
+   ],
+   [
+    "hook",
+    "spicy?"
+   ],
+   [
+    "hook",
+    "spicy."
+   ],
+   [
+    "main",
+    "mouth."
+   ],
+   [
+    "main",
+    "noises"
+   ],
+   [
+    "main",
+    "spicy,"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "Yeah!"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "main"
+   ]
+  ],
+  "streaks": [
+   [
+    "hook"
+   ],
+   [
+    "main"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "Yeah!"
+    ],
+    "kind": "sfx",
+    "file": "r_awk.mp3",
+    "vol": 0.6
+   },
+   {
+    "at": [
+     "hook",
+     "spicy?"
+    ],
+    "kind": "sfx",
+    "file": "r_awk.mp3",
+    "vol": 0.5
+   },
+   {
+    "at": [
+     "hook",
+     "Yeah!"
+    ],
+    "kind": "emoji",
+    "file": "e_skull.png"
+   }
+  ],
+  "ask": "Would you notice the hot sauce?",
+  "wm": {
+   "file": "watermark.webp",
+   "x": 30,
+   "y": 435,
+   "w": 200
+  }
  }
 }
