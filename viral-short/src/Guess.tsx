@@ -211,7 +211,7 @@ export const Guess: React.FC<{edit: string}> = ({edit}) => {
         <div style={{fontFamily: MONT, fontWeight: 800, fontSize: 170, color: '#fff', WebkitTextStroke: '8px #000', paintOrder: 'stroke fill', transform: `translateX(${-lf * 6}px)`, opacity: 0.92}}>◀◀</div>
       </AbsoluteFill>}
     </div>
-    {cfg.style !== 'deadzzz' && <div style={{position: 'absolute', left: 0, width: 1080, opacity: cfg.topFade ? interpolate(f, [cfg.topFade * 30 - 9, cfg.topFade * 30], [1, 0], clamp) : 1, ...(cfg.topY ? {top: cfg.topY} : {bottom: 1920 - top + 3}), display: 'flex', justifyContent: 'center'}}>
+    {cfg.style !== 'deadzzz' && !(cfg.stamp && f < (cfg.stamp.dur ?? 42)) && <div style={{position: 'absolute', left: 0, width: 1080, opacity: cfg.topFade ? interpolate(f, [cfg.topFade * 30 - 9, cfg.topFade * 30], [1, 0], clamp) : 1, ...(cfg.topY ? {top: cfg.topY} : {bottom: 1920 - top + 3}), display: 'flex', justifyContent: 'center'}}>
       <div style={{fontFamily: cfg.topFont ?? MONT, fontWeight: 700, fontSize: cfg.topSize ?? 58, lineHeight: `${Math.round((cfg.topSize ?? 58) * 1.12)}px`, color: 'white', textAlign: 'center', maxWidth: 940, transform: `scale(${topPopK})`, ...(cfg.topY ? {WebkitTextStroke: '7px #000', paintOrder: 'stroke fill', textShadow: '0 3px 8px rgba(0,0,0,0.7)'} : {})}}>
         {TOP.split(' ').slice(0, -1).map((w, i) => <span key={i} style={{color: cfg.hl?.[w] ?? (TOP === cfg.top ? (cfg.topColor ?? 'white') : '#FFE14A')}}>{w} </span>)}<span style={{whiteSpace: 'nowrap', color: cfg.hl?.[TOP.split(' ').pop()!] ?? (TOP === cfg.top ? (cfg.topColor ?? 'white') : '#FFE14A')}}>{TOP.split(' ').pop()}{!cfg.noSkull && <Img src={staticFile('res/skull.png')} style={{width: 50, height: 50, verticalAlign: '-6px', marginLeft: 4}} />}</span>
       </div>
@@ -249,12 +249,13 @@ export const Guess: React.FC<{edit: string}> = ({edit}) => {
         <div style={{display: 'flex', alignItems: 'center', gap: 18, background: '#fff', borderRadius: 26, padding: '16px 30px', boxShadow: '0 8px 24px rgba(0,0,0,0.6)', fontFamily: MONT, fontWeight: 800, fontSize: 50, color: '#111'}}>
           {ASKS[askI].text}
         </div></div>; })()}
-    {cfg.stamp && f < (cfg.stamp.dur ?? 42) && (() => { const d = cfg.stamp!.dur ?? 42, k = f, out = k > d - 6 ? (d - k) / 6 : 1;
-      // full size on frame 0 (no pop-in from small: the first frame is the thumbnail the swipe decision is made on), gentle pulse, then fly up and fade
-      const s = (1 + 0.04 * Math.sin(k / 2.2)) * (k > d - 6 ? 1 + (d - 6 - k) * -0.06 : 1);
-      return <div style={{position: 'absolute', left: 0, width: 1080, top: cfg.stamp!.y ?? 1180, textAlign: 'center', opacity: out, transform: `scale(${s}) rotate(-4deg)`}}>
-        <div style={{fontFamily: MONT, fontWeight: 900, fontSize: 190, lineHeight: 1, color: '#3BE83B', WebkitTextStroke: '14px #000', paintOrder: 'stroke fill', textShadow: '0 10px 30px rgba(0,0,0,0.8), 0 0 40px rgba(59,232,59,0.45)'}}>{cfg.stamp!.text}</div>
-        {cfg.stamp!.sub && <div style={{fontFamily: MONT, fontWeight: 900, fontSize: 84, lineHeight: 1.1, marginTop: 6, color: '#FFE14A', WebkitTextStroke: '10px #000', paintOrder: 'stroke fill', textShadow: '0 6px 18px rgba(0,0,0,0.8)'}}>{cfg.stamp!.sub}</div>}
+    {cfg.stamp && f < (cfg.stamp.dur ?? 42) && (() => { const d = cfg.stamp!.dur ?? 42, k = f, out = k > d - 5 ? (d - k) / 5 : 1;
+      // SOP 10 "Two lines max. Do not cover the card.": the price sits in the black band above the box and REPLACES the top line while it shows
+      // (2 lines total), full size on frame 0, gentle pulse, then the normal top line takes over
+      const s = 1 + 0.03 * Math.sin(k / 2.2), fs = Math.min(132, Math.round(1250 / cfg.stamp!.text.length));
+      return <div style={{position: 'absolute', left: 0, width: 1080, top: 0, height: BOX_TOP, display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: 'center', opacity: out, transform: `scale(${s})`}}>
+        <div style={{fontFamily: MONT, fontWeight: 900, fontSize: fs, lineHeight: 1, color: '#3BE83B', WebkitTextStroke: '10px #000', paintOrder: 'stroke fill', textShadow: '0 0 34px rgba(59,232,59,0.5)'}}>{cfg.stamp!.text}</div>
+        {cfg.stamp!.sub && <div style={{fontFamily: MONT, fontWeight: 900, fontSize: 54, lineHeight: 1.1, marginTop: 6, color: '#FFE14A', WebkitTextStroke: '8px #000', paintOrder: 'stroke fill'}}>{cfg.stamp!.sub}</div>}
       </div>; })()}
     {/* campaign watermark: whole video, drawn last so nothing ever covers it */}
     {cfg.wm && <Img src={staticFile(`res/${cfg.wm.file}`)} style={{position: 'absolute', left: cfg.wm.x, top: cfg.wm.y, width: cfg.wm.w}} />}

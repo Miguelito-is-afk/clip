@@ -1831,21 +1831,14 @@
   "capY": 860
  },
  "bpshields": {
-  "top": "Josh Allen AND Brock Purdy NFL Shields in ONE pack \ud83d\ude33",
+  "top": "2 NFL Shields in ONE pack\u2026 $5K-$12K+ EACH \ud83d\ude33",
   "hl": {
-   "Shields": "#3BE83B",
+   "$5K-$12K+": "#3BE83B",
    "ONE": "#FFE14A"
   },
   "src": "bp_bpshields.mp4",
   "cta": "",
-  "ask": [
-   {
-    "at": [
-     "main"
-    ],
-    "text": "Bills or 49ers\u2026 which one you keeping? \ud83c\udfc8"
-   }
-  ],
+  "ask": [],
   "track": "none",
   "calls": [],
   "trackData": {},
@@ -1981,28 +1974,19 @@
   "boxBottom": 1900,
   "capY": 860,
   "stamp": {
-   "y": 1440,
    "text": "$5K-$12K+",
    "sub": "EACH\u2026 SAME PACK"
   }
  },
  "bphunter": {
-  "top": "He almost didn't open it\u2026 Travis Hunter 1/1 Kaboom",
+  "top": "He almost skipped it\u2026 $10,000+ Travis Hunter 1/1",
   "hl": {
-   "1/1": "#3BE83B",
-   "Kaboom": "#3BE83B"
+   "$10,000+": "#3BE83B",
+   "1/1": "#FFE14A"
   },
   "src": "bp_bphunter.mp4",
   "cta": "",
-  "ask": [
-   {
-    "at": [
-     "main_b",
-     "actually"
-    ],
-    "text": "Jaguars fans, keep or sell? \ud83d\udc06"
-   }
-  ],
+  "ask": [],
   "track": "none",
   "calls": [],
   "trackData": {},
@@ -2164,28 +2148,19 @@
   "boxBottom": 1900,
   "capY": 860,
   "stamp": {
-   "y": 1440,
    "text": "$10,000+",
    "sub": "1 OF 1 KABOOM"
   }
  },
  "bpmurray": {
-  "top": "He CALLED Jamal Murray\u2026 then pulled the 1/1 Papa",
+  "top": "He CALLED it\u2026 $4,000+ Jamal Murray 1/1 FOR FREE",
   "hl": {
    "CALLED": "#FFE14A",
-   "1/1": "#3BE83B"
+   "$4,000+": "#3BE83B"
   },
   "src": "bp_bpmurray.mp4",
   "cta": "",
-  "ask": [
-   {
-    "at": [
-     "main",
-     "call"
-    ],
-    "text": "Nuggets fans, keep or sell? \u26cf\ufe0f"
-   }
-  ],
+  "ask": [],
   "track": "none",
   "calls": [],
   "trackData": {},
@@ -2355,28 +2330,19 @@
   "boxBottom": 1900,
   "capY": 860,
   "stamp": {
-   "y": 1440,
    "text": "$4,000+",
    "sub": "FOR FREE"
   }
  },
  "bpiverson": {
-  "top": "FREE box\u2026 Allen Iverson 1/1 Superfractor",
+  "top": "FREE box\u2026 $8,000+ Allen Iverson 1/1 Superfractor",
   "hl": {
    "FREE": "#FFE14A",
-   "1/1": "#3BE83B"
+   "$8,000+": "#3BE83B"
   },
   "src": "bp_bpiverson.mp4",
   "cta": "",
-  "ask": [
-   {
-    "at": [
-     "main_c",
-     "giving"
-    ],
-    "text": "Would YOU sell it or keep it? \ud83e\udd14"
-   }
-  ],
+  "ask": [],
   "track": "none",
   "calls": [],
   "trackData": {},
@@ -2560,28 +2526,19 @@
   "boxBottom": 1900,
   "capY": 860,
   "stamp": {
-   "y": 1440,
    "text": "$8,000+",
    "sub": "FOR FREE"
   }
  },
  "bpjordan": {
-  "top": "Did he just pull the 1986 Michael Jordan ROOKIE?!",
+  "top": "Did he just pull a $3K-$5K Michael Jordan ROOKIE?!",
   "hl": {
-   "ROOKIE?!": "#3BE83B",
-   "1986": "#FFE14A"
+   "$3K-$5K": "#3BE83B",
+   "ROOKIE?!": "#FFE14A"
   },
   "src": "bp_bpjordan.mp4",
   "cta": "",
-  "ask": [
-   {
-    "at": [
-     "main_b",
-     "sweat"
-    ],
-    "text": "Bulls fans, keep or sell? \ud83d\udc02"
-   }
-  ],
+  "ask": [],
   "track": "none",
   "calls": [],
   "trackData": {},
@@ -2765,7 +2722,6 @@
   "boxBottom": 1900,
   "capY": 860,
   "stamp": {
-   "y": 1440,
    "text": "$3K-$5K",
    "sub": "MJ ROOKIE CARD"
   }
