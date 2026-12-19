@@ -7668,7 +7668,6 @@
       "videoStartSec": 295,
       "durationInFrames": 525,
       "cropX": 350,
-      "crops": [],
       "words": [
         {
           "word": "face",
@@ -7982,7 +7981,6 @@
       "videoStartSec": 316,
       "durationInFrames": 600,
       "cropX": 350,
-      "crops": [],
       "words": [
         {
           "word": "two,",
@@ -8273,7 +8271,6 @@
       "videoStartSec": 500,
       "durationInFrames": 550,
       "cropX": 350,
-      "crops": [],
       "words": [
         {
           "word": "sure",
@@ -8577,7 +8574,6 @@
       "videoStartSec": 522,
       "durationInFrames": 650,
       "cropX": 350,
-      "crops": [],
       "words": [
         {
           "word": "us",
@@ -8938,7 +8934,6 @@
       "videoStartSec": 1337,
       "durationInFrames": 525,
       "cropX": 350,
-      "crops": [],
       "words": [
         {
           "word": "and",
@@ -9252,7 +9247,6 @@
       "videoStartSec": 1358,
       "durationInFrames": 675,
       "cropX": 350,
-      "crops": [],
       "words": [
         {
           "word": "earlier",
