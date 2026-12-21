@@ -2725,5 +2725,529 @@
    "text": "$3K-$5K",
    "sub": "MJ ROOKIE CARD"
   }
+ },
+ "bpmahomes1": {
+  "top": "'Record this'\u2026 $60K-$100K Mahomes 1/1",
+  "hl": {
+   "$60K-$100K": "#3BE83B",
+   "1/1": "#FFE14A"
+  },
+  "src": "bp_bpmahomes1.mp4",
+  "cta": "",
+  "ask": [],
+  "track": "none",
+  "calls": [],
+  "trackData": {},
+  "music": [
+   "goodbye",
+   80
+  ],
+  "musicVol": 0.4,
+  "tints": [
+   [
+    [
+     "main_c",
+     "record"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "We"
+   ],
+   [
+    "hook",
+    "it"
+   ],
+   [
+    "main",
+    "record"
+   ],
+   [
+    "main_b",
+    "record"
+   ],
+   [
+    "main_c",
+    "record"
+   ],
+   [
+    "main_c"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "did"
+   ]
+  ],
+  "blackFlash": [],
+  "streaks": [
+   [
+    "main_b"
+   ]
+  ],
+  "intro": false,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "sat": 1.0,
+  "noFocus": true,
+  "loop": true,
+  "progress": false,
+  "srcVol": 1,
+  "origAudio": false,
+  "extras": [
+   {
+    "at": [
+     "main_b"
+    ],
+    "kind": "sfx",
+    "file": "r_swoosh.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_c"
+    ],
+    "kind": "sfx",
+    "file": "r_swoosh.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook"
+    ],
+    "kind": "ov",
+    "file": "r_gflash.mp4",
+    "dur": 34,
+    "op": 0.6,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook"
+    ],
+    "kind": "sfx",
+    "file": "r_money.mp3",
+    "v": 0.5,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook"
+    ],
+    "kind": "sfx",
+    "file": "r_ding.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook",
+     "did"
+    ],
+    "kind": "ov",
+    "file": "r_gflash.mp4",
+    "dur": 34,
+    "op": 0.6,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook",
+     "did"
+    ],
+    "kind": "sfx",
+    "file": "r_money.mp3",
+    "v": 0.5,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook",
+     "did"
+    ],
+    "kind": "sfx",
+    "file": "r_ding.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_c"
+    ],
+    "kind": "sfx",
+    "file": "r_riser.mp3",
+    "v": 0.4,
+    "off": 169
+   }
+  ],
+  "vo": null,
+  "boxTop": 250,
+  "boxBottom": 1900,
+  "capY": 860,
+  "stamp": {
+   "text": "$60K-$100K",
+   "sub": "1 OF 1 KABOOM AUTO"
+  }
+ },
+ "bpcade": {
+  "top": "Only ONE exists\u2026 $27,000 Cade Cunningham Logoman",
+  "hl": {
+   "$27,000": "#3BE83B",
+   "ONE": "#FFE14A"
+  },
+  "src": "bp_bpcade.mp4",
+  "cta": "",
+  "ask": [],
+  "track": "none",
+  "calls": [],
+  "trackData": {},
+  "music": [
+   "goodbye",
+   80
+  ],
+  "musicVol": 0.4,
+  "tints": [
+   [
+    [
+     "main",
+     "Cunningham"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "Mac"
+   ],
+   [
+    "hook_b",
+    "respect"
+   ],
+   [
+    "hook_b",
+    "name"
+   ],
+   [
+    "hook_b",
+    "did"
+   ],
+   [
+    "main",
+    "Triple"
+   ],
+   [
+    "main",
+    "Cunningham"
+   ],
+   [
+    "main",
+    "one"
+   ],
+   [
+    "main",
+    "done"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook_b",
+    "did"
+   ]
+  ],
+  "blackFlash": [],
+  "streaks": [
+   [
+    "main"
+   ]
+  ],
+  "intro": false,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "sat": 1.0,
+  "noFocus": true,
+  "loop": true,
+  "progress": false,
+  "srcVol": 1,
+  "origAudio": false,
+  "extras": [
+   {
+    "at": [
+     "main"
+    ],
+    "kind": "sfx",
+    "file": "r_swoosh.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook"
+    ],
+    "kind": "ov",
+    "file": "r_gflash.mp4",
+    "dur": 34,
+    "op": 0.6,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook"
+    ],
+    "kind": "sfx",
+    "file": "r_money.mp3",
+    "v": 0.5,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook"
+    ],
+    "kind": "sfx",
+    "file": "r_ding.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "main",
+     "Cunningham"
+    ],
+    "kind": "ov",
+    "file": "r_gflash.mp4",
+    "dur": 34,
+    "op": 0.6,
+    "off": 0
+   },
+   {
+    "at": [
+     "main",
+     "Cunningham"
+    ],
+    "kind": "sfx",
+    "file": "r_money.mp3",
+    "v": 0.5,
+    "off": 0
+   },
+   {
+    "at": [
+     "main",
+     "Cunningham"
+    ],
+    "kind": "sfx",
+    "file": "r_ding.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "main"
+    ],
+    "kind": "sfx",
+    "file": "r_riser.mp3",
+    "v": 0.4,
+    "off": 277
+   }
+  ],
+  "vo": null,
+  "boxTop": 250,
+  "boxBottom": 1900,
+  "capY": 860,
+  "stamp": {
+   "text": "$27,000",
+   "sub": "LOGOMAN 1 OF 1"
+  }
+ },
+ "bprickea": {
+  "top": "Only ONE exists\u2026 $10K-$50K+ Rickea Jackson",
+  "hl": {
+   "$10K-$50K+": "#3BE83B",
+   "ONE": "#FFE14A"
+  },
+  "src": "bp_bprickea.mp4",
+  "cta": "",
+  "ask": [],
+  "track": "none",
+  "calls": [],
+  "trackData": {},
+  "music": [
+   "goodbye",
+   80
+  ],
+  "musicVol": 0.4,
+  "tints": [
+   [
+    [
+     "main_b",
+     "only"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook_b",
+    "green"
+   ],
+   [
+    "hook_b",
+    "free"
+   ],
+   [
+    "main",
+    "saw"
+   ],
+   [
+    "main_b",
+    "only"
+   ],
+   [
+    "main_b",
+    "planet"
+   ],
+   [
+    "main_c",
+    "Rickea"
+   ],
+   [
+    "main_c",
+    "free"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook_b",
+    "free"
+   ]
+  ],
+  "blackFlash": [],
+  "streaks": [
+   [
+    "main"
+   ]
+  ],
+  "intro": false,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "sat": 1.0,
+  "noFocus": true,
+  "loop": true,
+  "progress": false,
+  "srcVol": 1,
+  "origAudio": false,
+  "extras": [
+   {
+    "at": [
+     "main"
+    ],
+    "kind": "sfx",
+    "file": "r_swoosh.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_b"
+    ],
+    "kind": "sfx",
+    "file": "r_swoosh.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_c"
+    ],
+    "kind": "sfx",
+    "file": "r_swoosh.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook"
+    ],
+    "kind": "ov",
+    "file": "r_gflash.mp4",
+    "dur": 34,
+    "op": 0.6,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook"
+    ],
+    "kind": "sfx",
+    "file": "r_money.mp3",
+    "v": 0.5,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook"
+    ],
+    "kind": "sfx",
+    "file": "r_ding.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_b",
+     "planet"
+    ],
+    "kind": "ov",
+    "file": "r_gflash.mp4",
+    "dur": 34,
+    "op": 0.6,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_b",
+     "planet"
+    ],
+    "kind": "sfx",
+    "file": "r_money.mp3",
+    "v": 0.5,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_b",
+     "planet"
+    ],
+    "kind": "sfx",
+    "file": "r_ding.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_c"
+    ],
+    "kind": "sfx",
+    "file": "r_riser.mp3",
+    "v": 0.4,
+    "off": 27
+   }
+  ],
+  "vo": null,
+  "boxTop": 250,
+  "boxBottom": 1900,
+  "capY": 860,
+  "stamp": {
+   "text": "$10K-$50K+",
+   "sub": "1 OF 1 KABOOM"
+  }
  }
 }
