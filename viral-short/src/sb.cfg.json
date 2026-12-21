@@ -3759,5 +3759,691 @@
   "boxTop": 250,
   "boxBottom": 1900,
   "capY": 860
+ },
+ "bpcade": {
+  "top": "$27,000 Cade Cunningham rookie Logoman 1/1 pulled LIVE",
+  "hl": {
+   "$27,000": "#3BE83B"
+  },
+  "src": "bp_bpcade.mp4",
+  "cta": "",
+  "ask": [
+   {
+    "at": [
+     "main_b",
+     "did"
+    ],
+    "text": "Pistons fans, would YOU sell it? \ud83c\udfc0"
+   }
+  ],
+  "track": "none",
+  "calls": [],
+  "trackData": {},
+  "music": [
+   "goodbye",
+   80
+  ],
+  "musicVol": 0.4,
+  "tints": [
+   [
+    [
+     "main_b",
+     "did"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "Come"
+   ],
+   [
+    "hook",
+    "respect"
+   ],
+   [
+    "hook",
+    "did"
+   ],
+   [
+    "main",
+    "god"
+   ],
+   [
+    "main_b",
+    "did"
+   ],
+   [
+    "main_b",
+    "Come"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "respect"
+   ]
+  ],
+  "blackFlash": [],
+  "streaks": [
+   [
+    "main_b"
+   ]
+  ],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "sat": 1.0,
+  "noFocus": true,
+  "loop": true,
+  "progress": false,
+  "srcVol": 1,
+  "origAudio": false,
+  "extras": [
+   {
+    "at": [
+     "main_b"
+    ],
+    "kind": "sfx",
+    "file": "r_swoosh.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook",
+     "Come"
+    ],
+    "kind": "ov",
+    "file": "r_gflash.mp4",
+    "dur": 34,
+    "op": 0.6,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook",
+     "Come"
+    ],
+    "kind": "sfx",
+    "file": "r_money.mp3",
+    "v": 0.5,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook",
+     "Come"
+    ],
+    "kind": "sfx",
+    "file": "r_ding.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_b",
+     "did"
+    ],
+    "kind": "ov",
+    "file": "r_gflash.mp4",
+    "dur": 34,
+    "op": 0.6,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_b",
+     "did"
+    ],
+    "kind": "sfx",
+    "file": "r_money.mp3",
+    "v": 0.5,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_b",
+     "did"
+    ],
+    "kind": "sfx",
+    "file": "r_ding.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_b"
+    ],
+    "kind": "sfx",
+    "file": "r_riser.mp3",
+    "v": 0.4,
+    "off": 312
+   }
+  ],
+  "vo": null,
+  "boxTop": 250,
+  "boxBottom": 1900,
+  "capY": 860
+ },
+ "bpjokic": {
+  "top": "$15,000+ Nikola Jokic 1/1 pulled in a FREE break",
+  "hl": {
+   "$15,000+": "#3BE83B",
+   "FREE": "#3BE83B"
+  },
+  "src": "bp_bpjokic.mp4",
+  "cta": "",
+  "ask": [
+   {
+    "at": [
+     "main_b",
+     "whoa"
+    ],
+    "text": "Nuggets fans, would YOU sell it? \u26cf\ufe0f"
+   }
+  ],
+  "track": "none",
+  "calls": [],
+  "trackData": {},
+  "music": [
+   "goodbye",
+   80
+  ],
+  "musicVol": 0.4,
+  "tints": [
+   [
+    [
+     "hook",
+     "No"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "No"
+   ],
+   [
+    "main",
+    "way"
+   ],
+   [
+    "main",
+    "back"
+   ],
+   [
+    "main",
+    "free"
+   ],
+   [
+    "main_b",
+    "Come"
+   ],
+   [
+    "main_b",
+    "whoa"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "No"
+   ]
+  ],
+  "blackFlash": [],
+  "streaks": [
+   [
+    "main_b"
+   ]
+  ],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "sat": 1.0,
+  "noFocus": true,
+  "loop": true,
+  "progress": false,
+  "srcVol": 1,
+  "origAudio": false,
+  "extras": [
+   {
+    "at": [
+     "main_b"
+    ],
+    "kind": "sfx",
+    "file": "r_swoosh.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook",
+     "No"
+    ],
+    "kind": "ov",
+    "file": "r_gflash.mp4",
+    "dur": 34,
+    "op": 0.6,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook",
+     "No"
+    ],
+    "kind": "sfx",
+    "file": "r_money.mp3",
+    "v": 0.5,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook",
+     "No"
+    ],
+    "kind": "sfx",
+    "file": "r_ding.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_b",
+     "whoa"
+    ],
+    "kind": "ov",
+    "file": "r_gflash.mp4",
+    "dur": 34,
+    "op": 0.6,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_b",
+     "whoa"
+    ],
+    "kind": "sfx",
+    "file": "r_money.mp3",
+    "v": 0.5,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_b",
+     "whoa"
+    ],
+    "kind": "sfx",
+    "file": "r_ding.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_b"
+    ],
+    "kind": "sfx",
+    "file": "r_riser.mp3",
+    "v": 0.4,
+    "off": 148
+   }
+  ],
+  "vo": null,
+  "boxTop": 250,
+  "boxBottom": 1900,
+  "capY": 860
+ },
+ "bpyama": {
+  "top": "$15,000+ Yoshinobu Yamamoto patch auto 1/1 pulled LIVE",
+  "hl": {
+   "$15,000+": "#3BE83B"
+  },
+  "src": "bp_bpyama.mp4",
+  "cta": "",
+  "ask": [
+   {
+    "at": [
+     "main_b",
+     "Yamamoto"
+    ],
+    "text": "World Series MVP 1/1 \ud83d\ude33 Dodgers fans, sell or keep?"
+   }
+  ],
+  "track": "none",
+  "calls": [],
+  "trackData": {},
+  "music": [
+   "goodbye",
+   80
+  ],
+  "musicVol": 0.4,
+  "tints": [
+   [
+    [
+     "main",
+     "1/1"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "case"
+   ],
+   [
+    "hook",
+    "What"
+   ],
+   [
+    "hook",
+    "ballistic"
+   ],
+   [
+    "main",
+    "god"
+   ],
+   [
+    "main",
+    "Yamamoto"
+   ],
+   [
+    "main",
+    "serious"
+   ],
+   [
+    "main",
+    "1/1"
+   ],
+   [
+    "main_b",
+    "Patch"
+   ]
+  ],
+  "blowouts": [
+   [
+    "main",
+    "Yamamoto"
+   ]
+  ],
+  "blackFlash": [],
+  "streaks": [
+   [
+    "main_b"
+   ]
+  ],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "sat": 1.0,
+  "noFocus": true,
+  "loop": true,
+  "progress": false,
+  "srcVol": 1,
+  "origAudio": false,
+  "extras": [
+   {
+    "at": [
+     "main_b"
+    ],
+    "kind": "sfx",
+    "file": "r_swoosh.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook",
+     "ballistic"
+    ],
+    "kind": "ov",
+    "file": "r_gflash.mp4",
+    "dur": 34,
+    "op": 0.6,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook",
+     "ballistic"
+    ],
+    "kind": "sfx",
+    "file": "r_money.mp3",
+    "v": 0.5,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook",
+     "ballistic"
+    ],
+    "kind": "sfx",
+    "file": "r_ding.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "main",
+     "Yamamoto"
+    ],
+    "kind": "ov",
+    "file": "r_gflash.mp4",
+    "dur": 34,
+    "op": 0.6,
+    "off": 0
+   },
+   {
+    "at": [
+     "main",
+     "Yamamoto"
+    ],
+    "kind": "sfx",
+    "file": "r_money.mp3",
+    "v": 0.5,
+    "off": 0
+   },
+   {
+    "at": [
+     "main",
+     "Yamamoto"
+    ],
+    "kind": "sfx",
+    "file": "r_ding.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_b"
+    ],
+    "kind": "sfx",
+    "file": "r_riser.mp3",
+    "v": 0.4,
+    "off": 84
+   }
+  ],
+  "vo": null,
+  "boxTop": 250,
+  "boxBottom": 1900,
+  "capY": 860
+ },
+ "bprickea": {
+  "top": "$10,000+ Rickea Jackson Kaboom 1/1 pulled for FREE",
+  "hl": {
+   "$10,000+": "#3BE83B",
+   "FREE": "#3BE83B"
+  },
+  "src": "bp_bprickea.mp4",
+  "cta": "",
+  "ask": [
+   {
+    "at": [
+     "main_b",
+     "offer"
+    ],
+    "text": "Would YOU take the $5K or keep it? \ud83e\udd14"
+   }
+  ],
+  "track": "none",
+  "calls": [],
+  "trackData": {},
+  "music": [
+   "goodbye",
+   80
+  ],
+  "musicVol": 0.4,
+  "tints": [
+   [
+    [
+     "main",
+     "planet"
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "Rickea"
+   ],
+   [
+    "hook",
+    "free"
+   ],
+   [
+    "hook",
+    "Crazy"
+   ],
+   [
+    "main",
+    "Kaboom"
+   ],
+   [
+    "main",
+    "only"
+   ],
+   [
+    "main",
+    "planet"
+   ],
+   [
+    "main_b",
+    "5K"
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "Rickea"
+   ]
+  ],
+  "blackFlash": [],
+  "streaks": [
+   [
+    "main_b"
+   ]
+  ],
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "sat": 1.0,
+  "noFocus": true,
+  "loop": true,
+  "progress": false,
+  "srcVol": 1,
+  "origAudio": false,
+  "extras": [
+   {
+    "at": [
+     "main_b"
+    ],
+    "kind": "sfx",
+    "file": "r_swoosh.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook",
+     "Rickea"
+    ],
+    "kind": "ov",
+    "file": "r_gflash.mp4",
+    "dur": 34,
+    "op": 0.6,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook",
+     "Rickea"
+    ],
+    "kind": "sfx",
+    "file": "r_money.mp3",
+    "v": 0.5,
+    "off": 0
+   },
+   {
+    "at": [
+     "hook",
+     "Rickea"
+    ],
+    "kind": "sfx",
+    "file": "r_ding.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_b",
+     "5K"
+    ],
+    "kind": "ov",
+    "file": "r_gflash.mp4",
+    "dur": 34,
+    "op": 0.6,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_b",
+     "5K"
+    ],
+    "kind": "sfx",
+    "file": "r_money.mp3",
+    "v": 0.5,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_b",
+     "5K"
+    ],
+    "kind": "sfx",
+    "file": "r_ding.mp3",
+    "v": 0.45,
+    "off": 0
+   },
+   {
+    "at": [
+     "main_b"
+    ],
+    "kind": "sfx",
+    "file": "r_riser.mp3",
+    "v": 0.4,
+    "off": 158
+   }
+  ],
+  "vo": null,
+  "boxTop": 250,
+  "boxBottom": 1900,
+  "capY": 860
  }
 }
