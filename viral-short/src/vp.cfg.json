@@ -1,146 +1,291 @@
 {
- "tllayer": {
-  "top": "Trevor on why this offense is a whole other level",
-  "hl": {
-   "whole": "#3BE83B",
-   "other": "#3BE83B",
-   "level": "#3BE83B"
+  "tllayer": {
+    "top": "Trevor on why this offense is a whole other level",
+    "hl": {
+      "whole": "#3BE83B",
+      "other": "#3BE83B",
+      "level": "#3BE83B"
+    },
+    "cta": "",
+    "music": [
+      "goodbye",
+      80
+    ],
+    "musicVol": 0.4,
+    "intro": true,
+    "hardcut": true,
+    "cutSfx": "flash.mp3",
+    "src": "tl_coen.mp4",
+    "ctaAt": null,
+    "track": "",
+    "calls": [],
+    "tints": [
+      [
+        [
+          "hook_b",
+          "layer"
+        ],
+        "G"
+      ],
+      [
+        [
+          "main",
+          "much"
+        ],
+        "G"
+      ]
+    ],
+    "rizz": [],
+    "punch": [
+      [
+        "hook",
+        "whole"
+      ],
+      [
+        "hook_b",
+        "layer"
+      ],
+      [
+        "hook_b",
+        "diagnose"
+      ],
+      [
+        "hook_b",
+        "defense"
+      ],
+      [
+        "main",
+        "past"
+      ],
+      [
+        "main",
+        "different."
+      ],
+      [
+        "main",
+        "quarterbacks,"
+      ],
+      [
+        "main_b",
+        "huddle,"
+      ],
+      [
+        "main_b",
+        "run"
+      ],
+      [
+        "main_b",
+        "protection"
+      ],
+      [
+        "main_c",
+        "prepared"
+      ]
+    ],
+    "blowouts": [
+      [
+        "hook_b",
+        "layer"
+      ]
+    ],
+    "blackFlash": [
+      [
+        "main_b"
+      ]
+    ],
+    "streaks": [
+      [
+        "main"
+      ],
+      [
+        "main_c"
+      ]
+    ],
+    "extras": [
+      {
+        "at": [
+          "hook_b",
+          "diagnose"
+        ],
+        "kind": "sfx",
+        "file": "r_correct.mp3",
+        "v": 0.4
+      },
+      {
+        "at": [
+          "main",
+          "quarterbacks,"
+        ],
+        "kind": "png",
+        "file": "e_think.png",
+        "dur": 30,
+        "x": 820,
+        "y": 700,
+        "size": 170
+      },
+      {
+        "at": [
+          "main_b",
+          "protection"
+        ],
+        "kind": "sfx",
+        "file": "r_ding.mp3",
+        "v": 0.35
+      }
+    ],
+    "ask": [
+      {
+        "at": [
+          "main_c",
+          "got"
+        ],
+        "text": "Could YOU learn this offense? \ud83e\udde0"
+      }
+    ]
   },
-  "cta": "",
-  "music": [
-   "goodbye",
-   80
-  ],
-  "musicVol": 0.4,
-  "intro": true,
-  "hardcut": true,
-  "cutSfx": "flash.mp3",
-  "src": "tl_coen.mp4",
-  "ctaAt": null,
-  "track": "",
-  "calls": [],
-  "tints": [
-   [
-    [
-     "hook_b",
-     "layer"
+  "timfp1": {
+    "top": "Tim hit level 31 and said he'll NEVER see this again",
+    "hl": {
+      "never": "#FF2A2A"
+    },
+    "cta": "Is this the best dad streak ever?",
+    "music": [
+      "goodbye",
+      0
     ],
-    "G"
-   ],
-   [
-    [
-     "main",
-     "much"
+    "ctaAt": [
+      "s3",
+      "winning."
     ],
-    "G"
-   ]
-  ],
-  "rizz": [],
-  "punch": [
-   [
-    "hook",
-    "whole"
-   ],
-   [
-    "hook_b",
-    "layer"
-   ],
-   [
-    "hook_b",
-    "diagnose"
-   ],
-   [
-    "hook_b",
-    "defense"
-   ],
-   [
-    "main",
-    "past"
-   ],
-   [
-    "main",
-    "different."
-   ],
-   [
-    "main",
-    "quarterbacks,"
-   ],
-   [
-    "main_b",
-    "huddle,"
-   ],
-   [
-    "main_b",
-    "run"
-   ],
-   [
-    "main_b",
-    "protection"
-   ],
-   [
-    "main_c",
-    "prepared"
-   ]
-  ],
-  "blowouts": [
-   [
-    "hook_b",
-    "layer"
-   ]
-  ],
-  "blackFlash": [
-   [
-    "main_b"
-   ]
-  ],
-  "streaks": [
-   [
-    "main"
-   ],
-   [
-    "main_c"
-   ]
-  ],
-  "extras": [
-   {
-    "at": [
-     "hook_b",
-     "diagnose"
+    "track": "",
+    "calls": [],
+    "tints": [
+      [
+        [
+          "s2",
+          "good"
+        ],
+        "G"
+      ]
     ],
-    "kind": "sfx",
-    "file": "r_correct.mp3",
-    "v": 0.4
-   },
-   {
-    "at": [
-     "main",
-     "quarterbacks,"
+    "rizz": [],
+    "punch": [
+      [
+        "hook",
+        "fucking"
+      ],
+      [
+        "s2",
+        "good"
+      ]
     ],
-    "kind": "png",
-    "file": "e_think.png",
-    "dur": 30,
-    "x": 820,
-    "y": 700,
-    "size": 170
-   },
-   {
-    "at": [
-     "main_b",
-     "protection"
+    "blowouts": [],
+    "blackFlash": [],
+    "streaks": [
+      [
+        "s1"
+      ]
     ],
-    "kind": "sfx",
-    "file": "r_ding.mp3",
-    "v": 0.35
-   }
-  ],
-  "ask": [
-   {
-    "at": [
-     "main_c",
-     "got"
+    "src": "res/tim/c1g.mp4",
+    "hardcut": true,
+    "steady": true
+  },
+  "timfp2": {
+    "top": "Tim eliminated the WHOLE squad in first-person",
+    "hl": {
+      "whole": "#58EE28"
+    },
+    "cta": "First-person Fortnite hits different",
+    "music": [
+      "goodbye",
+      0
     ],
-    "text": "Could YOU learn this offense? \ud83e\udde0"
-   }
-  ]
- }
+    "ctaAt": [
+      "s2",
+      "zone"
+    ],
+    "track": "",
+    "calls": [],
+    "tints": [
+      [
+        [
+          "s1",
+          "had"
+        ],
+        "G"
+      ]
+    ],
+    "rizz": [],
+    "punch": [
+      [
+        "hook",
+        "Infinite"
+      ],
+      [
+        "s1",
+        "had"
+      ],
+      [
+        "s2",
+        "zone"
+      ]
+    ],
+    "blowouts": [],
+    "blackFlash": [],
+    "streaks": [
+      [
+        "s2"
+      ]
+    ],
+    "src": "res/tim/c2g.mp4",
+    "hardcut": true,
+    "steady": true
+  },
+  "timfp3": {
+    "top": "28 wins as 40-year-old dads... that's gotta be a RECORD",
+    "hl": {
+      "record": "#58EE28"
+    },
+    "cta": "Can any dad gamers beat this?",
+    "music": [
+      "goodbye",
+      0
+    ],
+    "ctaAt": [
+      "s2",
+      "biggest"
+    ],
+    "track": "",
+    "calls": [],
+    "tints": [
+      [
+        [
+          "s1",
+          "maybe"
+        ],
+        "G"
+      ]
+    ],
+    "rizz": [],
+    "punch": [
+      [
+        "hook",
+        "record"
+      ],
+      [
+        "s2",
+        "dad"
+      ]
+    ],
+    "blowouts": [],
+    "blackFlash": [],
+    "streaks": [
+      [
+        "s1"
+      ]
+    ],
+    "src": "res/tim/c3g.mp4",
+    "hardcut": true,
+    "steady": true
+  }
 }
