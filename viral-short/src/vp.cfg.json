@@ -1,36 +1,120 @@
 {
- "tllayer": {
-  "top": "Trevor on why this offense is a whole other level",
+ "bt-garlic": {
+  "top": "She hid a WHOLE garlic clove in the dish",
   "hl": {
-   "whole": "#3BE83B",
-   "other": "#3BE83B",
-   "level": "#3BE83B"
+   "WHOLE": "#FF2A2A",
+   "garlic": "#FF2A2A"
   },
   "cta": "",
   "music": [
    "goodbye",
    80
   ],
-  "musicVol": 0.4,
+  "musicVol": 0.35,
   "intro": true,
   "hardcut": true,
   "cutSfx": "flash.mp3",
-  "src": "tl_coen.mp4",
+  "src": "res/ep1_graded.mp4",
   "ctaAt": null,
   "track": "",
   "calls": [],
   "tints": [
    [
     [
-     "hook_b",
-     "layer"
+     "main_b",
+     "garlic."
     ],
-    "G"
+    "R"
    ],
    [
     [
-     "main",
-     "much"
+     "tail",
+     "awful."
+    ],
+    "R"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "God!"
+   ],
+   [
+    "main",
+    "two"
+   ],
+   [
+    "main_b",
+    "huge"
+   ],
+   [
+    "tail",
+    "awful."
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "God!"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "main"
+   ]
+  ],
+  "streaks": [
+   [
+    "main_b"
+   ]
+  ],
+  "wm": {
+   "file": "watermark.webp",
+   "x": 30,
+   "y": 25,
+   "w": 280
+  },
+  "ask": [
+   {
+    "at": [
+     "tail",
+     "awful."
+    ],
+    "text": "Could YOU eat this? \ud83e\udd22"
+   }
+  ]
+ },
+ "bt-worms": {
+  "top": "They made pro chefs eat MEALWORMS and act normal",
+  "hl": {
+   "MEALWORMS": "#3BE83B"
+  },
+  "cta": "",
+  "music": [
+   "goodbye",
+   80
+  ],
+  "musicVol": 0.35,
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "src": "res/ep2_graded.mp4",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "tints": [
+   [
+    [
+     "hook",
+     "gag"
+    ],
+    "R"
+   ],
+   [
+    [
+     "main_b",
+     "anxious"
     ],
     "G"
    ]
@@ -39,53 +123,417 @@
   "punch": [
    [
     "hook",
-    "whole"
-   ],
-   [
-    "hook_b",
-    "layer"
-   ],
-   [
-    "hook_b",
-    "diagnose"
-   ],
-   [
-    "hook_b",
-    "defense"
+    "gag"
    ],
    [
     "main",
-    "past"
+    "mealworms"
+   ],
+   [
+    "main_b",
+    "comedian"
+   ],
+   [
+    "main_b",
+    "anxious"
+   ]
+  ],
+  "blowouts": [],
+  "blackFlash": [
+   [
+    "main_b"
+   ]
+  ],
+  "streaks": [
+   [
+    "main"
+   ]
+  ],
+  "wm": {
+   "file": "watermark.webp",
+   "x": 30,
+   "y": 25,
+   "w": 280
+  },
+  "ask": [
+   {
+    "at": [
+     "tail",
+     "taste."
+    ],
+    "text": "Who had the BAD TASTE? \ud83e\udd14"
+   }
+  ]
+ },
+ "bt-worse": {
+  "top": "This dish was so bad they preferred eating WORMS",
+  "hl": {
+   "WORMS": "#3BE83B",
+   "bad": "#FF2A2A"
+  },
+  "cta": "",
+  "music": [
+   "goodbye",
+   80
+  ],
+  "musicVol": 0.35,
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "src": "res/ep2_graded.mp4",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "tints": [
+   [
+    [
+     "hook",
+     "ill."
+    ],
+    "R"
+   ],
+   [
+    [
+     "main",
+     "horrible."
+    ],
+    "R"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "ill."
+   ],
+   [
+    "hook",
+    "worms"
    ],
    [
     "main",
-    "different."
+    "horrible."
    ],
    [
     "main",
-    "quarterbacks,"
-   ],
-   [
-    "main_b",
-    "huddle,"
-   ],
-   [
-    "main_b",
-    "run"
-   ],
-   [
-    "main_b",
-    "protection"
-   ],
-   [
-    "main_c",
-    "prepared"
+    "disgusting"
    ]
   ],
   "blowouts": [
    [
-    "hook_b",
-    "layer"
+    "hook",
+    "ill."
+   ]
+  ],
+  "blackFlash": [
+   [
+    "main"
+   ]
+  ],
+  "streaks": [
+   [
+    "main"
+   ]
+  ],
+  "wm": {
+   "file": "watermark.webp",
+   "x": 30,
+   "y": 25,
+   "w": 280
+  },
+  "ask": [
+   {
+    "at": [
+     "main",
+     "disgusting"
+    ],
+    "text": "Would YOU keep eating? \ud83d\ude31"
+   }
+  ]
+ },
+ "bt-blind": {
+  "top": "5 pro chefs blindfolded and they ALL pointed at her",
+  "hl": {
+   "ALL": "#FF2A2A",
+   "blindfolded": "#3BE83B"
+  },
+  "cta": "",
+  "music": [
+   "goodbye",
+   80
+  ],
+  "musicVol": 0.35,
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "src": "res/ep1_graded.mp4",
+  "ctaAt": null,
+  "track": "",
+  "calls": [],
+  "tints": [
+   [
+    [
+     "hook",
+     "Chet."
+    ],
+    "G"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "Chet."
+   ],
+   [
+    "main",
+    "world."
+   ],
+   [
+    "main_b",
+    "one."
+   ]
+  ],
+  "blowouts": [
+   [
+    "hook",
+    "Chet."
+   ]
+  ],
+  "blackFlash": [
+   [
+    "main_b"
+   ]
+  ],
+  "streaks": [
+   [
+    "main"
+   ]
+  ],
+  "wm": {
+   "file": "watermark.webp",
+   "x": 30,
+   "y": 25,
+   "w": 280
+  },
+  "ask": [
+   {
+    "at": [
+     "main_b",
+     "one."
+    ],
+    "text": "Who had the BAD TASTE? \ud83e\udd14"
+   }
+  ]
+ },
+ "btsauce": {
+  "top": "They put 2 MILLION Scoville hot sauce on his chocolate",
+  "hl": {
+   "2": "#FF1A1A",
+   "MILLION": "#FF1A1A",
+   "Scoville": "#FF1A1A"
+  },
+  "cta": "Bad Taste \u00b7 Full show on YouTube",
+  "ctaAt": [
+   "main_c",
+   "not."
+  ],
+  "music": [
+   "goodbye",
+   80
+  ],
+  "musicVol": 0.15,
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "src": "res/ep1_graded.mp4",
+  "srcVol": 1.0,
+  "track": "",
+  "calls": [],
+  "wm": {
+   "file": "watermark.webp",
+   "x": 30,
+   "y": 445,
+   "w": 200
+  },
+  "tints": [
+   [
+    [
+     "hook",
+     "sauce"
+    ],
+    "R"
+   ],
+   [
+    [
+     "main",
+     "INCIDENT!"
+    ],
+    "R"
+   ],
+   [
+    [
+     "main_b",
+     "spicy."
+    ],
+    "R"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "Scoville"
+   ],
+   [
+    "hook",
+    "that!"
+   ],
+   [
+    "main",
+    "INCIDENT!"
+   ],
+   [
+    "main_c",
+    "God!"
+   ],
+   [
+    "main_c",
+    "that?"
+   ]
+  ],
+  "blowouts": [
+   [
+    "main",
+    "INCIDENT!"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "main_b"
+   ]
+  ],
+  "streaks": [
+   [
+    "hook"
+   ],
+   [
+    "main_c"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "main",
+     "INCIDENT!"
+    ],
+    "kind": "sfx",
+    "file": "r_ding.mp3",
+    "v": 0.4
+   },
+   {
+    "at": [
+     "main_b",
+     "spicy."
+    ],
+    "kind": "sfx",
+    "file": "r_correct.mp3",
+    "v": 0.3
+   }
+  ],
+  "ask": [
+   {
+    "at": [
+     "main_c",
+     "struggling."
+    ],
+    "text": "Could YOU keep a straight face?"
+   }
+  ]
+ },
+ "btworms": {
+  "top": "He just ate MEALWORMS and nobody NOTICED",
+  "hl": {
+   "MEALWORMS": "#3BE83B",
+   "NOTICED": "#3BE83B"
+  },
+  "cta": "Bad Taste \u00b7 Full show on YouTube",
+  "ctaAt": [
+   "main_c",
+   "done,"
+  ],
+  "music": [
+   "goodbye",
+   80
+  ],
+  "musicVol": 0.15,
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "src": "res/ep2_graded.mp4",
+  "srcVol": 1.0,
+  "track": "",
+  "calls": [],
+  "wm": {
+   "file": "watermark.webp",
+   "x": 30,
+   "y": 445,
+   "w": 200
+  },
+  "tints": [
+   [
+    [
+     "hook",
+     "mealworms."
+    ],
+    "G"
+   ],
+   [
+    [
+     "main",
+     "worms,"
+    ],
+    "G"
+   ],
+   [
+    [
+     "main_c",
+     "trouble."
+    ],
+    "R"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "mealworms."
+   ],
+   [
+    "main",
+    "worms,"
+   ],
+   [
+    "main",
+    "worms."
+   ],
+   [
+    "main_b",
+    "sour."
+   ],
+   [
+    "main_b",
+    "worms"
+   ],
+   [
+    "main_c",
+    "massive"
+   ]
+  ],
+  "blowouts": [
+   [
+    "main",
+    "worms,"
    ]
   ],
   "blackFlash": [
@@ -104,42 +552,154 @@
   "extras": [
    {
     "at": [
-     "hook_b",
-     "diagnose"
+     "hook",
+     "mealworms."
     ],
     "kind": "sfx",
-    "file": "r_correct.mp3",
+    "file": "r_ding.mp3",
     "v": 0.4
    },
    {
     "at": [
-     "main",
-     "quarterbacks,"
-    ],
-    "kind": "png",
-    "file": "e_think.png",
-    "dur": 30,
-    "x": 820,
-    "y": 700,
-    "size": 170
-   },
-   {
-    "at": [
-     "main_b",
-     "protection"
+     "main_c",
+     "trouble."
     ],
     "kind": "sfx",
-    "file": "r_ding.mp3",
-    "v": 0.35
+    "file": "r_correct.mp3",
+    "v": 0.3
    }
   ],
   "ask": [
    {
     "at": [
      "main_c",
-     "got"
+     "Phil."
     ],
-    "text": "Could YOU learn this offense? \ud83e\udde0"
+    "text": "Would YOU eat mealworms?"
+   }
+  ]
+ },
+ "btreaper": {
+  "top": "600K Scoville CAROLINA REAPER in a chocolate cake",
+  "hl": {
+   "CAROLINA": "#FF1A1A",
+   "REAPER": "#FF1A1A"
+  },
+  "cta": "Bad Taste \u00b7 Full show on YouTube",
+  "ctaAt": [
+   "main_c",
+   "point."
+  ],
+  "music": [
+   "goodbye",
+   80
+  ],
+  "musicVol": 0.15,
+  "intro": true,
+  "hardcut": true,
+  "cutSfx": "flash.mp3",
+  "src": "res/ep2_graded.mp4",
+  "srcVol": 1.0,
+  "track": "",
+  "calls": [],
+  "wm": {
+   "file": "watermark.webp",
+   "x": 30,
+   "y": 445,
+   "w": 200
+  },
+  "tints": [
+   [
+    [
+     "hook",
+     "sauce."
+    ],
+    "R"
+   ],
+   [
+    [
+     "main_b",
+     "artistry"
+    ],
+    "G"
+   ],
+   [
+    [
+     "main_c",
+     "what?!"
+    ],
+    "R"
+   ]
+  ],
+  "rizz": [],
+  "punch": [
+   [
+    "hook",
+    "Reaper"
+   ],
+   [
+    "hook",
+    "God."
+   ],
+   [
+    "main",
+    "badass"
+   ],
+   [
+    "main_b",
+    "artistry"
+   ],
+   [
+    "main_c",
+    "what?!"
+   ]
+  ],
+  "blowouts": [
+   [
+    "main_c",
+    "Yeah!"
+   ]
+  ],
+  "blackFlash": [
+   [
+    "main"
+   ]
+  ],
+  "streaks": [
+   [
+    "hook"
+   ],
+   [
+    "main_c"
+   ]
+  ],
+  "extras": [
+   {
+    "at": [
+     "hook",
+     "God."
+    ],
+    "kind": "sfx",
+    "file": "r_ding.mp3",
+    "v": 0.4
+   },
+   {
+    "at": [
+     "main_c",
+     "what?!"
+    ],
+    "kind": "sfx",
+    "file": "r_correct.mp3",
+    "v": 0.3
+   }
+  ],
+  "ask": [
+   {
+    "at": [
+     "main_c",
+     "point."
+    ],
+    "text": "Could YOU hide THAT?"
    }
   ]
  }
