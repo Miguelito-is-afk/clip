@@ -287,5 +287,154 @@
     "src": "res/tim/c3g.mp4",
     "hardcut": true,
     "steady": true
+  },
+  "timfp4": {
+    "top": "Tim styled on a kid as a 40-YEAR-OLD dad",
+    "hl": {
+      "40-year-old": "#FF2A2A"
+    },
+    "cta": "Age is just a number in first-person",
+    "music": [
+      "goodbye",
+      0
+    ],
+    "ctaAt": [
+      "s2",
+      "kill"
+    ],
+    "track": "",
+    "calls": [],
+    "tints": [
+      [
+        [
+          "s2",
+          "kill"
+        ],
+        "G"
+      ]
+    ],
+    "rizz": [],
+    "punch": [
+      [
+        "hook",
+        "40"
+      ],
+      [
+        "s1",
+        "dies."
+      ],
+      [
+        "s3",
+        "huge"
+      ]
+    ],
+    "blowouts": [],
+    "blackFlash": [],
+    "streaks": [
+      [
+        "s2"
+      ]
+    ],
+    "src": "res/tim/c4g.mp4",
+    "hardcut": true,
+    "steady": true
+  },
+  "timfp5": {
+    "top": "Tim said he FELL OFF... then dropped 99 and 65 headshots",
+    "hl": {
+      "fell": "#FF2A2A"
+    },
+    "cta": "First-person Fortnite is built for this",
+    "music": [
+      "goodbye",
+      0
+    ],
+    "ctaAt": [
+      "s3",
+      "jumping"
+    ],
+    "track": "",
+    "calls": [],
+    "tints": [
+      [
+        [
+          "s2",
+          "head"
+        ],
+        "G"
+      ]
+    ],
+    "rizz": [],
+    "punch": [
+      [
+        "hook",
+        "off"
+      ],
+      [
+        "s2",
+        "head"
+      ]
+    ],
+    "blowouts": [],
+    "blackFlash": [],
+    "streaks": [
+      [
+        "s1"
+      ]
+    ],
+    "src": "res/tim/c5g.mp4",
+    "hardcut": true,
+    "steady": true
+  },
+  "timfp6": {
+    "top": "Tim's Crown AR is FAMOUS on a 32 win streak",
+    "hl": {
+      "famous": "#58EE28"
+    },
+    "cta": "That Crown AR hits different",
+    "music": [
+      "goodbye",
+      0
+    ],
+    "ctaAt": [
+      "s3",
+      "immediately"
+    ],
+    "track": "",
+    "calls": [],
+    "tints": [
+      [
+        [
+          "s2",
+          "knocked"
+        ],
+        "G"
+      ]
+    ],
+    "rizz": [],
+    "punch": [
+      [
+        "hook",
+        "famous."
+      ],
+      [
+        "s1",
+        "34."
+      ],
+      [
+        "s3",
+        "immediately"
+      ]
+    ],
+    "blowouts": [],
+    "blackFlash": [],
+    "streaks": [
+      [
+        "s1"
+      ]
+    ],
+    "src": "res/tim/c6g.mp4",
+    "hardcut": true,
+    "steady": true
   }
 }
