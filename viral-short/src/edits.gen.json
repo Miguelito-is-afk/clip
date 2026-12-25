@@ -1807,5 +1807,1714 @@
         ]
       ]
     }
+  ],
+  "bt-reaper": [
+    {
+      "id": "hook",
+      "videoStartSec": 7.0,
+      "durationInFrames": 210,
+      "cropX": 960,
+      "words": [
+        {
+          "word": "is",
+          "startFrame": 3,
+          "endFrame": 8
+        },
+        {
+          "word": "a",
+          "startFrame": 8,
+          "endFrame": 14
+        },
+        {
+          "word": "Carolina",
+          "startFrame": 14,
+          "endFrame": 28
+        },
+        {
+          "word": "Reaper",
+          "startFrame": 28,
+          "endFrame": 41
+        },
+        {
+          "word": "hot",
+          "startFrame": 41,
+          "endFrame": 52
+        },
+        {
+          "word": "sauce.",
+          "startFrame": 52,
+          "endFrame": 64
+        },
+        {
+          "word": "Oh",
+          "startFrame": 74,
+          "endFrame": 87
+        },
+        {
+          "word": "my",
+          "startFrame": 87,
+          "endFrame": 101
+        },
+        {
+          "word": "God.",
+          "startFrame": 101,
+          "endFrame": 112
+        },
+        {
+          "word": "Hot",
+          "startFrame": 112,
+          "endFrame": 114
+        },
+        {
+          "word": "sauce.",
+          "startFrame": 112,
+          "endFrame": 114
+        },
+        {
+          "word": "That",
+          "startFrame": 123,
+          "endFrame": 127
+        },
+        {
+          "word": "is",
+          "startFrame": 127,
+          "endFrame": 133
+        },
+        {
+          "word": "600",
+          "startFrame": 133,
+          "endFrame": 145
+        },
+        {
+          "word": ",000",
+          "startFrame": 145,
+          "endFrame": 161
+        },
+        {
+          "word": "on",
+          "startFrame": 161,
+          "endFrame": 170
+        },
+        {
+          "word": "the",
+          "startFrame": 170,
+          "endFrame": 176
+        },
+        {
+          "word": "Scoville",
+          "startFrame": 176,
+          "endFrame": 189
+        },
+        {
+          "word": "scale.",
+          "startFrame": 189,
+          "endFrame": 197
+        },
+        {
+          "word": "So",
+          "startFrame": 197,
+          "endFrame": 208
+        },
+        {
+          "word": "I'm",
+          "startFrame": 208,
+          "endFrame": 210
+        },
+        {
+          "word": "gonna",
+          "startFrame": 211,
+          "endFrame": 213
+        }
+      ],
+      "crops": [
+        [
+          0,
+          960,
+          1.4,
+          540
+        ]
+      ]
+    },
+    {
+      "id": "main",
+      "videoStartSec": 17.0,
+      "durationInFrames": 360,
+      "cropX": 960,
+      "words": [
+        {
+          "word": "I'd",
+          "startFrame": 14,
+          "endFrame": 16
+        },
+        {
+          "word": "like",
+          "startFrame": 16,
+          "endFrame": 20
+        },
+        {
+          "word": "a",
+          "startFrame": 20,
+          "endFrame": 24
+        },
+        {
+          "word": "top",
+          "startFrame": 24,
+          "endFrame": 29
+        },
+        {
+          "word": "-up.",
+          "startFrame": 29,
+          "endFrame": 33
+        },
+        {
+          "word": "And",
+          "startFrame": 40,
+          "endFrame": 41
+        },
+        {
+          "word": "the",
+          "startFrame": 41,
+          "endFrame": 44
+        },
+        {
+          "word": "bathroom",
+          "startFrame": 44,
+          "endFrame": 53
+        },
+        {
+          "word": "is",
+          "startFrame": 53,
+          "endFrame": 59
+        },
+        {
+          "word": "there,",
+          "startFrame": 59,
+          "endFrame": 70
+        },
+        {
+          "word": "right?",
+          "startFrame": 73,
+          "endFrame": 80
+        },
+        {
+          "word": "The",
+          "startFrame": 88,
+          "endFrame": 90
+        },
+        {
+          "word": "bathroom's",
+          "startFrame": 88,
+          "endFrame": 92
+        },
+        {
+          "word": "there.",
+          "startFrame": 92,
+          "endFrame": 97
+        },
+        {
+          "word": "I'm",
+          "startFrame": 97,
+          "endFrame": 103
+        },
+        {
+          "word": "praying",
+          "startFrame": 103,
+          "endFrame": 112
+        },
+        {
+          "word": "this",
+          "startFrame": 112,
+          "endFrame": 122
+        },
+        {
+          "word": "is",
+          "startFrame": 122,
+          "endFrame": 126
+        },
+        {
+          "word": "for",
+          "startFrame": 126,
+          "endFrame": 130
+        },
+        {
+          "word": "me.",
+          "startFrame": 130,
+          "endFrame": 137
+        },
+        {
+          "word": "I've",
+          "startFrame": 145,
+          "endFrame": 148
+        },
+        {
+          "word": "got",
+          "startFrame": 148,
+          "endFrame": 151
+        },
+        {
+          "word": "a",
+          "startFrame": 151,
+          "endFrame": 154
+        },
+        {
+          "word": "race",
+          "startFrame": 154,
+          "endFrame": 160
+        },
+        {
+          "word": "tomorrow",
+          "startFrame": 160,
+          "endFrame": 170
+        },
+        {
+          "word": "morning.",
+          "startFrame": 170,
+          "endFrame": 186
+        },
+        {
+          "word": "Race?",
+          "startFrame": 192,
+          "endFrame": 199
+        },
+        {
+          "word": "7am,",
+          "startFrame": 214,
+          "endFrame": 226
+        },
+        {
+          "word": "5k.",
+          "startFrame": 232,
+          "endFrame": 237
+        },
+        {
+          "word": "It",
+          "startFrame": 238,
+          "endFrame": 240
+        },
+        {
+          "word": "might",
+          "startFrame": 238,
+          "endFrame": 242
+        },
+        {
+          "word": "propel",
+          "startFrame": 242,
+          "endFrame": 259
+        },
+        {
+          "word": "you",
+          "startFrame": 259,
+          "endFrame": 268
+        },
+        {
+          "word": "faster.",
+          "startFrame": 268,
+          "endFrame": 281
+        },
+        {
+          "word": "Who",
+          "startFrame": 287,
+          "endFrame": 290
+        },
+        {
+          "word": "knows?",
+          "startFrame": 290,
+          "endFrame": 294
+        },
+        {
+          "word": "Yeah,",
+          "startFrame": 304,
+          "endFrame": 306
+        },
+        {
+          "word": "you'd",
+          "startFrame": 307,
+          "endFrame": 308
+        },
+        {
+          "word": "be",
+          "startFrame": 308,
+          "endFrame": 309
+        },
+        {
+          "word": "like,",
+          "startFrame": 309,
+          "endFrame": 313
+        },
+        {
+          "word": "I",
+          "startFrame": 316,
+          "endFrame": 318
+        },
+        {
+          "word": "need",
+          "startFrame": 318,
+          "endFrame": 323
+        },
+        {
+          "word": "to",
+          "startFrame": 323,
+          "endFrame": 328
+        },
+        {
+          "word": "get",
+          "startFrame": 328,
+          "endFrame": 331
+        },
+        {
+          "word": "to",
+          "startFrame": 331,
+          "endFrame": 335
+        },
+        {
+          "word": "the",
+          "startFrame": 335,
+          "endFrame": 338
+        },
+        {
+          "word": "bathroom.",
+          "startFrame": 338,
+          "endFrame": 350
+        }
+      ],
+      "crops": [
+        [
+          0,
+          500
+        ],
+        [
+          120,
+          960
+        ],
+        [
+          240,
+          500,
+          1.3,
+          540
+        ]
+      ]
+    },
+    {
+      "id": "tail",
+      "videoStartSec": 35.0,
+      "durationInFrames": 150,
+      "cropX": 960,
+      "words": [
+        {
+          "word": "Oh,",
+          "startFrame": 13,
+          "endFrame": 15
+        },
+        {
+          "word": "no!",
+          "startFrame": 21,
+          "endFrame": 23
+        },
+        {
+          "word": "This",
+          "startFrame": 37,
+          "endFrame": 42
+        },
+        {
+          "word": "is",
+          "startFrame": 42,
+          "endFrame": 48
+        },
+        {
+          "word": "going",
+          "startFrame": 48,
+          "endFrame": 52
+        },
+        {
+          "word": "terribly",
+          "startFrame": 52,
+          "endFrame": 65
+        },
+        {
+          "word": "wrong!",
+          "startFrame": 65,
+          "endFrame": 77
+        },
+        {
+          "word": "I'm",
+          "startFrame": 83,
+          "endFrame": 88
+        },
+        {
+          "word": "getting",
+          "startFrame": 88,
+          "endFrame": 91
+        },
+        {
+          "word": "married",
+          "startFrame": 91,
+          "endFrame": 100
+        },
+        {
+          "word": "tomorrow,",
+          "startFrame": 100,
+          "endFrame": 107
+        },
+        {
+          "word": "isn't",
+          "startFrame": 113,
+          "endFrame": 116
+        },
+        {
+          "word": "it?",
+          "startFrame": 116,
+          "endFrame": 124
+        },
+        {
+          "word": "What's",
+          "startFrame": 137,
+          "endFrame": 146
+        },
+        {
+          "word": "your",
+          "startFrame": 146,
+          "endFrame": 150
+        },
+        {
+          "word": "all",
+          "startFrame": 150,
+          "endFrame": 152
+        }
+      ],
+      "crops": [
+        [
+          0,
+          960,
+          1.3,
+          540
+        ]
+      ]
+    }
+  ],
+  "bt-bowels": [
+    {
+      "id": "hook",
+      "videoStartSec": 9.0,
+      "durationInFrames": 195,
+      "cropX": 960,
+      "words": [
+        {
+          "word": "Wow!",
+          "startFrame": 5,
+          "endFrame": 18
+        },
+        {
+          "word": "Oh,",
+          "startFrame": 31,
+          "endFrame": 37
+        },
+        {
+          "word": "my",
+          "startFrame": 38,
+          "endFrame": 40
+        },
+        {
+          "word": "God.",
+          "startFrame": 40,
+          "endFrame": 46
+        },
+        {
+          "word": "That",
+          "startFrame": 68,
+          "endFrame": 70
+        },
+        {
+          "word": "is",
+          "startFrame": 68,
+          "endFrame": 75
+        },
+        {
+          "word": "awful.",
+          "startFrame": 75,
+          "endFrame": 86
+        },
+        {
+          "word": "That",
+          "startFrame": 99,
+          "endFrame": 103
+        },
+        {
+          "word": "is",
+          "startFrame": 103,
+          "endFrame": 107
+        },
+        {
+          "word": "awful.",
+          "startFrame": 107,
+          "endFrame": 129
+        },
+        {
+          "word": "Like,",
+          "startFrame": 149,
+          "endFrame": 153
+        },
+        {
+          "word": "it",
+          "startFrame": 155,
+          "endFrame": 159
+        },
+        {
+          "word": "gets",
+          "startFrame": 159,
+          "endFrame": 165
+        },
+        {
+          "word": "hotter",
+          "startFrame": 165,
+          "endFrame": 180
+        },
+        {
+          "word": "and",
+          "startFrame": 180,
+          "endFrame": 187
+        },
+        {
+          "word": "hotter.",
+          "startFrame": 187,
+          "endFrame": 195
+        }
+      ],
+      "crops": [
+        [
+          0,
+          960,
+          1.4,
+          540
+        ]
+      ]
+    },
+    {
+      "id": "main",
+      "videoStartSec": 2.0,
+      "durationInFrames": 210,
+      "cropX": 960,
+      "words": [
+        {
+          "word": "How",
+          "startFrame": 15,
+          "endFrame": 29
+        },
+        {
+          "word": "are",
+          "startFrame": 29,
+          "endFrame": 32
+        },
+        {
+          "word": "you",
+          "startFrame": 32,
+          "endFrame": 36
+        },
+        {
+          "word": "eating",
+          "startFrame": 36,
+          "endFrame": 42
+        },
+        {
+          "word": "that?",
+          "startFrame": 42,
+          "endFrame": 54
+        },
+        {
+          "word": "I'm",
+          "startFrame": 55,
+          "endFrame": 61
+        },
+        {
+          "word": "not.",
+          "startFrame": 61,
+          "endFrame": 66
+        },
+        {
+          "word": "I'm",
+          "startFrame": 78,
+          "endFrame": 82
+        },
+        {
+          "word": "struggling.",
+          "startFrame": 82,
+          "endFrame": 93
+        },
+        {
+          "word": "My",
+          "startFrame": 96,
+          "endFrame": 107
+        },
+        {
+          "word": "bowels",
+          "startFrame": 107,
+          "endFrame": 114
+        },
+        {
+          "word": "are",
+          "startFrame": 114,
+          "endFrame": 117
+        },
+        {
+          "word": "about",
+          "startFrame": 117,
+          "endFrame": 122
+        },
+        {
+          "word": "to",
+          "startFrame": 122,
+          "endFrame": 130
+        },
+        {
+          "word": "emerge.",
+          "startFrame": 130,
+          "endFrame": 131
+        },
+        {
+          "word": "Oh,",
+          "startFrame": 149,
+          "endFrame": 162
+        },
+        {
+          "word": "it's",
+          "startFrame": 171,
+          "endFrame": 180
+        },
+        {
+          "word": "really",
+          "startFrame": 180,
+          "endFrame": 185
+        },
+        {
+          "word": "hot.",
+          "startFrame": 185,
+          "endFrame": 194
+        }
+      ],
+      "crops": [
+        [
+          0,
+          500
+        ],
+        [
+          90,
+          960,
+          1.3,
+          540
+        ],
+        [
+          150,
+          500
+        ]
+      ]
+    },
+    {
+      "id": "main-b",
+      "videoStartSec": 16.0,
+      "durationInFrames": 210,
+      "cropX": 960,
+      "words": [
+        {
+          "word": "That",
+          "startFrame": 6,
+          "endFrame": 8
+        },
+        {
+          "word": "is",
+          "startFrame": 8,
+          "endFrame": 14
+        },
+        {
+          "word": "like...",
+          "startFrame": 14,
+          "endFrame": 31
+        },
+        {
+          "word": "I",
+          "startFrame": 31,
+          "endFrame": 34
+        },
+        {
+          "word": "mean,",
+          "startFrame": 34,
+          "endFrame": 39
+        },
+        {
+          "word": "you're",
+          "startFrame": 44,
+          "endFrame": 54
+        },
+        {
+          "word": "going",
+          "startFrame": 54,
+          "endFrame": 60
+        },
+        {
+          "word": "right",
+          "startFrame": 60,
+          "endFrame": 68
+        },
+        {
+          "word": "now.",
+          "startFrame": 68,
+          "endFrame": 76
+        },
+        {
+          "word": "Yeah,",
+          "startFrame": 77,
+          "endFrame": 82
+        },
+        {
+          "word": "it's",
+          "startFrame": 84,
+          "endFrame": 86
+        },
+        {
+          "word": "on",
+          "startFrame": 86,
+          "endFrame": 90
+        },
+        {
+          "word": "my",
+          "startFrame": 90,
+          "endFrame": 93
+        },
+        {
+          "word": "lips",
+          "startFrame": 93,
+          "endFrame": 98
+        },
+        {
+          "word": "and",
+          "startFrame": 98,
+          "endFrame": 104
+        },
+        {
+          "word": "they",
+          "startFrame": 104,
+          "endFrame": 107
+        },
+        {
+          "word": "are",
+          "startFrame": 107,
+          "endFrame": 111
+        },
+        {
+          "word": "burning.",
+          "startFrame": 111,
+          "endFrame": 120
+        },
+        {
+          "word": "Oh",
+          "startFrame": 131,
+          "endFrame": 133
+        },
+        {
+          "word": "my",
+          "startFrame": 131,
+          "endFrame": 138
+        },
+        {
+          "word": "God.",
+          "startFrame": 138,
+          "endFrame": 144
+        },
+        {
+          "word": "Guys,",
+          "startFrame": 152,
+          "endFrame": 154
+        },
+        {
+          "word": "someone",
+          "startFrame": 159,
+          "endFrame": 161
+        },
+        {
+          "word": "can",
+          "startFrame": 159,
+          "endFrame": 165
+        },
+        {
+          "word": "die",
+          "startFrame": 165,
+          "endFrame": 175
+        },
+        {
+          "word": "of",
+          "startFrame": 175,
+          "endFrame": 183
+        },
+        {
+          "word": "that.",
+          "startFrame": 183,
+          "endFrame": 192
+        }
+      ],
+      "crops": [
+        [
+          0,
+          960
+        ],
+        [
+          90,
+          500
+        ],
+        [
+          150,
+          960,
+          1.3,
+          540
+        ]
+      ]
+    }
+  ],
+  "bt-spit": [
+    {
+      "id": "hook",
+      "videoStartSec": 7.5,
+      "durationInFrames": 150,
+      "cropX": 960,
+      "words": [
+        {
+          "word": "It's",
+          "startFrame": 10,
+          "endFrame": 13
+        },
+        {
+          "word": "disgusting.",
+          "startFrame": 13,
+          "endFrame": 22
+        },
+        {
+          "word": "It",
+          "startFrame": 29,
+          "endFrame": 34
+        },
+        {
+          "word": "is",
+          "startFrame": 34,
+          "endFrame": 46
+        },
+        {
+          "word": "disgusting.",
+          "startFrame": 46,
+          "endFrame": 57
+        },
+        {
+          "word": "Actually",
+          "startFrame": 72,
+          "endFrame": 76
+        },
+        {
+          "word": "disgusting.",
+          "startFrame": 76,
+          "endFrame": 91
+        },
+        {
+          "word": "Yeah.",
+          "startFrame": 103,
+          "endFrame": 104
+        }
+      ],
+      "crops": [
+        [
+          0,
+          960,
+          1.4,
+          540
+        ]
+      ]
+    },
+    {
+      "id": "main",
+      "videoStartSec": 2.0,
+      "durationInFrames": 180,
+      "cropX": 960,
+      "words": [
+        {
+          "word": "I",
+          "startFrame": 13,
+          "endFrame": 14
+        },
+        {
+          "word": "think",
+          "startFrame": 14,
+          "endFrame": 21
+        },
+        {
+          "word": "it",
+          "startFrame": 21,
+          "endFrame": 26
+        },
+        {
+          "word": "might",
+          "startFrame": 26,
+          "endFrame": 33
+        },
+        {
+          "word": "be",
+          "startFrame": 33,
+          "endFrame": 41
+        },
+        {
+          "word": "Juliet.",
+          "startFrame": 41,
+          "endFrame": 52
+        },
+        {
+          "word": "I",
+          "startFrame": 73,
+          "endFrame": 83
+        },
+        {
+          "word": "think",
+          "startFrame": 83,
+          "endFrame": 88
+        },
+        {
+          "word": "she",
+          "startFrame": 88,
+          "endFrame": 93
+        },
+        {
+          "word": "just",
+          "startFrame": 93,
+          "endFrame": 98
+        },
+        {
+          "word": "threw",
+          "startFrame": 98,
+          "endFrame": 104
+        },
+        {
+          "word": "it",
+          "startFrame": 104,
+          "endFrame": 108
+        },
+        {
+          "word": "back",
+          "startFrame": 108,
+          "endFrame": 112
+        },
+        {
+          "word": "out.",
+          "startFrame": 112,
+          "endFrame": 116
+        },
+        {
+          "word": "She",
+          "startFrame": 117,
+          "endFrame": 119
+        },
+        {
+          "word": "just",
+          "startFrame": 119,
+          "endFrame": 122
+        },
+        {
+          "word": "spat",
+          "startFrame": 122,
+          "endFrame": 128
+        },
+        {
+          "word": "it",
+          "startFrame": 128,
+          "endFrame": 133
+        },
+        {
+          "word": "out.",
+          "startFrame": 133,
+          "endFrame": 140
+        },
+        {
+          "word": "It's",
+          "startFrame": 175,
+          "endFrame": 178
+        },
+        {
+          "word": "disgusting.",
+          "startFrame": 178,
+          "endFrame": 180
+        }
+      ],
+      "crops": [
+        [
+          0,
+          500
+        ],
+        [
+          60,
+          960,
+          1.3,
+          540
+        ],
+        [
+          120,
+          500
+        ]
+      ]
+    },
+    {
+      "id": "tail",
+      "videoStartSec": 12.0,
+      "durationInFrames": 240,
+      "cropX": 960,
+      "words": [
+        {
+          "word": "It's",
+          "startFrame": 20,
+          "endFrame": 34
+        },
+        {
+          "word": "really...",
+          "startFrame": 34,
+          "endFrame": 47
+        },
+        {
+          "word": "I'm",
+          "startFrame": 47,
+          "endFrame": 61
+        },
+        {
+          "word": "hungry",
+          "startFrame": 61,
+          "endFrame": 72
+        },
+        {
+          "word": "but",
+          "startFrame": 72,
+          "endFrame": 78
+        },
+        {
+          "word": "I",
+          "startFrame": 78,
+          "endFrame": 82
+        },
+        {
+          "word": "can't",
+          "startFrame": 82,
+          "endFrame": 87
+        },
+        {
+          "word": "eat",
+          "startFrame": 87,
+          "endFrame": 90
+        },
+        {
+          "word": "that.",
+          "startFrame": 90,
+          "endFrame": 97
+        },
+        {
+          "word": "Sour.",
+          "startFrame": 128,
+          "endFrame": 138
+        },
+        {
+          "word": "Sticky",
+          "startFrame": 184,
+          "endFrame": 198
+        },
+        {
+          "word": "meringue.",
+          "startFrame": 198,
+          "endFrame": 203
+        },
+        {
+          "word": "No,",
+          "startFrame": 211,
+          "endFrame": 212
+        },
+        {
+          "word": "it's",
+          "startFrame": 214,
+          "endFrame": 218
+        },
+        {
+          "word": "not",
+          "startFrame": 218,
+          "endFrame": 223
+        },
+        {
+          "word": "sour.",
+          "startFrame": 223,
+          "endFrame": 235
+        },
+        {
+          "word": "That's",
+          "startFrame": 239,
+          "endFrame": 240
+        }
+      ],
+      "crops": [
+        [
+          0,
+          960
+        ],
+        [
+          90,
+          500
+        ],
+        [
+          180,
+          960
+        ]
+      ]
+    }
+  ],
+  "bt-bluff": [
+    {
+      "id": "hook",
+      "videoStartSec": 31.0,
+      "durationInFrames": 330,
+      "cropX": 960,
+      "words": [
+        {
+          "word": "aren't",
+          "startFrame": 7,
+          "endFrame": 9
+        },
+        {
+          "word": "they?",
+          "startFrame": 7,
+          "endFrame": 13
+        },
+        {
+          "word": "Phil",
+          "startFrame": 19,
+          "endFrame": 22
+        },
+        {
+          "word": "is",
+          "startFrame": 22,
+          "endFrame": 27
+        },
+        {
+          "word": "playing",
+          "startFrame": 27,
+          "endFrame": 32
+        },
+        {
+          "word": "either",
+          "startFrame": 32,
+          "endFrame": 42
+        },
+        {
+          "word": "a",
+          "startFrame": 42,
+          "endFrame": 46
+        },
+        {
+          "word": "proper",
+          "startFrame": 46,
+          "endFrame": 53
+        },
+        {
+          "word": "bluff.",
+          "startFrame": 53,
+          "endFrame": 61
+        },
+        {
+          "word": "He",
+          "startFrame": 65,
+          "endFrame": 68
+        },
+        {
+          "word": "is",
+          "startFrame": 68,
+          "endFrame": 71
+        },
+        {
+          "word": "not",
+          "startFrame": 71,
+          "endFrame": 76
+        },
+        {
+          "word": "a",
+          "startFrame": 76,
+          "endFrame": 80
+        },
+        {
+          "word": "happy",
+          "startFrame": 80,
+          "endFrame": 87
+        },
+        {
+          "word": "man",
+          "startFrame": 87,
+          "endFrame": 94
+        },
+        {
+          "word": "right",
+          "startFrame": 94,
+          "endFrame": 99
+        },
+        {
+          "word": "now,",
+          "startFrame": 99,
+          "endFrame": 105
+        },
+        {
+          "word": "but",
+          "startFrame": 107,
+          "endFrame": 109
+        },
+        {
+          "word": "that",
+          "startFrame": 109,
+          "endFrame": 113
+        },
+        {
+          "word": "is",
+          "startFrame": 113,
+          "endFrame": 118
+        },
+        {
+          "word": "a",
+          "startFrame": 118,
+          "endFrame": 121
+        },
+        {
+          "word": "hell",
+          "startFrame": 121,
+          "endFrame": 124
+        },
+        {
+          "word": "of",
+          "startFrame": 124,
+          "endFrame": 128
+        },
+        {
+          "word": "a",
+          "startFrame": 128,
+          "endFrame": 130
+        },
+        {
+          "word": "bluff.",
+          "startFrame": 130,
+          "endFrame": 136
+        },
+        {
+          "word": "I",
+          "startFrame": 150,
+          "endFrame": 152
+        },
+        {
+          "word": "do",
+          "startFrame": 152,
+          "endFrame": 158
+        },
+        {
+          "word": "worry",
+          "startFrame": 158,
+          "endFrame": 164
+        },
+        {
+          "word": "it",
+          "startFrame": 164,
+          "endFrame": 169
+        },
+        {
+          "word": "could",
+          "startFrame": 169,
+          "endFrame": 173
+        },
+        {
+          "word": "be",
+          "startFrame": 173,
+          "endFrame": 176
+        },
+        {
+          "word": "Phil",
+          "startFrame": 176,
+          "endFrame": 181
+        },
+        {
+          "word": "again.",
+          "startFrame": 181,
+          "endFrame": 190
+        },
+        {
+          "word": "Phil,",
+          "startFrame": 205,
+          "endFrame": 207
+        },
+        {
+          "word": "you",
+          "startFrame": 210,
+          "endFrame": 212
+        },
+        {
+          "word": "have",
+          "startFrame": 212,
+          "endFrame": 217
+        },
+        {
+          "word": "a",
+          "startFrame": 217,
+          "endFrame": 222
+        },
+        {
+          "word": "microscopic",
+          "startFrame": 222,
+          "endFrame": 242
+        },
+        {
+          "word": "amount",
+          "startFrame": 242,
+          "endFrame": 253
+        },
+        {
+          "word": "of",
+          "startFrame": 253,
+          "endFrame": 258
+        },
+        {
+          "word": "gravy",
+          "startFrame": 258,
+          "endFrame": 265
+        },
+        {
+          "word": "on",
+          "startFrame": 265,
+          "endFrame": 272
+        },
+        {
+          "word": "your",
+          "startFrame": 272,
+          "endFrame": 277
+        },
+        {
+          "word": "plate.",
+          "startFrame": 277,
+          "endFrame": 283
+        },
+        {
+          "word": "Well,",
+          "startFrame": 292,
+          "endFrame": 302
+        },
+        {
+          "word": "that's",
+          "startFrame": 305,
+          "endFrame": 311
+        },
+        {
+          "word": "cos",
+          "startFrame": 311,
+          "endFrame": 314
+        },
+        {
+          "word": "that's",
+          "startFrame": 314,
+          "endFrame": 322
+        },
+        {
+          "word": "bloody",
+          "startFrame": 322,
+          "endFrame": 328
+        },
+        {
+          "word": "horrible.",
+          "startFrame": 328,
+          "endFrame": 330
+        }
+      ],
+      "crops": [
+        [
+          0,
+          960,
+          1.3,
+          540
+        ],
+        [
+          150,
+          500
+        ],
+        [
+          240,
+          960,
+          1.4,
+          540
+        ]
+      ]
+    },
+    {
+      "id": "main",
+      "videoStartSec": 5.0,
+      "durationInFrames": 180,
+      "cropX": 960,
+      "words": [
+        {
+          "word": "I",
+          "startFrame": 8,
+          "endFrame": 11
+        },
+        {
+          "word": "don't",
+          "startFrame": 11,
+          "endFrame": 15
+        },
+        {
+          "word": "know.",
+          "startFrame": 15,
+          "endFrame": 20
+        },
+        {
+          "word": "I",
+          "startFrame": 23,
+          "endFrame": 24
+        },
+        {
+          "word": "feel",
+          "startFrame": 24,
+          "endFrame": 26
+        },
+        {
+          "word": "like",
+          "startFrame": 26,
+          "endFrame": 31
+        },
+        {
+          "word": "Werner's",
+          "startFrame": 31,
+          "endFrame": 48
+        },
+        {
+          "word": "playing",
+          "startFrame": 48,
+          "endFrame": 58
+        },
+        {
+          "word": "almost",
+          "startFrame": 58,
+          "endFrame": 71
+        },
+        {
+          "word": "a",
+          "startFrame": 71,
+          "endFrame": 76
+        },
+        {
+          "word": "double,",
+          "startFrame": 76,
+          "endFrame": 88
+        },
+        {
+          "word": "triple",
+          "startFrame": 90,
+          "endFrame": 101
+        },
+        {
+          "word": "bluff.",
+          "startFrame": 101,
+          "endFrame": 113
+        },
+        {
+          "word": "Werner",
+          "startFrame": 124,
+          "endFrame": 133
+        },
+        {
+          "word": "is",
+          "startFrame": 133,
+          "endFrame": 140
+        },
+        {
+          "word": "very",
+          "startFrame": 140,
+          "endFrame": 148
+        },
+        {
+          "word": "quiet.",
+          "startFrame": 148,
+          "endFrame": 163
+        },
+        {
+          "word": "I",
+          "startFrame": 170,
+          "endFrame": 173
+        },
+        {
+          "word": "thought",
+          "startFrame": 173,
+          "endFrame": 178
+        },
+        {
+          "word": "you",
+          "startFrame": 178,
+          "endFrame": 180
+        },
+        {
+          "word": "went",
+          "startFrame": 181,
+          "endFrame": 183
+        }
+      ],
+      "crops": [
+        [
+          0,
+          500
+        ],
+        [
+          90,
+          960
+        ]
+      ]
+    },
+    {
+      "id": "tail",
+      "videoStartSec": 51.0,
+      "durationInFrames": 195,
+      "cropX": 960,
+      "words": [
+        {
+          "word": "No,",
+          "startFrame": 14,
+          "endFrame": 18
+        },
+        {
+          "word": "that",
+          "startFrame": 18,
+          "endFrame": 22
+        },
+        {
+          "word": "was",
+          "startFrame": 22,
+          "endFrame": 26
+        },
+        {
+          "word": "a",
+          "startFrame": 26,
+          "endFrame": 29
+        },
+        {
+          "word": "fake",
+          "startFrame": 29,
+          "endFrame": 35
+        },
+        {
+          "word": "gag.",
+          "startFrame": 35,
+          "endFrame": 41
+        },
+        {
+          "word": "No,",
+          "startFrame": 42,
+          "endFrame": 46
+        },
+        {
+          "word": "that",
+          "startFrame": 49,
+          "endFrame": 55
+        },
+        {
+          "word": "was",
+          "startFrame": 55,
+          "endFrame": 67
+        },
+        {
+          "word": "fake.",
+          "startFrame": 67,
+          "endFrame": 71
+        },
+        {
+          "word": "That",
+          "startFrame": 71,
+          "endFrame": 75
+        },
+        {
+          "word": "was",
+          "startFrame": 75,
+          "endFrame": 78
+        },
+        {
+          "word": "fake.",
+          "startFrame": 78,
+          "endFrame": 84
+        },
+        {
+          "word": "Now,",
+          "startFrame": 84,
+          "endFrame": 93
+        },
+        {
+          "word": "what's",
+          "startFrame": 126,
+          "endFrame": 128
+        },
+        {
+          "word": "that",
+          "startFrame": 128,
+          "endFrame": 131
+        },
+        {
+          "word": "acting?",
+          "startFrame": 131,
+          "endFrame": 141
+        },
+        {
+          "word": "Keep",
+          "startFrame": 149,
+          "endFrame": 151
+        },
+        {
+          "word": "in",
+          "startFrame": 149,
+          "endFrame": 153
+        },
+        {
+          "word": "mind",
+          "startFrame": 153,
+          "endFrame": 156
+        },
+        {
+          "word": "he",
+          "startFrame": 156,
+          "endFrame": 160
+        },
+        {
+          "word": "does",
+          "startFrame": 160,
+          "endFrame": 165
+        },
+        {
+          "word": "gag",
+          "startFrame": 165,
+          "endFrame": 172
+        },
+        {
+          "word": "at",
+          "startFrame": 172,
+          "endFrame": 180
+        },
+        {
+          "word": "the",
+          "startFrame": 180,
+          "endFrame": 184
+        },
+        {
+          "word": "word",
+          "startFrame": 184,
+          "endFrame": 192
+        },
+        {
+          "word": "gag.",
+          "startFrame": 192,
+          "endFrame": 195
+        }
+      ],
+      "crops": [
+        [
+          0,
+          960
+        ],
+        [
+          90,
+          500,
+          1.3,
+          540
+        ]
+      ]
+    }
   ]
 }

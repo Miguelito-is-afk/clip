@@ -325,5 +325,345 @@
         "text": "Who had the BAD TASTE? \ud83e\udd14"
       }
     ]
+  },
+  "bt-reaper": {
+    "top": "600K Scoville CAROLINA REAPER hidden in chocolate cake",
+    "hl": {
+      "CAROLINA": "#FF2A2A",
+      "REAPER": "#FF2A2A"
+    },
+    "cta": "",
+    "music": [
+      "goodbye",
+      80
+    ],
+    "musicVol": 0.35,
+    "intro": true,
+    "hardcut": true,
+    "cutSfx": "flash.mp3",
+    "src": "res/src_reaper.mp4",
+    "ctaAt": null,
+    "track": "",
+    "calls": [],
+    "tints": [
+      [
+        [
+          "hook",
+          "God."
+        ],
+        "R"
+      ],
+      [
+        [
+          "tail",
+          "wrong!"
+        ],
+        "R"
+      ]
+    ],
+    "rizz": [],
+    "punch": [
+      [
+        "hook",
+        "Reaper"
+      ],
+      [
+        "hook",
+        "God."
+      ],
+      [
+        "main",
+        "bathroom"
+      ],
+      [
+        "tail",
+        "wrong!"
+      ]
+    ],
+    "blowouts": [
+      [
+        "hook",
+        "God."
+      ]
+    ],
+    "blackFlash": [
+      [
+        "main"
+      ]
+    ],
+    "streaks": [
+      [
+        "tail"
+      ]
+    ],
+    "wm": {
+      "file": "watermark.webp",
+      "x": 30,
+      "y": 25,
+      "w": 280
+    },
+    "ask": [
+      {
+        "at": [
+          "tail",
+          "wrong!"
+        ],
+        "text": "Could YOU survive this? \ud83c\udf36\ufe0f"
+      }
+    ]
+  },
+  "bt-bowels": {
+    "top": "\"My BOWELS are about to emerge\" hot sauce challenge gone wrong",
+    "hl": {
+      "BOWELS": "#FF2A2A"
+    },
+    "cta": "",
+    "music": [
+      "goodbye",
+      80
+    ],
+    "musicVol": 0.35,
+    "intro": true,
+    "hardcut": true,
+    "cutSfx": "flash.mp3",
+    "src": "res/src_bowels.mp4",
+    "ctaAt": null,
+    "track": "",
+    "calls": [],
+    "tints": [
+      [
+        [
+          "hook",
+          "awful."
+        ],
+        "R"
+      ],
+      [
+        [
+          "main-b",
+          "burning."
+        ],
+        "R"
+      ]
+    ],
+    "rizz": [],
+    "punch": [
+      [
+        "hook",
+        "God."
+      ],
+      [
+        "hook",
+        "awful."
+      ],
+      [
+        "main",
+        "bowels"
+      ],
+      [
+        "main-b",
+        "burning."
+      ],
+      [
+        "main-b",
+        "die"
+      ]
+    ],
+    "blowouts": [
+      [
+        "hook",
+        "awful."
+      ]
+    ],
+    "blackFlash": [
+      [
+        "main"
+      ]
+    ],
+    "streaks": [
+      [
+        "main-b"
+      ]
+    ],
+    "wm": {
+      "file": "watermark.webp",
+      "x": 30,
+      "y": 25,
+      "w": 280
+    },
+    "ask": [
+      {
+        "at": [
+          "main-b",
+          "die"
+        ],
+        "text": "How hot is TOO hot? \ud83d\udd25"
+      }
+    ]
+  },
+  "bt-spit": {
+    "top": "She SPAT it out and said \"actually disgusting\" THREE times",
+    "hl": {
+      "SPAT": "#FF2A2A",
+      "THREE": "#FF2A2A"
+    },
+    "cta": "",
+    "music": [
+      "goodbye",
+      80
+    ],
+    "musicVol": 0.35,
+    "intro": true,
+    "hardcut": true,
+    "cutSfx": "flash.mp3",
+    "src": "res/src_spit.mp4",
+    "ctaAt": null,
+    "track": "",
+    "calls": [],
+    "tints": [
+      [
+        [
+          "hook",
+          "disgusting."
+        ],
+        "R"
+      ],
+      [
+        [
+          "main",
+          "spat"
+        ],
+        "R"
+      ]
+    ],
+    "rizz": [],
+    "punch": [
+      [
+        "hook",
+        "disgusting."
+      ],
+      [
+        "main",
+        "spat"
+      ],
+      [
+        "main",
+        "out."
+      ],
+      [
+        "tail",
+        "hungry"
+      ]
+    ],
+    "blowouts": [
+      [
+        "hook",
+        "disgusting."
+      ]
+    ],
+    "blackFlash": [
+      [
+        "main"
+      ]
+    ],
+    "streaks": [
+      [
+        "tail"
+      ]
+    ],
+    "wm": {
+      "file": "watermark.webp",
+      "x": 30,
+      "y": 25,
+      "w": 280
+    },
+    "ask": [
+      {
+        "at": [
+          "tail",
+          "hungry"
+        ],
+        "text": "Would YOU spit it out? \ud83e\udd2e"
+      }
+    ]
+  },
+  "bt-bluff": {
+    "top": "He played a TRIPLE BLUFF and it broke everyone",
+    "hl": {
+      "TRIPLE": "#3BE83B",
+      "BLUFF": "#3BE83B"
+    },
+    "cta": "",
+    "music": [
+      "goodbye",
+      80
+    ],
+    "musicVol": 0.35,
+    "intro": true,
+    "hardcut": true,
+    "cutSfx": "flash.mp3",
+    "src": "res/src_bluff.mp4",
+    "ctaAt": null,
+    "track": "",
+    "calls": [],
+    "tints": [
+      [
+        [
+          "hook",
+          "horrible."
+        ],
+        "R"
+      ]
+    ],
+    "rizz": [],
+    "punch": [
+      [
+        "hook",
+        "bluff."
+      ],
+      [
+        "hook",
+        "horrible."
+      ],
+      [
+        "main",
+        "triple"
+      ],
+      [
+        "tail",
+        "gag."
+      ]
+    ],
+    "blowouts": [
+      [
+        "hook",
+        "horrible."
+      ]
+    ],
+    "blackFlash": [
+      [
+        "main"
+      ]
+    ],
+    "streaks": [
+      [
+        "tail"
+      ]
+    ],
+    "wm": {
+      "file": "watermark.webp",
+      "x": 30,
+      "y": 25,
+      "w": 280
+    },
+    "ask": [
+      {
+        "at": [
+          "tail",
+          "gag."
+        ],
+        "text": "Best bluff or worst? \ud83c\udfad"
+      }
+    ]
   }
 }
